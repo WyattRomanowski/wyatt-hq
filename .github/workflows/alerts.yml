@@ -1,0 +1,49 @@
+name: Phone alerts
+
+# GitHub often starts scheduled runs hours late, so each run keeps checking
+# every 15 minutes for up to 5 hours. Only one runs at a time.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phone-alerts
+  cancel-in-progress: false
+
+jobs:
+  alerts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/cache/restore@v4
+        with:
+          path: .alert-state.json
+          key: alert-state-${{ github.run_id }}
+          restore-keys: alert-state-
+      - name: Check every 15 minutes
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then echo "NTFY_TOPIC secret not set; nothing to do."; exit 0; fi
+          end=$((SECONDS + 18000))
+          failed=0
+          while [ $SECONDS -lt $end ]; do
+            hour=$((10#$(TZ=America/New_York date +%H)))
+            if [ $hour -lt 7 ] || [ $hour -gt 22 ]; then break; fi
+            node scripts/alerts.mjs || failed=1
+            sleep 900
+          done
+          exit $failed
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.alert-state.json') != ''
+        with:
+          path: .alert-state.json
+          key: alert-state-${{ github.run_id }}

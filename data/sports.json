@@ -1,12 +1,40 @@
 {
- "updated": "2026-12-02T19:03:11.093Z",
+ "updated": "2026-12-03T20:09:50.535Z",
  "leagues": {
   "nba": {
    "key": "nba",
    "emoji": "🏀",
    "teamName": "Celtics",
-   "record": "13-8",
+   "record": "14-8",
    "results": [
+    {
+     "id": "401910078",
+     "date": "2026-12-03T00:30Z",
+     "name": "CHA @ BOS",
+     "state": "post",
+     "detail": "Final",
+     "done": true,
+     "teams": [
+      {
+       "home": true,
+       "abbr": "BOS",
+       "name": "Boston Celtics",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+       "score": "105",
+       "winner": true,
+       "record": null
+      },
+      {
+       "home": false,
+       "abbr": "CHA",
+       "name": "Charlotte Hornets",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+       "score": "99",
+       "winner": false,
+       "record": null
+      }
+     ]
+    },
     {
      "id": "401910065",
      "date": "2026-12-01T01:00Z",
@@ -118,65 +146,9 @@
        "record": null
       }
      ]
-    },
-    {
-     "id": "401910035",
-     "date": "2026-11-23T01:30Z",
-     "name": "BOS @ GS",
-     "state": "post",
-     "detail": "Final",
-     "done": true,
-     "teams": [
-      {
-       "home": true,
-       "abbr": "GS",
-       "name": "Golden State Warriors",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-       "score": "88",
-       "winner": true,
-       "record": null
-      },
-      {
-       "home": false,
-       "abbr": "BOS",
-       "name": "Boston Celtics",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-       "score": "87",
-       "winner": false,
-       "record": null
-      }
-     ]
     }
    ],
    "next": [
-    {
-     "id": "401910078",
-     "date": "2026-12-03T00:30Z",
-     "name": "CHA @ BOS",
-     "state": "pre",
-     "detail": "12/2 - 7:30 PM EST",
-     "done": false,
-     "teams": [
-      {
-       "home": true,
-       "abbr": "BOS",
-       "name": "Boston Celtics",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-       "score": null,
-       "winner": false,
-       "record": null
-      },
-      {
-       "home": false,
-       "abbr": "CHA",
-       "name": "Charlotte Hornets",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-       "score": null,
-       "winner": false,
-       "record": null
-      }
-     ]
-    },
     {
      "id": "401909452",
      "date": "2026-12-06T00:30Z",
@@ -288,227 +260,59 @@
        "record": null
       }
      ]
-    }
-   ],
-   "slate": [
-    {
-     "id": "401910076",
-     "date": "2026-12-03T00:00Z",
-     "name": "MEM @ DET",
-     "state": "pre",
-     "detail": "12/2 - 7:00 PM EST",
-     "done": false,
-     "teams": [
-      {
-       "home": true,
-       "abbr": "DET",
-       "name": "Detroit Pistons",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-       "score": "0",
-       "winner": false,
-       "record": "13-7"
-      },
-      {
-       "home": false,
-       "abbr": "MEM",
-       "name": "Memphis Grizzlies",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-       "score": "0",
-       "winner": false,
-       "record": "15-7"
-      }
-     ]
     },
     {
-     "id": "401910077",
-     "date": "2026-12-03T00:00Z",
-     "name": "DEN @ PHI",
+     "id": "401910136",
+     "date": "2026-12-19T00:30Z",
+     "name": "UTAH @ BOS",
      "state": "pre",
-     "detail": "12/2 - 7:00 PM EST",
-     "done": false,
-     "teams": [
-      {
-       "home": true,
-       "abbr": "PHI",
-       "name": "Philadelphia 76ers",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-       "score": "0",
-       "winner": false,
-       "record": "17-5"
-      },
-      {
-       "home": false,
-       "abbr": "DEN",
-       "name": "Denver Nuggets",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-       "score": "0",
-       "winner": false,
-       "record": "11-8"
-      }
-     ]
-    },
-    {
-     "id": "401910078",
-     "date": "2026-12-03T00:30Z",
-     "name": "CHA @ BOS",
-     "state": "pre",
-     "detail": "12/2 - 7:30 PM EST",
+     "detail": "12/18 - 7:30 PM EST",
      "done": false,
      "teams": [
       {
        "home": true,
        "abbr": "BOS",
        "name": "Boston Celtics",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-       "score": "0",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+       "score": null,
        "winner": false,
-       "record": "13-8"
+       "record": null
       },
       {
        "home": false,
-       "abbr": "CHA",
-       "name": "Charlotte Hornets",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-       "score": "0",
+       "abbr": "UTAH",
+       "name": "Utah Jazz",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+       "score": null,
        "winner": false,
-       "record": "5-14"
+       "record": null
       }
      ]
-    },
+    }
+   ],
+   "slate": [
     {
-     "id": "401910079",
-     "date": "2026-12-03T01:00Z",
-     "name": "ORL @ DAL",
+     "id": "401910086",
+     "date": "2026-12-04T00:30Z",
+     "name": "WSH @ MIA",
      "state": "pre",
-     "detail": "12/2 - 8:00 PM EST",
+     "detail": "12/3 - 7:30 PM EST",
      "done": false,
      "teams": [
       {
        "home": true,
-       "abbr": "DAL",
-       "name": "Dallas Mavericks",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-       "score": "0",
-       "winner": false,
-       "record": "12-8"
-      },
-      {
-       "home": false,
-       "abbr": "ORL",
-       "name": "Orlando Magic",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-       "score": "0",
-       "winner": false,
-       "record": "9-10"
-      }
-     ]
-    },
-    {
-     "id": "401910080",
-     "date": "2026-12-03T01:00Z",
-     "name": "NY @ MIL",
-     "state": "pre",
-     "detail": "12/2 - 8:00 PM EST",
-     "done": false,
-     "teams": [
-      {
-       "home": true,
-       "abbr": "MIL",
-       "name": "Milwaukee Bucks",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-       "score": "0",
-       "winner": false,
-       "record": "4-18"
-      },
-      {
-       "home": false,
-       "abbr": "NY",
-       "name": "New York Knicks",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-       "score": "0",
-       "winner": false,
-       "record": "12-9"
-      }
-     ]
-    },
-    {
-     "id": "401910081",
-     "date": "2026-12-03T01:00Z",
-     "name": "LAL @ NO",
-     "state": "pre",
-     "detail": "12/2 - 8:00 PM EST",
-     "done": false,
-     "teams": [
-      {
-       "home": true,
-       "abbr": "NO",
-       "name": "New Orleans Pelicans",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-       "score": "0",
-       "winner": false,
-       "record": "7-15"
-      },
-      {
-       "home": false,
-       "abbr": "LAL",
-       "name": "Los Angeles Lakers",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-       "score": "0",
-       "winner": false,
-       "record": "16-5"
-      }
-     ]
-    },
-    {
-     "id": "401910082",
-     "date": "2026-12-03T01:00Z",
-     "name": "BKN @ OKC",
-     "state": "pre",
-     "detail": "12/2 - 8:00 PM EST",
-     "done": false,
-     "teams": [
-      {
-       "home": true,
-       "abbr": "OKC",
-       "name": "Oklahoma City Thunder",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-       "score": "0",
-       "winner": false,
-       "record": "11-10"
-      },
-      {
-       "home": false,
-       "abbr": "BKN",
-       "name": "Brooklyn Nets",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-       "score": "0",
-       "winner": false,
-       "record": "5-15"
-      }
-     ]
-    },
-    {
-     "id": "401910085",
-     "date": "2026-12-03T01:00Z",
-     "name": "IND @ ATL",
-     "state": "pre",
-     "detail": "12/2 - 8:00 PM EST",
-     "done": false,
-     "teams": [
-      {
-       "home": true,
-       "abbr": "ATL",
-       "name": "Atlanta Hawks",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+       "abbr": "MIA",
+       "name": "Miami Heat",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
        "score": "0",
        "winner": false,
        "record": "13-7"
       },
       {
        "home": false,
-       "abbr": "IND",
-       "name": "Indiana Pacers",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+       "abbr": "WSH",
+       "name": "Washington Wizards",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
        "score": "0",
        "winner": false,
        "record": "7-14"
@@ -516,86 +320,58 @@
      ]
     },
     {
-     "id": "401910088",
-     "date": "2026-12-03T01:00Z",
-     "name": "TOR @ SA",
+     "id": "401910087",
+     "date": "2026-12-04T01:00Z",
+     "name": "CLE @ CHI",
      "state": "pre",
-     "detail": "12/2 - 8:00 PM EST",
+     "detail": "12/3 - 8:00 PM EST",
      "done": false,
      "teams": [
       {
        "home": true,
-       "abbr": "SA",
-       "name": "San Antonio Spurs",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-       "score": "0",
-       "winner": false,
-       "record": "17-5"
-      },
-      {
-       "home": false,
-       "abbr": "TOR",
-       "name": "Toronto Raptors",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+       "abbr": "CHI",
+       "name": "Chicago Bulls",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
        "score": "0",
        "winner": false,
        "record": "8-12"
+      },
+      {
+       "home": false,
+       "abbr": "CLE",
+       "name": "Cleveland Cavaliers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+       "score": "0",
+       "winner": false,
+       "record": "9-12"
       }
      ]
     },
     {
-     "id": "401910083",
-     "date": "2026-12-03T02:00Z",
-     "name": "SAC @ PHX",
+     "id": "401910089",
+     "date": "2026-12-04T03:00Z",
+     "name": "UTAH @ POR",
      "state": "pre",
-     "detail": "12/2 - 9:00 PM EST",
+     "detail": "12/3 - 10:00 PM EST",
      "done": false,
      "teams": [
       {
        "home": true,
-       "abbr": "PHX",
-       "name": "Phoenix Suns",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+       "abbr": "POR",
+       "name": "Portland Trail Blazers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
        "score": "0",
        "winner": false,
-       "record": "9-11"
+       "record": "14-7"
       },
       {
        "home": false,
-       "abbr": "SAC",
-       "name": "Sacramento Kings",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+       "abbr": "UTAH",
+       "name": "Utah Jazz",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
        "score": "0",
        "winner": false,
-       "record": "2-18"
-      }
-     ]
-    },
-    {
-     "id": "401910084",
-     "date": "2026-12-03T03:30Z",
-     "name": "MIN @ LAC",
-     "state": "pre",
-     "detail": "12/2 - 10:30 PM EST",
-     "done": false,
-     "teams": [
-      {
-       "home": true,
-       "abbr": "LAC",
-       "name": "LA Clippers",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-       "score": "0",
-       "winner": false,
-       "record": "5-15"
-      },
-      {
-       "home": false,
-       "abbr": "MIN",
-       "name": "Minnesota Timberwolves",
-       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-       "score": "0",
-       "winner": false,
-       "record": "16-6"
+       "record": "5-17"
       }
      ]
     }
@@ -892,86 +668,338 @@
    ],
    "slate": [
     {
-     "id": "401892840",
-     "date": "2026-12-03T00:30Z",
-     "name": "TB @ MTL",
+     "id": "401892843",
+     "date": "2026-12-04T00:00Z",
+     "name": "FLA @ TOR",
      "state": "pre",
-     "detail": "12/2 - 7:30 PM EST",
+     "detail": "12/3 - 7:00 PM EST",
      "done": false,
      "teams": [
       {
        "home": true,
-       "abbr": "MTL",
-       "name": "Montreal Canadiens",
-       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+       "abbr": "TOR",
+       "name": "Toronto Maple Leafs",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
        "score": "0",
        "winner": false,
-       "record": "14-9-5"
+       "record": "11-14-4"
       },
       {
        "home": false,
-       "abbr": "TB",
-       "name": "Tampa Bay Lightning",
-       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+       "abbr": "FLA",
+       "name": "Florida Panthers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
        "score": "0",
        "winner": false,
-       "record": "16-8-2"
+       "record": "16-9-3"
       }
      ]
     },
     {
-     "id": "401892841",
-     "date": "2026-12-03T01:00Z",
-     "name": "PIT @ STL",
+     "id": "401892844",
+     "date": "2026-12-04T00:00Z",
+     "name": "NJ @ OTT",
      "state": "pre",
-     "detail": "12/2 - 8:00 PM EST",
+     "detail": "12/3 - 7:00 PM EST",
      "done": false,
      "teams": [
       {
        "home": true,
-       "abbr": "STL",
-       "name": "St. Louis Blues",
-       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+       "abbr": "OTT",
+       "name": "Ottawa Senators",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
        "score": "0",
        "winner": false,
-       "record": "14-10-3"
+       "record": "18-8-3"
       },
       {
        "home": false,
-       "abbr": "PIT",
-       "name": "Pittsburgh Penguins",
-       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+       "abbr": "NJ",
+       "name": "New Jersey Devils",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
        "score": "0",
        "winner": false,
-       "record": "9-16-2"
+       "record": "20-8-0"
       }
      ]
     },
     {
-     "id": "401892842",
-     "date": "2026-12-03T02:30Z",
-     "name": "WPG @ UTA",
+     "id": "401892845",
+     "date": "2026-12-04T00:00Z",
+     "name": "COL @ DET",
      "state": "pre",
-     "detail": "12/2 - 9:30 PM EST",
+     "detail": "12/3 - 7:00 PM EST",
      "done": false,
      "teams": [
       {
        "home": true,
+       "abbr": "DET",
+       "name": "Detroit Red Wings",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+       "score": "0",
+       "winner": false,
+       "record": "10-14-3"
+      },
+      {
+       "home": false,
+       "abbr": "COL",
+       "name": "Colorado Avalanche",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+       "score": "0",
+       "winner": false,
+       "record": "17-7-3"
+      }
+     ]
+    },
+    {
+     "id": "401892846",
+     "date": "2026-12-04T00:00Z",
+     "name": "SJ @ NYR",
+     "state": "pre",
+     "detail": "12/3 - 7:00 PM EST",
+     "done": false,
+     "teams": [
+      {
+       "home": true,
+       "abbr": "NYR",
+       "name": "New York Rangers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+       "score": "0",
+       "winner": false,
+       "record": "14-12-1"
+      },
+      {
+       "home": false,
+       "abbr": "SJ",
+       "name": "San Jose Sharks",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+       "score": "0",
+       "winner": false,
+       "record": "12-16-2"
+      }
+     ]
+    },
+    {
+     "id": "401892848",
+     "date": "2026-12-04T00:00Z",
+     "name": "CBJ @ CAR",
+     "state": "pre",
+     "detail": "12/3 - 7:00 PM EST",
+     "done": false,
+     "teams": [
+      {
+       "home": true,
+       "abbr": "CAR",
+       "name": "Carolina Hurricanes",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+       "score": "0",
+       "winner": false,
+       "record": "21-3-3"
+      },
+      {
+       "home": false,
+       "abbr": "CBJ",
+       "name": "Columbus Blue Jackets",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+       "score": "0",
+       "winner": false,
+       "record": "10-14-1"
+      }
+     ]
+    },
+    {
+     "id": "401892847",
+     "date": "2026-12-04T00:30Z",
+     "name": "NYI @ PHI",
+     "state": "pre",
+     "detail": "12/3 - 7:30 PM EST",
+     "done": false,
+     "teams": [
+      {
+       "home": true,
+       "abbr": "PHI",
+       "name": "Philadelphia Flyers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+       "score": "0",
+       "winner": false,
+       "record": "10-14-6"
+      },
+      {
+       "home": false,
+       "abbr": "NYI",
+       "name": "New York Islanders",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+       "score": "0",
+       "winner": false,
+       "record": "13-9-5"
+      }
+     ]
+    },
+    {
+     "id": "401892849",
+     "date": "2026-12-04T01:00Z",
+     "name": "CHI @ NSH",
+     "state": "pre",
+     "detail": "12/3 - 8:00 PM EST",
+     "done": false,
+     "teams": [
+      {
+       "home": true,
+       "abbr": "NSH",
+       "name": "Nashville Predators",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+       "score": "0",
+       "winner": false,
+       "record": "14-7-6"
+      },
+      {
+       "home": false,
+       "abbr": "CHI",
+       "name": "Chicago Blackhawks",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+       "score": "0",
+       "winner": false,
+       "record": "12-14-2"
+      }
+     ]
+    },
+    {
+     "id": "401892850",
+     "date": "2026-12-04T01:00Z",
+     "name": "BUF @ CGY",
+     "state": "pre",
+     "detail": "12/3 - 8:00 PM EST",
+     "done": false,
+     "teams": [
+      {
+       "home": true,
+       "abbr": "CGY",
+       "name": "Calgary Flames",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+       "score": "0",
+       "winner": false,
+       "record": "12-15-2"
+      },
+      {
+       "home": false,
+       "abbr": "BUF",
+       "name": "Buffalo Sabres",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+       "score": "0",
+       "winner": false,
+       "record": "11-11-5"
+      }
+     ]
+    },
+    {
+     "id": "401892851",
+     "date": "2026-12-04T01:00Z",
+     "name": "WSH @ EDM",
+     "state": "pre",
+     "detail": "12/3 - 8:00 PM EST",
+     "done": false,
+     "teams": [
+      {
+       "home": true,
+       "abbr": "EDM",
+       "name": "Edmonton Oilers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+       "score": "0",
+       "winner": false,
+       "record": "19-7-4"
+      },
+      {
+       "home": false,
+       "abbr": "WSH",
+       "name": "Washington Capitals",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+       "score": "0",
+       "winner": false,
+       "record": "13-12-0"
+      }
+     ]
+    },
+    {
+     "id": "401892852",
+     "date": "2026-12-04T03:00Z",
+     "name": "DAL @ SEA",
+     "state": "pre",
+     "detail": "12/3 - 10:00 PM EST",
+     "done": false,
+     "teams": [
+      {
+       "home": true,
+       "abbr": "SEA",
+       "name": "Seattle Kraken",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+       "score": "0",
+       "winner": false,
+       "record": "12-11-2"
+      },
+      {
+       "home": false,
+       "abbr": "DAL",
+       "name": "Dallas Stars",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+       "score": "0",
+       "winner": false,
+       "record": "17-8-2"
+      }
+     ]
+    },
+    {
+     "id": "401892853",
+     "date": "2026-12-04T03:00Z",
+     "name": "UTA @ VGK",
+     "state": "pre",
+     "detail": "12/3 - 10:00 PM EST",
+     "done": false,
+     "teams": [
+      {
+       "home": true,
+       "abbr": "VGK",
+       "name": "Vegas Golden Knights",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+       "score": "0",
+       "winner": false,
+       "record": "16-7-6"
+      },
+      {
+       "home": false,
        "abbr": "UTA",
        "name": "Utah Mammoth",
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
        "score": "0",
        "winner": false,
-       "record": "15-11-3"
+       "record": "16-11-3"
+      }
+     ]
+    },
+    {
+     "id": "401892854",
+     "date": "2026-12-04T03:00Z",
+     "name": "MIN @ LA",
+     "state": "pre",
+     "detail": "12/3 - 10:00 PM EST",
+     "done": false,
+     "teams": [
+      {
+       "home": true,
+       "abbr": "LA",
+       "name": "Los Angeles Kings",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+       "score": "0",
+       "winner": false,
+       "record": "11-12-2"
       },
       {
        "home": false,
-       "abbr": "WPG",
-       "name": "Winnipeg Jets",
-       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+       "abbr": "MIN",
+       "name": "Minnesota Wild",
+       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
        "score": "0",
        "winner": false,
-       "record": "14-11-4"
+       "record": "19-5-6"
       }
      ]
     }

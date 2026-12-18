@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:54:00.188Z",
+ "updated": "2026-12-18T23:14:04.099Z",
  "leagues": {
   "nba": {
    "key": "nba",
@@ -923,27 +923,27 @@
      "id": "401891810",
      "date": "2026-12-18T18:00Z",
      "name": "CHI @ OTT",
-     "state": "in",
-     "detail": "0:03 - 2nd",
-     "done": false,
+     "state": "post",
+     "detail": "Final",
+     "done": true,
      "teams": [
       {
        "home": true,
        "abbr": "OTT",
        "name": "Ottawa Senators",
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
-       "score": "0",
+       "score": "1",
        "winner": false,
-       "record": "22-9-5"
+       "record": "22-10-5"
       },
       {
        "home": false,
        "abbr": "CHI",
        "name": "Chicago Blackhawks",
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
-       "score": "1",
-       "winner": false,
-       "record": "12-20-2"
+       "score": "5",
+       "winner": true,
+       "record": "13-20-2"
       }
      ]
     },

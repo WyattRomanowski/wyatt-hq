@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:52:54.970Z",
+ "updated": "2026-12-21T23:21:26.780Z",
  "leagues": {
   "nba": {
    "key": "nba",
@@ -867,9 +867,9 @@
      "id": "401892978",
      "date": "2026-12-21T19:00Z",
      "name": "WSH @ TOR",
-     "state": "pre",
-     "detail": "12/21 - 2:00 PM EST",
-     "done": false,
+     "state": "post",
+     "detail": "Final",
+     "done": true,
      "teams": [
       {
        "home": true,
@@ -878,16 +878,16 @@
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
        "score": "0",
        "winner": false,
-       "record": "12-19-6"
+       "record": "12-20-6"
       },
       {
        "home": false,
        "abbr": "WSH",
        "name": "Washington Capitals",
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-       "score": "0",
-       "winner": false,
-       "record": "18-15-0"
+       "score": "3",
+       "winner": true,
+       "record": "19-15-0"
       }
      ]
     },

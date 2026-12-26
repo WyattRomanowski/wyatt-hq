@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:21:38.414Z",
+ "updated": "2026-12-26T22:11:34.291Z",
  "leagues": {
   "nba": {
    "key": "nba",
@@ -295,27 +295,27 @@
      "id": "401910187",
      "date": "2026-12-26T18:00Z",
      "name": "POR @ WSH",
-     "state": "in",
-     "detail": "7:53 - 1st",
-     "done": false,
+     "state": "post",
+     "detail": "Final",
+     "done": true,
      "teams": [
       {
        "home": true,
        "abbr": "WSH",
        "name": "Washington Wizards",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-       "score": "13",
-       "winner": false,
-       "record": "11-20"
+       "score": "123",
+       "winner": true,
+       "record": "12-20"
       },
       {
        "home": false,
        "abbr": "POR",
        "name": "Portland Trail Blazers",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-       "score": "6",
+       "score": "113",
        "winner": false,
-       "record": "17-13"
+       "record": "17-14"
       }
      ]
     },
@@ -323,8 +323,8 @@
      "id": "401910188",
      "date": "2026-12-26T20:30Z",
      "name": "CHA @ ATL",
-     "state": "pre",
-     "detail": "12/26 - 3:30 PM EST",
+     "state": "in",
+     "detail": "2:18 - 3rd",
      "done": false,
      "teams": [
       {
@@ -332,7 +332,7 @@
        "abbr": "ATL",
        "name": "Atlanta Hawks",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-       "score": "0",
+       "score": "87",
        "winner": false,
        "record": "18-11"
       },
@@ -341,7 +341,7 @@
        "abbr": "CHA",
        "name": "Charlotte Hornets",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-       "score": "0",
+       "score": "85",
        "winner": false,
        "record": "11-18"
       }
@@ -1355,8 +1355,8 @@
      "id": "401873145",
      "date": "2026-12-26T21:30Z",
      "name": "CIN @ IND",
-     "state": "pre",
-     "detail": "12/26 - 4:30 PM EST",
+     "state": "in",
+     "detail": "10:51 - 2nd",
      "done": false,
      "teams": [
       {
@@ -1364,7 +1364,7 @@
        "abbr": "IND",
        "name": "Indianapolis Colts",
        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-       "score": "0",
+       "score": "6",
        "winner": false,
        "record": "4-10"
       },
@@ -1373,7 +1373,7 @@
        "abbr": "CIN",
        "name": "Cincinnati Bengals",
        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-       "score": "0",
+       "score": "10",
        "winner": false,
        "record": "9-5"
       }

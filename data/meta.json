@@ -1,32 +1,30 @@
 {
  "modules": {
   "weather": {
-   "ok": false,
-   "at": "2026-12-28T10:35:17.708Z",
-   "errors": 0,
-   "failedAt": "2026-12-28T21:08:56.433Z",
-   "error": "429 https://api.open-meteo.com/v1/forecast?latitude=42.4801&longitude=-71.1062&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,is_day&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,pre"
+   "ok": true,
+   "at": "2026-12-29T03:40:08.153Z",
+   "errors": 0
   },
   "quotes": {
    "ok": true,
-   "at": "2026-12-28T21:08:56.590Z",
+   "at": "2026-12-29T03:40:08.523Z",
    "errors": 0
   },
   "sports": {
    "ok": true,
-   "at": "2026-12-28T21:08:57.049Z",
+   "at": "2026-12-29T03:40:09.388Z",
    "errors": 0
   },
   "news": {
    "ok": true,
-   "at": "2026-12-28T21:08:57.583Z",
+   "at": "2026-12-29T03:40:10.268Z",
    "errors": 1
   },
   "fun": {
    "ok": true,
-   "at": "2026-12-28T21:09:00.037Z",
+   "at": "2026-12-29T03:40:12.585Z",
    "errors": 0
   }
  },
- "updated": "2026-12-28T21:09:00.759Z"
+ "updated": "2026-12-29T03:40:13.364Z"
 }

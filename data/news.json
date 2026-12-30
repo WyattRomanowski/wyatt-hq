@@ -1,50 +1,65 @@
 {
- "updated": "2026-12-30T15:22:23.210Z",
+ "updated": "2026-12-30T21:30:31.778Z",
  "errors": [
-  "The Guardian US: 403 https://www.theguardian.com/us-news/us-politics/rss",
-  "Boston Globe: 429 https://news.google.com/rss/search?q=site%3Abostonglobe.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en"
+  "The Guardian US: 403 https://www.theguardian.com/us-news/us-politics/rss"
  ],
  "sections": {
   "politics": [
    {
-    "t": "Dem governor snubs teachers unions and draws fire for joining Trump-backed program",
-    "url": "https://www.foxnews.com/politics/dem-governor-snubs-teachers-unions-draws-fire-joining-trump-backed-program",
-    "ts": 1798643844000,
-    "summary": "Incoming Michigan Senate Majority Leader Darrin Camilleri blasts Gov. Gretchen Whitmer's opt-in to Trump's voucher scheme as a threat to public schools.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "Supreme Court handed Trump two big losses in 2026 as Dems schemed to pack bench",
-    "url": "https://nypost.com/2026/12/30/us-news/supreme-court-handed-trump-two-big-losses-in-2026-as-dems-schemed-to-pack-bench/",
-    "ts": 1798643589000,
-    "summary": "President Trump has racked up considerable losses on signature policy objectives from the Supreme Court despite it being dominated by GOP-appointed justices.",
-    "src": "NY Post",
-    "lean": "R"
-   },
-   {
-    "t": "Lindsay Clancy back in court ahead of second murder trial",
-    "url": "https://thehill.com/homenews/state-watch/6307583-lindsay-clancy-back-in-court-ahead-of-second-murder-trial/",
-    "ts": 1798643024000,
-    "summary": "Lindsay Clancy is back in Plymouth Superior Court on Wednesday for a status conference hearing.",
-    "src": "The Hill",
-    "lean": "C"
-   },
-   {
-    "t": "If there’s a Phase 2 in Cuba, let Congress vote on it",
-    "url": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4847120/us-strikes-cuba-let-congress-vote/",
-    "ts": 1798642800000,
-    "summary": "American F-35s bombed a shipyard in Havana early on Monday. Hours later, President Donald Trump called it Phase 1 and said, “Phase 1 is not the end.” Then what is? The administration says the site built and stored attack drones that could t",
+    "t": "Lawyer at firm Trump targeted allegedly used sex to compromise US diplomats for China: Report",
+    "url": "https://www.washingtonexaminer.com/news/justice/4848105/wilmerhale-lawyer-chinese-espionage-trump-security-clearances/",
+    "ts": 1798665883000,
+    "summary": "The year before President Donald Trump sought to suspend security clearances at WilmerHale, the law firm reportedly fired a lawyer accused of using sex to try to compromise U.S. diplomats on behalf of Chinese intelligence. The Justice Depar",
     "src": "Washington Examiner",
     "lean": "R"
    },
    {
+    "t": "Live updates: Trump vetoes 3 bills; DSA hails Cuba as ‘alternative’ to US imperialism as Dems prepare to take majorities",
+    "url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
+    "ts": 1798665127000,
+    "summary": "President Trump vetoed three pieces of legislation Wednesday, including tweaks to a bipartisan permitting reform package and a measure that aimed to complete a Colorado water infrastructure project. Trump said in a veto message the changes ",
+    "src": "The Hill",
+    "lean": "C"
+   },
+   {
+    "t": "Trump claims ‘strong feeling’ Putin wants peace in latest call — after blasting Zelensky",
+    "url": "https://nypost.com/2026/12/30/us-news/trump-claims-strong-feeling-putin-wants-peace-in-latest-call-after-blasting-zelensky/",
+    "ts": 1798665103000,
+    "summary": "Wednesday's call came just before the second of three holiday cease-fires between Russia and Ukraine.",
+    "src": "NY Post",
+    "lean": "R"
+   },
+   {
+    "t": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
+    "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798664688000,
+    "summary": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court.",
+    "src": "BBC US",
+    "lean": "C"
+   },
+   {
     "t": "Trump says U.S. is having \"extremely good talks\" with Cuba",
     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-    "ts": 1798641780000,
+    "ts": 1798663573000,
     "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
     "src": "CBS News",
     "lean": "C"
+   },
+   {
+    "t": "Ro Khanna and Andy Beshear plan to announce presidential runs in January",
+    "url": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234",
+    "ts": 1798660456000,
+    "summary": "The moves would be the first serious steps in a potentially crowded 2028 Democratic primary.",
+    "src": "Politico",
+    "lean": "C"
+   },
+   {
+    "t": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
+    "url": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
+    "ts": 1798654990000,
+    "summary": "New York City officials say no credible threats loom over the Times Square New Year's Eve ball drop, citing a heightened environment from the Iran war.",
+    "src": "Fox News",
+    "lean": "R"
    },
    {
     "t": "Trump promises a 'free Cuba' at meeting of Latin American allies",
@@ -52,86 +67,6 @@
     "ts": 1798633172000,
     "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
     "src": "NPR",
-    "lean": "C"
-   },
-   {
-    "t": "Six dead during US East Coast storm as West Coast braces for own disruption",
-    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798632119000,
-    "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-    "src": "BBC US",
-    "lean": "C"
-   },
-   {
-    "t": "Everyone Hates Citizens United. This Democrat Has A Plan To Overturn It.",
-    "url": "https://www.huffpost.com/entry/citizens-united-democrat-plan-overturn_n_6b2d25aae4b08783e276f4e2",
-    "ts": 1798632019000,
-    "summary": "Rep. Chris Deluzio (D-Pa.) wants to overturn the ruling and strip the court of jurisdiction to hear challenges to laws regulating campaign finance.",
-    "src": "HuffPost",
-    "lean": "L"
-   },
-   {
-    "t": "What’s next after the Cuba strikes",
-    "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
-    "ts": 1798541100000,
-    "summary": "What’s next after the Cuba strikes lead image",
-    "src": "Politico",
-    "lean": "C"
-   },
-   {
-    "t": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
-    "url": "https://www.foxnews.com/politics/chinas-closest-spy-foothold-us-soil-comes-focus-after-trumps-cuba-strikes",
-    "ts": 1798642441000,
-    "summary": "The White House claims Beijing runs three signals intelligence facilities in Cuba, but researchers say evidence does not prove China operates Bejucal.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "White House reveals plan to ‘destroy threats’ from outer space — including nukes",
-    "url": "https://nypost.com/2026/12/30/us-news/white-house-reveals-plan-to-destroy-threats-from-space-including-nukes/",
-    "ts": 1798642574000,
-    "summary": "The White House is calling for capabilities to deter \"potential or actual placement of nuclear weapons in space\" -- something that Russia has reportedly been considering doing for years.",
-    "src": "NY Post",
-    "lean": "R"
-   },
-   {
-    "t": "Jacky Liang’s killing should shame a city that let its police force atrophy",
-    "url": "https://thehill.com/opinion/criminal-justice/6289959-ny-police-understaffing-safety/",
-    "ts": 1798642800000,
-    "summary": "America’s biggest cities need cops, but in places like New York, officers have been devalued and defunded.",
-    "src": "The Hill",
-    "lean": "C"
-   },
-   {
-    "t": "Trump is building a route around Russia. Moscow’s spy chief praised the country that stayed out",
-    "url": "https://www.washingtonexaminer.com/op-eds/4847147/georgia-china-relations-trump-route/",
-    "ts": 1798642800000,
-    "summary": "Russia’s foreign intelligence chief does not hand out many compliments. On Dec. 17, he gave one to the country where I was born, the former Soviet republic of Georgia. Speaking in Moscow, Sergei Naryshkin told security chiefs from former So",
-    "src": "Washington Examiner",
-    "lean": "R"
-   },
-   {
-    "t": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
-    "url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/",
-    "ts": 1798635231000,
-    "summary": "For politicians eyeing 2028 presidential runs, the strikes on Cuba presented an early test of where they stand on foreign policy.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
-    "url": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
-    "ts": 1798632174000,
-    "summary": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba.",
-    "src": "NPR",
-    "lean": "C"
-   },
-   {
-    "t": "Google says cutting-edge AI code stolen in Christmas hack",
-    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798627655000,
-    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-    "src": "BBC US",
     "lean": "C"
    },
    {
@@ -143,67 +78,67 @@
     "lean": "L"
    },
    {
-    "t": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
-    "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
-    "ts": 1798507800000,
-    "summary": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
-    "src": "Politico",
-    "lean": "C"
-   },
-   {
-    "t": "Nikki Haley speaks out against Cuba strike, says GOP must 'focus on what makes our party strong'",
-    "url": "https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong",
-    "ts": 1798639099000,
-    "summary": "Nikki Haley breaks with Donald Trump over his Cuba attack, calling the strikes unnecessary and urging sanctions on Russia and pushback on China instead.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "RFK Jr. reveals MAHA’s biggest achievement so far",
-    "url": "https://nypost.com/2026/12/30/health/rfk-jr-reveals-mahas-biggest-achievement-so-far/",
-    "ts": 1798631940000,
-    "summary": "The Post caught up with the health secretary on the red carpet of a glitzy launch of a new group aimed at taking MAHA global.",
-    "src": "NY Post",
-    "lean": "R"
-   },
-   {
-    "t": "2 National Guard fighter jets collide on Arizona tarmac",
-    "url": "https://thehill.com/policy/defense/6307719-arizona-national-guard-fighter-jet-collision-tucson/",
-    "ts": 1798642105000,
-    "summary": "Two National Guard F-16 fighter jets collided and caught fire Tuesday on the runway at Tucson International Airport in Arizona. The aircraft were assigned to the 162nd Wing and the pilots are undergoing medical evaluation, according to the ",
-    "src": "The Hill",
-    "lean": "C"
-   },
-   {
-    "t": "Socialist white people of DSA want Cuban people to suffer from communism",
-    "url": "https://www.washingtonexaminer.com/opinion/4847561/socialists-dsa-want-cuban-people-to-suffer-communism/",
-    "ts": 1798641950000,
-    "summary": "President Donald Trump’s decision to order strikes against the communist regime in Cuba drew the ire of the socialists and communists currently inhabiting the United States. They quickly jumped into action after news of the strikes broke. T",
+    "t": "Al Green accuses legacy media of siding with Trump on impeachment",
+    "url": "https://www.washingtonexaminer.com/news/house/4848039/al-green-media-siding-with-trump-impeachment/",
+    "ts": 1798664310000,
+    "summary": "Rep. Al Green (D-TX) accused legacy news organizations of siding with President Donald Trump to stifle efforts to impeach him, arguing that press coverage has largely sought to minimize growing calls for Congress to remove the president fro",
     "src": "Washington Examiner",
     "lean": "R"
    },
    {
-    "t": "Netanyahu refusing to leave prime minister's residence, citing security",
-    "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
-    "ts": 1798628295000,
-    "summary": "Israeli Prime Minister Gadi Eisenkot is staying in a Jerusalem hotel as Benjamin Netanyahu remains in the prime minister's residence.",
+    "t": "Tillis: Trump’s ‘wars of choice’ a ‘recipe for another disaster’ in 2028 election",
+    "url": "https://thehill.com/homenews/senate/6308692-tillis-warns-trump-military-wars/",
+    "ts": 1798664268000,
+    "summary": "Outgoing Sen. Thom Tillis (R-N.C.) called President Trump’s recent military campaigns “wars of choice,” warning that they could create a “recipe for another disaster” for Republicans in the 2028 presidential election. “President Trump has d",
+    "src": "The Hill",
+    "lean": "C"
+   },
+   {
+    "t": "House Dems who backed bill cutting off US force against Cuba took free trips to Havana",
+    "url": "https://nypost.com/2026/12/30/us-news/house-dems-who-backed-bill-cutting-off-us-force-against-cuba-took-free-trips-to-havana/",
+    "ts": 1798662723000,
+    "summary": "WASHINGTON — Rep. Ilhan Omar (D-Minn.) and other left-wing Dems who backed a bill that would have halted any use of taxpayer funds for US military force against Cuba took all-expenses-paid trips to Havana to meet with top officials from the",
+    "src": "NY Post",
+    "lean": "R"
+   },
+   {
+    "t": "Watch: On the ground in Cuba after US strikes",
+    "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+    "ts": 1798660743000,
+    "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+    "src": "BBC US",
+    "lean": "C"
+   },
+   {
+    "t": "Nvidia staff \"paid off\" in smuggling scheme, investor lawsuit says",
+    "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/",
+    "ts": 1798659759000,
+    "summary": "Super Micro Computer, a California server maker and major Nvidia customer, has been accused in the lawsuit of misleading investors and violating securities laws.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "Five moments that defined the U.S.-Cuba relationship",
-    "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-    "ts": 1798627500000,
-    "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-    "src": "NPR",
+    "t": "What’s next after the Cuba strikes",
+    "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
+    "ts": 1798541100000,
+    "summary": "What’s next after the Cuba strikes lead image",
+    "src": "Politico",
     "lean": "C"
    },
    {
-    "t": "Trump says US talking to Cuba 'on daily basis' after strikes",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798616068000,
-    "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-    "src": "BBC US",
+    "t": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+    "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+    "ts": 1798651837000,
+    "summary": "Donald Trump says Vladimir Putin wants peace as Russia and Ukraine begin a 1,404-prisoner exchange timed to the 48-hour New Year's ceasefire.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
+    "ts": 1798632174000,
+    "summary": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba.",
+    "src": "NPR",
     "lean": "C"
    },
    {
@@ -215,67 +150,67 @@
     "lean": "L"
    },
    {
-    "t": "‘A very large wager’: Rubio places a political bet on Cuba",
-    "url": "https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963",
-    "ts": 1798502560000,
-    "summary": "His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started to take focus.",
-    "src": "Politico",
-    "lean": "C"
-   },
-   {
-    "t": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
-    "url": "https://www.foxnews.com/politics/democrats-attack-trump-cuba-strike-clinton-obama-biden-bypassed-congress",
-    "ts": 1798635642000,
-    "summary": "Donald Trump's Cuba strike on Truth Social claimed to target drones and missiles, but Chuck Schumer says the Gang of Eight was never briefed in advance.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "Israelis told Trump that Iran sent drones to Cuba — and they could be used to target Mar-a-Lago",
-    "url": "https://nypost.com/2026/12/29/us-news/israelis-told-trump-that-iran-sent-drones-to-cuba-and-they-could-be-used-to-target-mar-a-lago/",
-    "ts": 1798606398000,
-    "summary": "President Trump revealed Tuesday that Iran may be the source of some of Cuba’s offensive arsenal, hours after a report surfaced that Israeli intelligence had pointed him to Tehran last year...",
-    "src": "NY Post",
-    "lean": "R"
-   },
-   {
-    "t": "El-Sayed, Andrews joining Sanders on Senate Health panel",
-    "url": "https://thehill.com/homenews/senate/6307530-el-sayed-andrews-join-help-committee/",
-    "ts": 1798641697000,
-    "summary": "Sens.-elect Abdul El-Sayed (D-Mich.) and Annie Andrews (D-S.C.) will join Sen. Bernie Sanders (I-Vt.) on the Senate Health, Education, Labor and Pensions (HELP) Committee next month, as Democrats prepare to make healthcare reform a central ",
-    "src": "The Hill",
-    "lean": "C"
-   },
-   {
-    "t": "Trump announces New Year’s Eve Russia-Ukraine prisoner swap after call with Putin",
-    "url": "https://www.washingtonexaminer.com/news/white-house/4847636/trump-announces-new-years-eve-russia-ukraine-prisoner-swap-after-call-with-putin/",
-    "ts": 1798641883000,
-    "summary": "President Donald Trump announced that Russian President Vladimir Putin will release another 1,000 prisoners detained during the Russia–Ukraine war before the end of the year. Trump made the announcement on Truth Social Wednesday, after spea",
+    "t": "Utah approves $6.1 billion data center tax incentive deal with Google amid national backlash",
+    "url": "https://www.washingtonexaminer.com/policy/technology/4847803/utah-data-center-tax-incentive-deal-google/",
+    "ts": 1798662383000,
+    "summary": "A Utah state board has approved a $6.1 billion tax incentive deal for Google to build over a dozen data centers in Beaver County. The state’s inland port authority unanimously voted to greenlight a deal that would give Google an incentive t",
     "src": "Washington Examiner",
     "lean": "R"
    },
    {
-    "t": "Paid early access to Trump posts likely unconstitutional, judge says",
-    "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
-    "ts": 1798592502000,
-    "summary": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them.",
+    "t": "Trump vetoes Boebert water bill, permitting reform tweaks",
+    "url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/",
+    "ts": 1798664095000,
+    "summary": "President Trump vetoed three bills Wednesday, including tweaks to a bipartisan permitting reform package and a measure that aimed to complete a Colorado water infrastructure project championed by former Rep. Lauren Boebert (R-Colo.). One of",
+    "src": "The Hill",
+    "lean": "C"
+   },
+   {
+    "t": "Texas comptroller demands refund of state’s $215 million Israel Bonds investment",
+    "url": "https://nypost.com/2026/12/30/us-news/texas-comptroller-demands-refund-of-states-215-million-israel-bonds-investment/",
+    "ts": 1798661822000,
+    "summary": "Don Huffines, outgoing comptroller of Texas, demanded that Israel refund his state’s investment in Israeli debt securities, which he called “a poor fit for public money,” and said that he wants to put “Texas first.”",
+    "src": "NY Post",
+    "lean": "R"
+   },
+   {
+    "t": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+    "ts": 1798656564000,
+    "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+    "src": "BBC US",
+    "lean": "C"
+   },
+   {
+    "t": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+    "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+    "ts": 1798649731000,
+    "summary": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "How the social safety net has shrunk under Trump",
-    "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-    "ts": 1798624800000,
-    "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
-    "src": "NPR",
+    "t": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+    "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
+    "ts": 1798507800000,
+    "summary": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
+    "src": "Politico",
     "lean": "C"
    },
    {
-    "t": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-    "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798611002000,
-    "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-    "src": "BBC US",
+    "t": "FLASHBACK: Inside AOC's Soros-backed trip through Latin America — from luxury hotels to communist meetings",
+    "url": "https://www.foxnews.com/politics/flashback-inside-aocs-soros-backed-trip-latin-america-luxury-hotels-communist-meetings",
+    "ts": 1798646458000,
+    "summary": "Alexandria Ocasio-Cortez's Soros-funded Latin America trip included luxury hotels and meetings with Communist Party officials, congressional filings show.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Five moments that defined the U.S.-Cuba relationship",
+    "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+    "ts": 1798627500000,
+    "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+    "src": "NPR",
     "lean": "C"
    },
    {
@@ -287,36 +222,156 @@
     "lean": "L"
    },
    {
-    "t": "Meet the 2028 holiday power brokers",
-    "url": "https://www.politico.com/video/2026/12/28/meet-the-2028-holiday-power-brokers-2262222",
-    "ts": 1798454700000,
-    "summary": "Meet the 2028 holiday power brokers lead image",
+    "t": "China purged all but two of its full generals and admirals in ‘record-breaking’ shakedown: Pentagon",
+    "url": "https://www.washingtonexaminer.com/policy/defense/4848099/china-purge-generals-admirals/",
+    "ts": 1798661666000,
+    "summary": "All but two of the People’s Liberation Army’s full generals and admirals at the start of 2024 had been removed by January 2026, a report from the Pentagon focusing on the development of the Chinese military in 2025 found. Chinese President ",
+    "src": "Washington Examiner",
+    "lean": "R"
+   },
+   {
+    "t": "Melania Trump shares retraction notice of story quoting tennis legend",
+    "url": "https://thehill.com/homenews/administration/6308653-melania-trump-sportskeeda-retraction/",
+    "ts": 1798663452000,
+    "summary": "First lady Melania Trump on Wednesday shared a retraction notice from an outlet for an article that contained “an unsubstantiated claim.” The first lady shared the “retraction notice” to social platform X on Wednesday afternoon, along with ",
+    "src": "The Hill",
+    "lean": "C"
+   },
+   {
+    "t": "Netanyahu denies warning Trump about Cuba’s drone program, claims Israel didn’t know of threat",
+    "url": "https://nypost.com/2026/12/30/world-news/netanyahu-denies-warning-trump-about-cubas-drone-program-claims-israel-didnt-know-of-threat/",
+    "ts": 1798660854000,
+    "summary": "Former Israeli Prime Minister Benjamin Netanyahu has claimed he neither warned President Trump about Cuba nor knew there was anything to warn him about after a report emerged that Israeli intelligence flagged Iranian drones on the Communist",
+    "src": "NY Post",
+    "lean": "R"
+   },
+   {
+    "t": "California reels from another winter storm as New Year's parade faces uncertainty",
+    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798654162000,
+    "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+    "src": "BBC US",
+    "lean": "C"
+   },
+   {
+    "t": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
+    "url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/",
+    "ts": 1798635231000,
+    "summary": "For politicians eyeing 2028 presidential runs, the strikes on Cuba presented an early test of where they stand on foreign policy.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "‘A very large wager’: Rubio places a political bet on Cuba",
+    "url": "https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963",
+    "ts": 1798502560000,
+    "summary": "His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started to take focus.",
     "src": "Politico",
     "lean": "C"
+   },
+   {
+    "t": "Florida readies pardon-proof Raúl Castro case if brought to US, probes DSA-Cuba ties",
+    "url": "https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties",
+    "ts": 1798646211000,
+    "summary": "James Uthmeier says a Florida murder warrant against Raul Castro blocks any presidential pardon as Trump's Cuba strikes hit missile sites near Key West.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "How the social safety net has shrunk under Trump",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+    "ts": 1798624800000,
+    "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+    "src": "NPR",
+    "lean": "C"
+   },
+   {
+    "t": "Trump Was Briefed On Israeli Intelligence Asserting A Cuba Drone Threat, Sources Say",
+    "url": "https://www.huffpost.com/entry/trump-israel-intelligence-cuba-drone-threat_n_6b342768e4b01dd576d7ec6b",
+    "ts": 1798580572000,
+    "summary": "Members of Trump’s national security team informed him of the Israeli intelligence over the summer of 2025 during a series of Oval Office meetings.",
+    "src": "HuffPost",
+    "lean": "L"
    }
   ],
   "business": [
    {
-    "t": "I got my kids interested in hobbies I like, including crochet and cross-stitch. Here's how I did it.",
-    "url": "https://www.businessinsider.com/how-to-share-adult-hobbies-with-kids-crochet-cross-stitch-2026-12",
-    "ts": 1798643581000,
-    "summary": "I started sharing my hobbies with my daughters when they were 4. Now we crochet, cross-stitch, and do jigsaw puzzles together.",
+    "t": "I did almost every major attraction on the Canadian side of Niagara Falls. Here are 5 that were worth it and 3 I'd skip next time.",
+    "url": "https://www.businessinsider.com/niagara-falls-best-activities-tours-what-to-skip-canada-2026-12",
+    "ts": 1798663475000,
+    "summary": "I visited the Canadian side of Niagara Falls and tried most of the major attractions. I loved the helicopter tour, but wouldn't do the zip line again.",
     "src": "Business Insider",
     "lean": "L"
    },
    {
+    "t": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+    "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+    "ts": 1798662060000,
+    "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+    "src": "MarketWatch",
+    "lean": "C"
+   },
+   {
+    "t": "Snapchat parent agrees to pay up to $500M, add youth safety controls in multistate settlement",
+    "url": "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
+    "ts": 1798656930000,
+    "summary": "Snapchat’s parent company will pay about $350 million—and up to $500 million if more states join—and roll out time limits and quiet hours for teens.",
+    "src": "Fox Business",
+    "lean": "R"
+   },
+   {
     "t": "Restaurant bankruptcies hit record high in 2026",
     "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-    "ts": 1798641776000,
+    "ts": 1798652368000,
     "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
     "src": "CNBC",
     "lean": "C"
    },
    {
-    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "ts": 1798641000000,
-    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "t": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
+    "url": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12",
+    "ts": 1798657886000,
+    "summary": "Elon Musk said a \"dispute\" between his companies and Anthropic was quickly resolved and that his relationship with the rival AI company is positive.",
+    "src": "Business Insider",
+    "lean": "L"
+   },
+   {
+    "t": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+    "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+    "ts": 1798661700000,
+    "summary": "“Sometimes I wonder whether wealthier Americans should trade places with people like me.”",
+    "src": "MarketWatch",
+    "lean": "C"
+   },
+   {
+    "t": "Millions of Americans to get a pay bump in days — states with minimum wage increases for 2027",
+    "url": "https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027",
+    "ts": 1798651468000,
+    "summary": "An Economic Policy Institute analysis finds 16 states raising minimum wages Jan. 1, 2027, boosting pay for 6.6 million workers by an average $645 a year.",
+    "src": "Fox Business",
+    "lean": "R"
+   },
+   {
+    "t": "Starbucks to test new food items in 2027 as turnaround gains steam",
+    "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+    "ts": 1798552985000,
+    "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+    "src": "CNBC",
+    "lean": "C"
+   },
+   {
+    "t": "Trump signs ban on prediction market death bets",
+    "url": "https://www.businessinsider.com/trump-signs-prediction-market-death-bets-ban-law-2026-12",
+    "ts": 1798655958000,
+    "summary": "Prediction markets will no longer be allowed to offer trades tied to terrorism, war, US military operations, or individual deaths.",
+    "src": "Business Insider",
+    "lean": "L"
+   },
+   {
+    "t": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+    "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+    "ts": 1798661460000,
+    "summary": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
     "src": "MarketWatch",
     "lean": "C"
    },
@@ -329,26 +384,26 @@
     "lean": "R"
    },
    {
-    "t": "7 mistakes to avoid when meeting someone new, according to etiquette experts",
-    "url": "https://www.businessinsider.com/mistakes-to-avoid-when-meeting-someone-new-etiquette-expert-tips-2026-12",
-    "ts": 1798643544000,
-    "summary": "From monopolizing the conversation to hugging someone you just met, these are the mistakes etiquette experts say to avoid when meeting someone new.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "Starbucks to test new food items in 2027 as turnaround gains steam",
-    "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-    "ts": 1798552985000,
-    "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+    "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+    "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+    "ts": 1798543170000,
+    "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
     "src": "CNBC",
     "lean": "C"
    },
    {
-    "t": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
-    "url": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
-    "ts": 1798639200000,
-    "summary": "Juggling retirement planning with saving and paying off debt can be tough — but not impossible.",
+    "t": "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+    "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+    "ts": 1798653844000,
+    "summary": "Both critics and defenders have weighed in on Meta exec Alexandr Wang's comments, which included the R-word.",
+    "src": "Business Insider",
+    "lean": "L"
+   },
+   {
+    "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "ts": 1798660800000,
+    "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
     "src": "MarketWatch",
     "lean": "C"
    },
@@ -361,26 +416,26 @@
     "lean": "R"
    },
    {
-    "t": "I ranked 13 fast-food double cheeseburgers. The best offered big flavor for an affordable price.",
-    "url": "https://www.businessinsider.com/best-fast-food-double-cheeseburger-ranked-taste-test",
-    "ts": 1798640822000,
-    "summary": "I tried 13 fast-food double cheeseburgers and ranked them based on taste and value.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-    "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-    "ts": 1798543170000,
-    "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+    "t": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+    "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+    "ts": 1798462841000,
+    "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
     "src": "CNBC",
     "lean": "C"
    },
    {
-    "t": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "ts": 1798636500000,
-    "summary": "“He has given them until March 2027 to move out.”",
+    "t": "Epic CEO doesn't think 'low quality' vibe-coded games will become the standard",
+    "url": "https://www.businessinsider.com/epic-ceo-tim-sweeney-ai-vibe-coded-games-not-threat-2026-12",
+    "ts": 1798652977000,
+    "summary": "On Wednesday, Epic Games CEO Tim Sweeney said he doesn't believe the gaming industry will embrace a quantity-over-quality mindset as a result of AI.",
+    "src": "Business Insider",
+    "lean": "L"
+   },
+   {
+    "t": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+    "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+    "ts": 1798660800000,
+    "summary": "“I don’t like the idea of him being retired while I’m still working.”",
     "src": "MarketWatch",
     "lean": "C"
    },
@@ -393,26 +448,26 @@
     "lean": "R"
    },
    {
-    "t": "I paid nearly $1,000 to travel on Amtrak in business class and in a roomette. One upgrade was a disappointment.",
-    "url": "https://www.businessinsider.com/amtrak-business-class-vs-roomette-upgrade-worth-it",
-    "ts": 1798640221000,
-    "summary": "On a recent Amtrak trip from New York to Chicago, I booked business class. But it wasn't worth the upgrade, unlike the roomette.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-    "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-    "ts": 1798462841000,
-    "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+    "t": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+    "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+    "ts": 1798033898000,
+    "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
     "src": "CNBC",
     "lean": "C"
    },
    {
-    "t": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-    "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-    "ts": 1798633800000,
-    "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+    "t": "They learned the hard way that pushing through burnout doesn't work. Here's what helped them recover.",
+    "url": "https://www.businessinsider.com/overcoming-burnout-mindset-recovery-strategies-2026-12",
+    "ts": 1798652049000,
+    "summary": "From a caregiver working in tech to a single mom on a two-year job search, five people share the mindset shifts that helped them recover from burnout.",
+    "src": "Business Insider",
+    "lean": "L"
+   },
+   {
+    "t": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+    "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+    "ts": 1798659720000,
+    "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow ",
     "src": "MarketWatch",
     "lean": "C"
    },
@@ -425,26 +480,26 @@
     "lean": "R"
    },
    {
-    "t": "I moved from Florida to Colombia with my husband and 2 kids. I make less money, but I feel richer.",
-    "url": "https://www.businessinsider.com/moving-florida-colombia-family-quality-of-life-2026-12",
-    "ts": 1798638301000,
-    "summary": "I closed my Orlando business and moved to Colombia with my husband and two kids. I now work fewer hours and prioritize family time.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-    "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-    "ts": 1798033898000,
-    "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+    "t": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+    "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+    "ts": 1797974362000,
+    "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
     "src": "CNBC",
     "lean": "C"
    },
    {
-    "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "ts": 1798632900000,
-    "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+    "t": "I've been to all 20 regions in Italy. The whole country has great food, but one region is a step above the rest.",
+    "url": "https://www.businessinsider.com/best-part-of-italy-for-food-emilia-romagna-region-2026-12",
+    "ts": 1798651748000,
+    "summary": "After visiting all 20 regions of Italy, my favorite for food is Emilia-Romagna. This region has the best cheese, truffles, tortellini, and tomatoes.",
+    "src": "Business Insider",
+    "lean": "L"
+   },
+   {
+    "t": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+    "ts": 1798659660000,
+    "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
     "src": "MarketWatch",
     "lean": "C"
    },
@@ -457,26 +512,26 @@
     "lean": "R"
    },
    {
-    "t": "Billionaire Ray Dalio gives $60 million to Trump Accounts for kids in his home state",
-    "url": "https://www.businessinsider.com/ray-dalio-gives-60-million-connecticut-kids-trump-accounts-2026-12",
-    "ts": 1798637502000,
-    "summary": "Ray and Barbara Dalio have put $250 into investment accounts for nearly 230,000 Connecticut children.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-    "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-    "ts": 1797974362000,
-    "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+    "t": "Capital One to buy Cars.com for about $993 million",
+    "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+    "ts": 1797887155000,
+    "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
     "src": "CNBC",
     "lean": "C"
    },
    {
-    "t": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
-    "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
-    "ts": 1798632060000,
-    "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
+    "t": "13 times US presidents conducted military operations without congressional authorization",
+    "url": "https://www.businessinsider.com/military-operations-without-authorization-from-congress",
+    "ts": 1798648621000,
+    "summary": "Congress hasn't officially declared war since 1942. Presidents launched these military operations anyway.",
+    "src": "Business Insider",
+    "lean": "L"
+   },
+   {
+    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "ts": 1798659000000,
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
     "src": "MarketWatch",
     "lean": "C"
    },
@@ -489,84 +544,28 @@
     "lean": "R"
    },
    {
-    "t": "I paid off $50,000 in credit card debt in 2 years. 4 years later, I used the same tactics to buy a home on my own.",
-    "url": "https://www.businessinsider.com/paid-off-credit-card-debt-bought-a-home-2026-12",
-    "ts": 1798636321000,
-    "summary": "Lindsey Garito, 42, got serious about paying down her debt in 2018 and now owns a home.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "Capital One to buy Cars.com for about $993 million",
-    "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-    "ts": 1797887155000,
-    "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-    "src": "CNBC",
-    "lean": "C"
-   },
-   {
-    "t": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
-    "url": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
-    "ts": 1798632000000,
-    "summary": "In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”",
-    "src": "MarketWatch",
-    "lean": "C"
-   },
-   {
-    "t": "Ford F-Series marks 50 consecutive years as America's best-selling truck",
-    "url": "https://www.foxbusiness.com/lifestyle/ford-f-series-marks-50-consecutive-years-as-americas-best-selling-truck",
-    "ts": 1798542025000,
-    "summary": "With roughly 34 million trucks sold since 1977, Ford is leaning on bold engineering bets and lower-priced trims to keep its \"crown jewels\" on top.",
-    "src": "Fox Business",
-    "lean": "R"
-   },
-   {
-    "t": "4 key bets creator economy investors piled $7 billion into",
-    "url": "https://www.businessinsider.com/4-key-bets-creator-economy-investors-piled-7-billion-into-2026-12",
-    "ts": 1798635601000,
-    "summary": "Investors added over $7 billion in creator economy funding in 2026, investing in about half as many companies as a year ago but spending 37% more.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
     "t": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
     "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
     "ts": 1797790709000,
     "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
     "src": "CNBC",
     "lean": "C"
-   },
-   {
-    "t": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
-    "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
-    "ts": 1798631220000,
-    "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
-    "src": "MarketWatch",
-    "lean": "C"
-   },
-   {
-    "t": "Iconic retailer Carter’s closes nearly 40 stores, with 150 on the chopping block",
-    "url": "https://www.foxbusiness.com/retail/iconic-retailer-carters-closes-nearly-40-stores-150-chopping-block",
-    "ts": 1798497172000,
-    "summary": "After shuttering three OshKosh B’gosh stores on Christmas Eve, Carter’s is set to close nearly 40 locations in 2026 as part of a 150-store pullback.",
-    "src": "Fox Business",
-    "lean": "R"
    }
   ],
   "finance": [
    {
-    "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWmVFS2x2YS1INDRlLVpMTzBZMV9IZkRmeUFaeV9wSXVfdHZDNEowMTk1eEhlNDZhVWhQd0NvLVhRT1RRRDBwNVFoUUdhV3J0YXNWa2FNWHJUNFVMVFhIZ2drU2RRa21YeXVCUk1vbHFjSi1LVUt4UjIwQ3hTM2c5d0E1RW5WNzUzVUQ3VzhEdVhYNndjZUExaTRiYkJGckpjTU5OYmE5cERlODF0ek1BdGgxa1BadW1QU0lUQ3Z5YkhIVEN5cGpnWg?oc=5",
-    "ts": 1798641000000,
-    "summary": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart MarketWatch",
+    "t": "MarketWatch: Stock Market News - Financial News - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
+    "ts": 1798660578000,
+    "summary": "MarketWatch: Stock Market News - Financial News MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5",
-    "ts": 1798635598000,
-    "summary": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report Yahoo Finance",
+    "t": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5",
+    "ts": 1798656659000,
+    "summary": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -579,18 +578,18 @@
     "lean": "C"
    },
    {
-    "t": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do? - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbktpNFR4bDZoUGVaNGZDSHFXX1RtR0M4OFhtemZGNk45OVNuT3gyOXJhVUsxWFJ1V254aVJGUHplYlFMTzZoVW9Kc1pOZlRUbUlaNFJTODJQWXFPclFqVEJUT084UTVSd2I0d0xDZnB3c25YZ2poYzVHNFNuOW1sYVQxSmJRaXpPMjNhcmJuOFhQZHRvYTVQNmhmU3ltcDRrQXVKV2Z4Z0VsQ2ZCS2dXcFV0blBDQWVKY05xRDNKbC1fR3VtQmt6TG9NQkQta1p3?oc=5",
-    "ts": 1798636500000,
-    "summary": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do? MarketWatch",
+    "t": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’ - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
+    "ts": 1798659720000,
+    "summary": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’ MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Most stocks rise as traders weigh AI outlook, Cuba and Fed - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1VZc0F3a2ZUZldiV3VyVU5WNjVsclBiVUZzazU0anhtTWxWQmllMW5mMEY2MnpZT1hiNGpzOVI2TmhsZGVNbTdrQ0tycUhhaGlZWXJQRGIwN1lhcnF3QU5zMjk5UjlUMkZQeE90NW50M1ZGcVlwMzFyTUUzQkRIMV9tdElVQXo3X0k1Nm9ONmFWLXVKMkNUVFdFWTJQV3RRM29aM0hfUQ?oc=5",
-    "ts": 1798619960000,
-    "summary": "Most stocks rise as traders weigh AI outlook, Cuba and Fed Yahoo Finance",
+    "t": "SpaceX Stock Falls 3% After Embarrassing Grok Scandal - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWTFZcWpoajBUcWx6azBIQm1WX3J4X1RXRTFrbHpqN0Uzb3BrbS1SWFZMSDFjTzcyN1B6N3BYY0FxdXM0NjdOUHZDQTNUZF9iM09nWExRV201VGZqTlJaVE9DOU15U1JYZDdnTlBkb0pMMmZCRHBlNHI1S0dLRi1IckxWWnNuSXFwN3ltQUdpLVZ0VHRyRE42c2JkUk0yUjQ?oc=5",
+    "ts": 1798649227000,
+    "summary": "SpaceX Stock Falls 3% After Embarrassing Grok Scandal Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -605,16 +604,16 @@
    {
     "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? - MarketWatch",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWV9XTDFMNlE0WW5YMElWYXlBbXVlQVZkWjJUeGJ2RlF0T19ic0s0MkZTZC1XS0ZWM0FWUk9nTE9pZFFPR0VWR1VqaTZCUHByaUhOVDM4Zl9TU2w3V1g4VUhWQXBRd2pmNDZwUGpPWXdCVzl6TTlVeUR6TnkyR00zaDI1MVh0YmVValZWQjh5MWVHQy1rTDBiNnRiRkF0RDNKQUxyNGZiSlZUVmZrU0RqaUp3U21ZUndWdmc?oc=5",
-    "ts": 1798632900000,
+    "ts": 1798654500000,
     "summary": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUg4c2ZUUi1faGp0S3RrbDg0ckNoYXJJLVRWbUtQUXBlcXNWaFNvd0JTcDBCazJpRnlHRzYxZjJOdW9PcGJTUEphSXpqdDdjckQxbG53UUlwazRIdmJZdGlIbkxwM0lwVzdBM1dzdkFGVW5xYS04SDBKVkhwaWxLTHBfNVcwcURfZ1R4WmFabDVWNW5kVF9ldXEzaks5ZzRUdnc?oc=5",
-    "ts": 1798603344000,
-    "summary": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts Yahoo Finance",
+    "t": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkVObThZazRSTzI4YmYyY2ZhdmI0Ny1OS2QtMlF4MWthRXYyMXJ1SlZPU2llU3pXc05waGhaOXhSRURSUzhRTjh0SXdaYk15SFFPSFhKN2RTa1E1YTZYakJvSlpmZ19FN3FfeVgzcmUxaVRCY01temRnNUg1U0VJb2xUWEstZ3RhaHFqRUU4NHhZS09ncElWal9ycExuVVRVejNBUURVTUNsU2tyZUtTYXVwajQ3VnNMNzl3cUVtTUd4bFY2YkhiTmpVTU9vZ1BOcUxtZmhURWU?oc=5",
+    "ts": 1798648829000,
+    "summary": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -627,18 +626,18 @@
     "lean": "C"
    },
    {
-    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this? - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNy12cFlQT0I1b3VQM3dEWkxCdXJsZGtwSGRaZW9lNlJ2dGRySG5oVDRDQjBaTVcwTy03Tk9haUZPOEJSbVRYaDRLT2FSX25oZXcyeVZXQmtfT3J6QVFQeXZFMmVjbTB1SDVhRXBUNkNjTnREeEhzWlQyS0c1UmlVenZiOXdGNVpDdHR3cVl3cHhkUWNBM3VNdjNSTDRnWFFnMkJtakJTd3MyYjNHbHVqalpwNE4ya1k2WGVJSWFSSUhsUlZUYkZrSG13d1pIN1Qy?oc=5",
-    "ts": 1798629300000,
-    "summary": "My late brother left 70% of his estate to his favorite charities. How can I undo this? MarketWatch",
+    "t": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027. - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ013SWdFbFFBTlVIZUk5aHZMaUVxRXBrRlBmN19GLTQ1emMyaEYyNVVlSktfV09RRWZQZDJXbFJhOXNUZ2U0YmplNTIyMWY3V2hlVHRLc2JxRmlxdl9WZGQzeTkwNGhFcUV1dURDd2hScUx3SC1rby1iUVUyWW1ITWo2S0ZnRGVoNHluU0VTTlFQX3k1NjhaZGlTT0NMdTVLZm5jN211MkxEZnZvaU1WREtFOC1LWDkxZEpBZnRLY2FjbUF6dDM0V3d1aXNQdE0?oc=5",
+    "ts": 1798650060000,
+    "summary": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027. MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmFTZ2VKVUFoYmpGVmpEX1JsMVNtWWVrTWwyLW1HUEg1bHRoLTltR1NRV01zenNoVnVXN0xFaGJaVVdQX3lINGVvb3FNMGpnOE9zSjhtdVhvaHBsNmpVN2t4MEpaVWxUWGdTd2ZhX0d5RzhpN0dQQ3FKbVI4b3JCdkdSUkdIbUswbnNlanlYUVJKZTFBTXVUNG1mNkJicWs?oc=5",
-    "ts": 1798603344000,
-    "summary": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange Yahoo Finance",
+    "t": "Tesla is headed for its biggest annual stock decline since 2022 - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFlOczNUcFRQMmhOdm4xY0RXakJXNlJsN2NMZHdpRjMydzdiQ181MGJ6dnQwSndKdlA3SHVKdkJjYmNkdFlHc1FPSlZ3MmExUXZMMUlfM3ZVSGR0NXFxTThXc3dPQml3T1ZTMzdoQU5xdUlhVC04aEF4d2dUQ25pd0lOSENvcTB1NTNGem13WWxqMVRJY3FURE05Q1FpUXc5bnBrbzkzTldMY2ItMzNQNzlXdXhUa20zRG1qc3dQWGs?oc=5",
+    "ts": 1798644754000,
+    "summary": "Tesla is headed for its biggest annual stock decline since 2022 Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -651,18 +650,18 @@
     "lean": "C"
    },
    {
-    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025 - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
-    "ts": 1798594380000,
-    "summary": "Dow and S&P 500 see their first ‘death crosses’ since April 2025 MarketWatch",
+    "t": "The secret to value stocks’ blowout success in 2026 came from an unlikely source - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVQ2azF4TVR0eU5fU1lueUVhWmctT3BBa1prY3duTTltTzBBbGE3bEVOeGJUbHFUMkJJNWo5aXV6Z056WDRIQVBKTTFLZFdBaVZtX1BFYTRNM05Wel9jWFJfb1NfenFKOFZQSnFEa1VHOF9ibE1JV2hwd2FpaGstNGxYV0FuWGc5WTBodEQ3Qk4zSkkwN3laeVpjNWxuLWFaNGZMZmR6SWpETFJqZzV6eDZoOHdUbVBqeGdVSlZNOA?oc=5",
+    "ts": 1798644780000,
+    "summary": "The secret to value stocks’ blowout success in 2026 came from an unlikely source MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
-    "ts": 1798596420000,
-    "summary": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day Yahoo Finance",
+    "t": "Coinbase, Kraken single-stock perpetual futures temporarily blocked - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZGNEVl9VNUtnSHcwa09jVTUydnZZNWlFU24ySkQ1YzlrNXBsbGNXNmQ5LUlNankySnlhYlc3VmwtdUhiTDFRelBOemtsc196cnpubjVudUNKaDA2WTFBZkJxeXNGMlVtcVdUY3p5VkFhenZtSldvaThpYXJZZ0tEVURxeXpyUzdITjd4NXpJQzBRLWhuM2l4TXFScFFqLWhrakF1eEpsMWctbE5Fd2VlT3A1RQ?oc=5",
+    "ts": 1798642207000,
+    "summary": "Coinbase, Kraken single-stock perpetual futures temporarily blocked Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -675,18 +674,18 @@
     "lean": "C"
    },
    {
-    "t": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcXYyc3RnS2hvc0ptWU05Y09RMG1zZ1dJZTlZNHZPZjhHSFFaUDN3TDB4OEc4QWpIR21GeHFKS2ZIRnlYc0c3R2ZPaDE4aUVXWUNudTcxUUxZZ1BNNGp4S1pqRjMzOF9VSmxjajlOWV9lQ0hfcy02TlozT2lIM3RyX1lEMXNNYUNZQTVkT3Fmc3lOSVN6VnZjSHdBQlAyX0ZGZGRlWDg4RkM3aGFJNkpJWUExb1h5bTkyeVZqY0xSN3lKZzB5X2xyMEhvRFhNUG8zSlBuNlN0OEVBZw?oc=5",
-    "ts": 1798572780000,
-    "summary": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way MarketWatch",
+    "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWmVFS2x2YS1INDRlLVpMTzBZMV9IZkRmeUFaeV9wSXVfdHZDNEowMTk1eEhlNDZhVWhQd0NvLVhRT1RRRDBwNVFoUUdhV3J0YXNWa2FNWHJUNFVMVFhIZ2drU2RRa21YeXVCUk1vbHFjSi1LVUt4UjIwQ3hTM2c5d0E1RW5WNzUzVUQ3VzhEdVhYNndjZUExaTRiYkJGckpjTU5OYmE5cERlODF0ek1BdGgxa1BadW1QU0lUQ3Z5YkhIVEN5cGpnWg?oc=5",
+    "ts": 1798641000000,
+    "summary": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "How Google's Gemini hack is a 'double-edged sword' for AI adoption - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0lmWkxrYkxtRDhNWUh3OG85cmUxaUJ4cmZPaFV5ell1MG1SNm9xWFBKQ0hVM2R1eHc5dHFTUlJiUktHakZSajNxYjR4cEJIYzBXZkw1eFo2cDhMWVh4bWl6Z294ZHdKSW1NS0ItN002MXRiR21jR2IwX29aYzEtbVctNk55aThSM1dkRHBDSGlFYmZvcFQ4QVppRFBIUFYzbUxId0Vibk5aaEQ3Y3dB?oc=5",
-    "ts": 1798580275000,
-    "summary": "How Google's Gemini hack is a 'double-edged sword' for AI adoption Yahoo Finance",
+    "t": "Stocks edge higher as investors eye US rates - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1VZc0F3a2ZUZldiV3VyVU5WNjVsclBiVUZzazU0anhtTWxWQmllMW5mMEY2MnpZT1hiNGpzOVI2TmhsZGVNbTdrQ0tycUhhaGlZWXJQRGIwN1lhcnF3QU5zMjk5UjlUMkZQeE90NW50M1ZGcVlwMzFyTUUzQkRIMV9tdElVQXo3X0k1Nm9ONmFWLXVKMkNUVFdFWTJQV3RRM29aM0hfUQ?oc=5",
+    "ts": 1798642051000,
+    "summary": "Stocks edge higher as investors eye US rates Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -699,18 +698,18 @@
     "lean": "C"
    },
    {
-    "t": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled. - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORWhGaVIzRHhLUGZQeV9JdXRIT2NuSXJkZzY1Ykl4c0hoVlJNNGx1WWZKTlRXaEhFOVY1MkJtem00NXZnOG9TQUo0dzI2TWtGaG9nZUtUSzZkXzQzTngzQ0RPbzRlLUV4dVlYbkZVTFJCQmxzOXhSSUFDaDJPYXM5Q1o3OHBUajJCNFNnS2VGWVB1MFBDcWx0cTZZLVFyRThfTi1vTEZ2d3dDd196Nld2dm12RU9pUWFfbmtOdF9lWQ?oc=5",
-    "ts": 1798569780000,
-    "summary": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled. MarketWatch",
+    "t": "Opinion: 6 stocks that look attractive because they are beaten down by tax-loss selling - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZHNqNlZmYmJHRG81c0xhcDNJblBwY05YZHowaVprWkRRTGIwcklrOFdJaFlObjlDTkxzbFRuenZqbmJiS1lmWWZQZklqczJYS2FCb2xIMmRwWFdjLVIwQVlaRUJPZHFURHdPc1g2TWxacFkzbG15VUp0amIwTmVucE8wbXdQUnRCQmdyN1JERlFMeDRKdlIxaXI2ZWg1UF8yNTlndjNDMEZUUWozQm91VzhtUGo5Q2FCMnBvUUVn?oc=5",
+    "ts": 1798633800000,
+    "summary": "Opinion: 6 stocks that look attractive because they are beaten down by tax-loss selling MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2RYSFFhR1dneDlHLXJVX0RwWkM5cnJOTFktU2wxR1RyYWxqb2xJYlg5dWlRaEh2RGxmTjZKdi1vLWR4aXN4TTRIOVVpaXcwVmJuOFNtLXRYVE1WbDRaM2lJMmhvNWdzWGFHa2NxQWVva01jM3Z1NFAyLUlKTXdKSmRjWVhHX0NidmRLY01BRnB1anVoTW9pUEtaN3JpdnVCVE1saTFHbzRuRl9iSTZNdjhUTi1Xa2IxVUpGSm5uUmRvQ0xzcGdtb1ZzQWV6RUtQTHc1bUR1dGFpRzA?oc=5",
-    "ts": 1798575181000,
-    "summary": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped Yahoo Finance",
+    "t": "Power shift on Capitol Hill next year provides insulation around Fed independence - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOVFyTWdCRjQ3clcwNk1GSms0ZjhUSGlWbEFZaktUX0lxc3pEcGljTEhGN3czcGhXQV9aY3pleWNVUUFaV0lBVVFrRlhJeFJVdDZTUks5azJXRGdXdEZXZzM0M2JrTlAzNmJLWHI1MHpHVWZqUkI1Zl92a1hySHVUeENEbDVXZUNkSkszR0N1bERCQTg5WEJIaTZHWThqS2htaFVvNFpYaXlHaGlWcHFOcGpfd2FZNXBGR2oyOFJZV1Zfa1dPRUdxbGVSeDlFbjBFQjNJVlBaYk9aeks0aUE?oc=5",
+    "ts": 1798628400000,
+    "summary": "Power shift on Capitol Hill next year provides insulation around Fed independence Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -723,18 +722,18 @@
     "lean": "C"
    },
    {
-    "t": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027. - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ013SWdFbFFBTlVIZUk5aHZMaUVxRXBrRlBmN19GLTQ1emMyaEYyNVVlSktfV09RRWZQZDJXbFJhOXNUZ2U0YmplNTIyMWY3V2hlVHRLc2JxRmlxdl9WZGQzeTkwNGhFcUV1dURDd2hScUx3SC1rby1iUVUyWW1ITWo2S0ZnRGVoNHluU0VTTlFQX3k1NjhaZGlTT0NMdTVLZm5jN211MkxEZnZvaU1WREtFOC1LWDkxZEpBZnRLY2FjbUF6dDM0V3d1aXNQdE0?oc=5",
-    "ts": 1798567500000,
-    "summary": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027. MarketWatch",
+    "t": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally? - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVnpwVHZQWUlZZDlqbm9EVnVscE0tRWtHM0pTT3pxWWRYVlR1dVBrV3FsUUVBWlZVMDY5bFV2WG9fRU1XcnJVOWhYOXpYeGFneS00N3dGd3lYaWpjc0xmRzNNU1RKNl9Jd1V4VXotTHBmUDFlNGdualJOT3FMeFBtRXM4ci1ZQUlTSlF5U3FWV1FydEtLQXdpckRlV3lHXzdJZldsODNqOHRNdDJpS01HengzOGdmaDg?oc=5",
+    "ts": 1798632060000,
+    "summary": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally? MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5",
-    "ts": 1798571028000,
-    "summary": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. Yahoo Finance",
+    "t": "The AI trade has swallowed the stock market. Investors are barely noticing — yet. - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkVMX0E3cEVxbnpkc0wtQlFYR1Q5N2pFVldOOElQSXliT3JMNHdsUTRjbmRzSGdvcjFkcE44Q2xraU1HRTg0c1NhZ0o3NTVsdmQ1RlhaX2VVbkM4dTdNSklRS3FQN2VSNnNiOTdoTDRWYkc5ajFDTGdJZWRNU2txcjNfcklnbmJ5MXNKdU81TDZBMVVwRmZvRXZfNkdKSWRwTWtXS21QSGs1dGxQVU1Pek9sQmk2RFJ6bUkyYnVCM0E2eEk1MW8tR2Z3TW9EZ09h?oc=5",
+    "ts": 1798608420000,
+    "summary": "The AI trade has swallowed the stock market. Investors are barely noticing — yet. Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -747,18 +746,18 @@
     "lean": "C"
    },
    {
-    "t": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOGJDa2JPRWw2VmlUaHVWUUN0cnpFVjhKMVpDVkc5TFVuR2FsQ1VmWFRhQnBRc0lsdGhiVDA3TlFHbzRnQXFteWhRb2NrNzFLSnFuYU96SjBIVC05MDlSNWhEdWxNdzl4QXlUQm8zWm40UVN3aEhxZzBuOVIyaXAzSW9kd3NMcGUxU016SGxZXzAtV1FidnQ2OEpjUXBXaU5vSGlkdmJVOHJoTlpqYzY0TjFBSUxvUjJaVllmRTV1SUFTYklD?oc=5",
-    "ts": 1798560420000,
-    "summary": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline MarketWatch",
+    "t": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech. - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLVJNQ290TElRcUVUQ0hUUnBGTTRXd3liYmtBMC1Obld3d0JFSGZzVk1hTjdDZmpZeDN4X1lSN2F3SVRhZkYxdHdISlRBc01QTVZ2eFpPV0t3Nkh1MVV4Q3gwUjZ5aXV1bDJlWlBiV1JaRG1rY2tZMkx4YmdoVWZuc3ZQdVlkTXhnTWkxQV9aa2hDMEZ5ZWw5dFIzX1JUVnltbDB2WFU3eG9xYXRUbXNmeWZlR0V1RlFHdmkwb256QURkWnJZMkFKV1pxRkE2b2NNYU0wX2NpcVZmTHduRXc?oc=5",
+    "ts": 1798630020000,
+    "summary": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech. MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Bitcoin's 45% crash may be masking an even bigger threat to crypto - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTmppN09CNlg5RUd1cXljR0ktb3RoTlV3aGVZaEE3eUF6ZkstVmNiTzc4UXNtcnp6OTRXV1N3SnpQNzJwOV8xN3dyVktKaHY5dHdUeUNlMU1ucW03cjNkOWk5NnVobFc1OGRGcDBRMlZka3FJd21mT3l3RlhJYmxPTG9rUURJejRVUnhjVDR4dGZZcmhrdDhPZWhHWG5UV29LZ0xoRWhxVXFZbzZQNXJLMmEtcTdLeVFpYm5mUEtkV2R2aWpaRkNR?oc=5",
-    "ts": 1798567433000,
-    "summary": "Bitcoin's 45% crash may be masking an even bigger threat to crypto Yahoo Finance",
+    "t": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmFTZ2VKVUFoYmpGVmpEX1JsMVNtWWVrTWwyLW1HUEg1bHRoLTltR1NRV01zenNoVnVXN0xFaGJaVVdQX3lINGVvb3FNMGpnOE9zSjhtdVhvaHBsNmpVN2t4MEpaVWxUWGdTd2ZhX0d5RzhpN0dQQ3FKbVI4b3JCdkdSUkdIbUswbnNlanlYUVJKZTFBTXVUNG1mNkJicWs?oc=5",
+    "ts": 1798603344000,
+    "summary": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -771,18 +770,18 @@
     "lean": "C"
    },
    {
-    "t": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdUE0TXdkdEhQa1c0Tkt2eE5BUzI4MWpScWczd1NwZ0lHWU9mQzVhM3NBanB4cm9xbzhwc3k0bDBiai1LN09CRDhUVE5aYXo0cmtmQWxZNU5oV01SalJBRzdMTlhRaXlkWDg0M3NRaEFjYVlwOFY3ZXo4WTFPRmtOSEpCN3lVR3BjY3NpYlRIMGZNMFY1a1padHZSMUVWRW1fSkQwLXdlb0Frb241MTBCVHY0TGlIM29rdXdERi1PTVRXQ3V4WXhJZzVoU29DVU9NUEpNU0lfOVU?oc=5",
-    "ts": 1798560420000,
-    "summary": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year MarketWatch",
+    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025 - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5",
+    "ts": 1798594380000,
+    "summary": "Dow and S&P 500 see their first ‘death crosses’ since April 2025 MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalVwYUtCeEJ3d0ltWDJDeWlldjdUVzRKaWl5STU3b2JKMi04bl96bDVNQ1R4dC1xZ193RThtdGhvbXBZVmFaZGUtQlZzanMxWEdJLUhISjg5TW1PcGhiamU5WXdKOVZOZXM2SVV5aVRTdUhNN1JkZnFJd0JkbHNXTllRQ3Z3ejZ4bzNyYlRpOHpmZzd0OXFUa29PSUhsMlp6cmtJUlBERVU2STJHSUdORzVvcWptUkNPdWU3VmpDbnV6emh5UVVMdzlKdVc1WVU?oc=5",
-    "ts": 1798567167000,
-    "summary": "Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism Yahoo Finance",
+    "t": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUg4c2ZUUi1faGp0S3RrbDg0ckNoYXJJLVRWbUtQUXBlcXNWaFNvd0JTcDBCazJpRnlHRzYxZjJOdW9PcGJTUEphSXpqdDdjckQxbG53UUlwazRIdmJZdGlIbkxwM0lwVzdBM1dzdkFGVW5xYS04SDBKVkhwaWxLTHBfNVcwcURfZ1R4WmFabDVWNW5kVF9ldXEzaks5ZzRUdnc?oc=5",
+    "ts": 1798599780000,
+    "summary": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -797,277 +796,277 @@
   ],
   "trending": [
    {
-    "t": "\"You milk them like cows,\" Gucci parent CEO says of big spenders",
-    "url": "https://www.cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash/",
-    "ts": 1798644078000,
-    "summary": "Shares of luxury-brand company Kering fell after a leaked video showed CEO Luca de Meo disparaging Gucci's top customers.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "Arizona State pays tribute to Molly Miller with midseason fit check, Ali Larter in Cabo for holidays & sunsets",
-    "url": "https://www.foxnews.com/outkick-sports/arizona-state-pays-tribute-molly-miller-midseason-fit-check-ali-larter-cabo-holidays-sunsets",
-    "ts": 1798643890000,
-    "summary": "Molly Miller has Arizona State's No. 24 Sun Devils basketball team undefeated in year two, and her sideline fashion shows have Forks Up all over Tempe.",
+    "t": "Sports media's biggest winners in 2026, from Pat McAfee to rising stars",
+    "url": "https://www.foxnews.com/outkick-sports/sports-media-biggest-winners-2026-pat-mcafee-rising-stars",
+    "ts": 1798665385000,
+    "summary": "Joe Buck's record $108 million ESPN deal tops the 2026 sports media winners list, with Pat McAfee, Mike Tomlin, and J.J. Watt also earning spots.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-    "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798643412000,
-    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+    "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798664607000,
+    "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-    "ts": 1798641012000,
-    "summary": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies Reuters Trump defends airstrike on Havana, vows to secure a ‘free Cuba’ and says Rubio has delivered U.S. terms — follow live updates Yahoo Trump Hosts Latin Ame",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Ukraine, Russia swap hundreds more prisoners after deadly strikes",
-    "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-    "ts": 1798643566000,
-    "summary": "Ukraine and Russia swap hundreds more prisoners ahead of a holiday truce after airstrikes knock out power and water supplies in Kyiv.",
+    "t": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+    "ts": 1798663573000,
+    "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "Dem governor snubs teachers unions and draws fire for joining Trump-backed program",
-    "url": "https://www.foxnews.com/politics/dem-governor-snubs-teachers-unions-draws-fire-joining-trump-backed-program",
-    "ts": 1798643844000,
-    "summary": "Incoming Michigan Senate Majority Leader Darrin Camilleri blasts Gov. Gretchen Whitmer's opt-in to Trump's voucher scheme as a threat to public schools.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
-    "url": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798637842000,
-    "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
-    "src": "BBC",
-    "lean": "C"
-   },
-   {
-    "t": "Man shot by ICE agent in San Antonio suffers stroke in hospital, lawyer says - CBS News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeTFUalV0NTRuTDdDdXlGOXlHRDhNTnNoSWVJQnIxdVZoSkU1bzltZDN4ZVdCNlQ2Vko3SlNFS1lSQURLS3p3VjZXdnFzRUcwN05SLUxkd1ktbkx3a05yYU5yTTlheWpVNHlMVXhCYTJsVVZERkdqMTJ6SXYwam1TVy1hTTdfYTBCcE1PYUsyMDdlLS1faDU0?oc=5",
-    "ts": 1798637208000,
-    "summary": "Man shot by ICE agent in San Antonio suffers stroke in hospital, lawyer says CBS News See more headlines & perspectives on Google News",
+    "t": "Catastrophic rain feared as L.A. New Year’s storm forecast worsens considerably - Los Angeles Times",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORzJmdHA3Zjg1LTkxWDVvSkdFNHBfSU5TVlJxSlJYT1gtUlNXa1B1aXhPTXo0NktTaThMTjlHaUNKY3J1cVpEaC1CaUlDX1czbGNuTnZOQzdndlJOSTB6cFVUZENQbF96T1RaT2xvSGRrYVE5by0yLU5hczk0VWI2c2ItaTdpNUdUTlhpRm0yQW84V2hO?oc=5",
+    "ts": 1798663380000,
+    "summary": "Catastrophic rain feared as L.A. New Year’s storm forecast worsens considerably Los Angeles Times Live updates: California storm hammering state with flooding rain, blinding snow CNN Atmospheric river storms brings heavy rain, mountain snow",
     "src": "Google News",
     "lean": null
    },
    {
-    "t": "Exclusive discounts from CBS Mornings Deals",
-    "url": "https://www.cbsnews.com/video/cbs-mornings-deals-123026/",
-    "ts": 1798642387000,
-    "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
-    "url": "https://www.foxnews.com/politics/chinas-closest-spy-foothold-us-soil-comes-focus-after-trumps-cuba-strikes",
-    "ts": 1798642441000,
-    "summary": "The White House claims Beijing runs three signals intelligence facilities in Cuba, but researchers say evidence does not prove China operates Bejucal.",
+    "t": "Betr promo code FOXNEWS: Claim a 50% deposit match up to $100 + a Mystery Free Entry for Celtics-Bulls, 76ers-",
+    "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-claim-50-deposit-match-up-100-mystery-free-entry-celtics-bulls-76ers",
+    "ts": 1798665181000,
+    "summary": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for Celtics vs Bulls and 76ers vs Suns on Wednesday.",
     "src": "Fox News",
     "lean": "R"
    },
    {
     "t": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
     "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798637344000,
+    "ts": 1798661945000,
     "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "Mozambique confirms attacks on \"religious communities\" after reported beheadings of 34 Christians - CBS News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3BwdXotZy1WUWh0TFpNaWVlWmN0TU1iT1Vxc3QxWGFTMFdwSVBBWVJRUzRLQW42RXBiWDNmQ0UtS3lMaU05LTRiVnRKYTFsbVl6enFuNmtzY3k1RDJzOEJxNjdvNVRTLXdkNG45ZU5nSXNaOVNmMGF2VmNRNUo4UzBXbmtreG1rV0FDdFRQd1dIZw?oc=5",
-    "ts": 1798636157000,
-    "summary": "Mozambique confirms attacks on \"religious communities\" after reported beheadings of 34 Christians CBS News Mozambique Vows to Bolster Security After Deadly Terror Attacks Bloomberg.com Archbishop in Mozambique: 'Our only weapon is prayer' V",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-    "ts": 1798641780000,
-    "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+    "t": "What happens if you can't afford your pet insurance deductible?",
+    "url": "https://www.cbsnews.com/news/what-happens-if-you-cant-afford-pet-insurance-deductible/",
+    "ts": 1798662413000,
+    "summary": "Can't afford your pet insurance deductible when a big vet bill hits? Here's what could happen and what you can do.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "How ordinary savers built a $1M net worth through 401k contributions and compound interest",
-    "url": "https://www.foxnews.com/outkick-culture/ordinary-savers-built-1m-net-worth-401k-contributions-compound-interest",
-    "ts": 1798641699000,
-    "summary": "Reddit users with $1 million net worths reveal how 401k savings, compound interest, and home equity built their wealth, yet many say they don't feel rich.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798636446000,
-    "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-    "src": "BBC",
-    "lean": "C"
-   },
-   {
-    "t": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty - AP News",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0?oc=5",
-    "ts": 1798635240000,
-    "summary": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty AP News VOTE: Should the United States help liberate Cuba? KOMO Pope Leo XIV Makes Urgent Plea Following Donald Trump’s Cuba Bombing Yahoo Cuban church leaders voice fear",
+    "t": "Ro Khanna and Andy Beshear plan to announce presidential runs in January - Politico",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWVjZXlLYjhFVEhPQThCQTJ0U0s3eklmMEtBLWNhcEZHUkJfZWZVLThsZ0hsd2xBdEt5NHBDR3BUZXZMTFFZdTJONkJ5eHRWZlZtTlBUT2NOWW1oY3Uwd2hvRzgzcUJqWmFIU3RKdzBKOE10RXFRdnBfVHRNd3NQUDE2Y2JoVEh6b0FoLXpUZW8yaG41WWJr?oc=5",
+    "ts": 1798660440000,
+    "summary": "Ro Khanna and Andy Beshear plan to announce presidential runs in January Politico Ro Khanna to hold prayer breakfast in South Carolina as 2028 speculation grows ABC News - Breaking News, Latest News and Videos Progressive Rep. Ro Khanna is ",
     "src": "Google News",
     "lean": null
    },
    {
-    "t": "How to save on home renovations",
-    "url": "https://www.cbsnews.com/video/how-to-save-on-home-renovations/",
-    "ts": 1798641385000,
-    "summary": "Home improvement projects can be difficult and expensive before tacking on the cost of materials. Kelly O'Grady takes a look at how homeowners can employ creative solutions and get the best bang for their buck.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "Air Force stuns Utah after one of the most bizarre buzzer-beater finishes you'll ever see in college hoops",
-    "url": "https://www.foxnews.com/outkick-sports/air-force-stuns-utah-bizarre-buzzer-beater-college-hoops",
-    "ts": 1798639641000,
-    "summary": "Kam Sanders' deep three forced Air Force past Utah in overtime, but Trey Campbell's half-court heave bounced off the shot clock and didn't count.",
+    "t": "NATO ally reveals how it stops Russian hackers cold, warns US not to wait for an attack",
+    "url": "https://www.foxnews.com/world/nato-ally-reveals-how-stops-russian-hackers-cold-warns-us-not-wait-attack",
+    "ts": 1798664745000,
+    "summary": "Latvia's defense ministry says proactive threat hunting and NATO cooperation helped the Baltic state repel hundreds of Russian-linked website attacks.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Man charged with murder of his mother in south-east London",
-    "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798636365000,
-    "summary": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.",
+    "t": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+    "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+    "ts": 1798658266000,
+    "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
-    "ts": 1798633830000,
-    "summary": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say Reuters Trump says Cuba could have obtained weapons from Iran during Shield of the Americas summit NBC 6 South Florida Waltz says US knows who supplied Cuba with ",
+    "t": "2026 in review: WCCO's most memorable, most clickable stories of the year",
+    "url": "https://www.cbsnews.com/live-updates/best-of-wcco-2026-favorite-minnesota-stories-of-the-year/",
+    "ts": 1798661658000,
+    "summary": "WCCO looks back at the stories we're proudest of from 2026, including a doctor back in her white coat, a WWII \"Code Girl,\" Jimmy Jam and Terry Lewis inside Electric Fetus and a baby who finally went home.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Trump formally informs Congress of Cuba strikes - The Hill",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVpwZV9vWEJYcjRBcEhCaW5FX19xd0RHckFRRXcxQl83NHFLdFRvZF8xNnc3NUJ6d1FmZkZsSDRtdENnOGlhMndvaTlmSVFHUk5kTlZkdUZ5Qi1kRWY1ZVZHR0dGTWdKbkhQNUJCcnFkdk9GRDZVX3AtazlYYmc1YkYzTmtCUHU5bm53dXRlMWc3b1NPa0EzREk0TWs3cnptU0lVMU9INE4yRFBaeThaVFhNc3FmR3Qw0gG-AUFVX3lxTE5henJLREVfRnBlbHpfZjV3azloOEd4R2dudE1HQ1h0Y2JJcGZaMUgyWXE5clNVSDJxWmN0QWQ2SXJGZEliWHRTTDNEeXF4bTRWRGdoMTJWRXU0SnE3T29QN2dPQndmd2l0VVRPM2RxZ1BfXzlzNC1jbWExUFNpaTZDVWFRa2hGT1ZWZ2duaXRKb0kzcmZIZDhhZlZhMTgzYUN0REpiMzZTNTFCdFVEMVJBNWlralBlcEV3bGMxOEE?oc=5",
+    "ts": 1798659240000,
+    "summary": "Trump formally informs Congress of Cuba strikes The Hill What’s Behind the US Attack on Cuba Bloomberg The U.S. targeted Cuban drones. How sophisticated were the weapons? CBS News Is this the reason Trump chose to strike Cuba now? Vox Ted C",
     "src": "Google News",
     "lean": null
    },
    {
-    "t": "Who could benefit from credit card debt forgiveness now?",
-    "url": "https://www.cbsnews.com/news/who-could-benefit-from-credit-card-debt-forgiveness-now/",
-    "ts": 1798641071000,
-    "summary": "Not sure if credit card debt forgiveness is smart now? Here are three types of borrowers who can benefit.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "Taylor Swift, Zendaya and Lainey Wilson top the celebrity weddings that defined 2026",
-    "url": "https://www.foxnews.com/entertainment/taylor-swift-zendaya-lainey-wilson-top-celebrity-weddings-defined-2026",
-    "ts": 1798639213000,
-    "summary": "Taylor Swift and Travis Kelce's Madison Square Garden wedding led a year of star ceremonies, from Miley Cyrus in Palm Springs to Dua Lipa's Sicily vows.",
+    "t": "BetMGM bonus code FOXNEWS covers your first NBA bet up to $1500 on Celtics vs Bulls, 76ers vs Suns",
+    "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-nba-bet-up-1500-celtics-vs-bulls-76ers-vs-suns",
+    "ts": 1798664596000,
+    "summary": "BetMGM bonus code FOXNEWS covers new users' first NBA bet up to $1,500 on Wednesday, including Celtics vs Bulls and 76ers vs Suns.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-    "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798635825000,
-    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+    "t": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+    "ts": 1798656564000,
+    "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "California storms threaten New Year’s washout and Cuba strike influenced by Trump’s sea drone concern: Morning Rundown - NBC News",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0tnTGpwRXpTMjNidWhFNWtLWU1LNGdLZDNFOFNJMXpjYjlfQ01LMHFLZ1RDYnA0dFhmdGVySGhNbjVVYUh6dU5JdlM0UkhoMmhyS0lZclR0SE1pTk00dnUyMXBKQ2dibXJYUWp5UG1CRTdxZnIxNkVoYnd1S1l6Vm9iY1FDYy13UjVQUGdkbW5DQXh6d3BNSlZZbHVpRjdhREd2UFNCMjRJS19xM0V1T1B0R1N5SmVtX0E?oc=5",
-    "ts": 1798632282000,
-    "summary": "California storms threaten New Year’s washout and Cuba strike influenced by Trump’s sea drone concern: Morning Rundown NBC News California storms: Flooding rain, feet of Sierra snow The Weather Channel Powerful winter storm sweeps across Ca",
+    "t": "Democrats skeptical of idea Cuba posed imminent threat to U.S.",
+    "url": "https://www.cbsnews.com/video/democrats-slam-idea-cuba-posed-imminent-threat-to-us/",
+    "ts": 1798661400000,
+    "summary": "Congress is continuing to react to President Trump's decision to launch strikes against Cuba. CBS News' Taurean Small reports and Kpler analyst Matt Smith joins with his thoughts.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure - CNN",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1wZVFOWVlGLWpXZGFJYWM4bUZQZ1luMEt3eHFja3NObmZIZ2VzRFAtUlE2N2ttR0h5NTdTVWctbVhHS2hoQ3gxX1Y3YThIWDlOeWhwVGNicmY0dFJFRXhMNERrdVlFcFI4cnpwZ0R1MnRDVnRlbl9VV1o5c3ZQZEoteTZDMktpcU5MamF3?oc=5",
+    "ts": 1798649920000,
+    "summary": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure CNN A Visual Guide to Cuba’s Leaders and Who the U.S. Could Install in Their Place The New York Times ‘The focus on the family is intentional’: The Ca",
     "src": "Google News",
     "lean": null
    },
    {
-    "t": "How to rethink strength training in 2027 to avoid burnout",
-    "url": "https://www.cbsnews.com/video/how-to-rethink-strength-training-in-2027-to-avoid-burnout/",
-    "ts": 1798640964000,
-    "summary": "Shannon Ritchey, doctor of physical therapy and host of the podcast \"The Dr. Shannon Show,\" explains why women should be lifting heavier weights and rethinking their fitness goals in 2027.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "Nikki Haley speaks out against Cuba strike, says GOP must 'focus on what makes our party strong'",
-    "url": "https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong",
-    "ts": 1798639099000,
-    "summary": "Nikki Haley breaks with Donald Trump over his Cuba attack, calling the strikes unnecessary and urging sanctions on Russia and pushback on China instead.",
+    "t": "Vitamin D linked to lower cancer death risk — but only for one specific group",
+    "url": "https://www.foxnews.com/health/vitamin-d-linked-lower-cancer-death-risk-specific-group",
+    "ts": 1798664382000,
+    "summary": "New UK Biobank research links vitamin D increases to a 13% lower cancer death risk in deficient people, with no supplement benefit for healthy adults.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-    "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798635754000,
-    "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+    "t": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+    "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798655627000,
+    "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "Trump has few paths to victory in Cuba - Politico",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2UxaFJkZVlScThaU1V2TlY3Sk1leFl4aVRqTllKS05rV3ZyRHJHYjhGa1pucXhWR0t5bEtLZkRacThLZWdveTh1d3VLQkhnVi1lNVQycS1NeGlhcDBXcENuZzR2NnMxd05IVzNnalItVGZHQTl1VWZQOGUwUE1hRDhoay1JT3p2cEVnWDU4LUdKVGdSdFE?oc=5",
-    "ts": 1798632000000,
-    "summary": "Trump has few paths to victory in Cuba Politico Will Donald Trump launch more strikes on Cuba? The Economist Unique Navy warship’s presence around Cuba highlights its value to the fleet Military Times Panetta: Trump military actions ‘a mess",
+    "t": "Nvidia staff \"paid off\" in smuggling scheme, investor lawsuit says",
+    "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/",
+    "ts": 1798659759000,
+    "summary": "Super Micro Computer, a California server maker and major Nvidia customer, has been accused in the lawsuit of misleading investors and violating securities laws.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsNktCOGs1STdUMlV5Rld6dU1JM3RJOTZwVHFrUjZpMl95UjdJYVljZWFFNlJrOEE1RE1pVEIzX2lLdDRSQS11VXJ3Tk9hSXhtcGFYazF2TGhUWG1KalhYS1E2RDdERHBlMEFQQnVhd3g1SktFT1RYWXV6X24?oc=5",
+    "ts": 1798649100000,
+    "summary": "Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say CBS News Rubio says US wants Cuban people to elect their leaders, not ‘dominion’ over the island CNN Rubio Contacted Some in Congress, State Department Says WSJ Scott J",
     "src": "Google News",
     "lean": null
    },
    {
-    "t": "What to know about the flu, concerns about a \"mystery illness\" and measles",
-    "url": "https://www.cbsnews.com/video/what-to-know-about-the-flu-concerns-about-a-mystery-illness-and-measles/",
-    "ts": 1798640610000,
-    "summary": "Chief medical correspondent Dr. Jon LaPook breaks down what you need to know about the flu, measles and growing concerns about a \"mystery illness\" spreading.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "Cathy Engelbert accuses 'The Athletic' of trying to create controversy in an interview that created none",
-    "url": "https://www.foxnews.com/outkick-sports/cathy-engelbert-accuses-athletic-trying-create-controversy-interview-created-none",
-    "ts": 1798638591000,
-    "summary": "All it took for Cathy Engelbert to accuse The Athletic of trying to create controversy was a question about the WNBA's finances and the audacity to ask it twice.",
+    "t": "Wanted: Feds offer up to $20K reward in FBI manhunt for at-large Brooklyn J train stabbing suspect",
+    "url": "https://www.foxnews.com/us/wanted-feds-offer-20k-reward-fbi-manhunt-large-brooklyn-j-train-stabbing-suspect",
+    "ts": 1798664159000,
+    "summary": "Federal authorities are offering a $20,000 reward for Milton Simon, who was charged in the Eastern District of New York after an alleged J train stabbing.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Stolen Christmas presents tracked down by police and returned within two hours",
-    "url": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798628062000,
-    "summary": "The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.",
+    "t": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
+    "url": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
+    "ts": 1798649703000,
+    "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "From Venezuela to Cuba, Trump promised change. Now, people wait - USA Today",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXBYWjdJQkQ0Q0tGNFJodkhCVGVWUHdvakN5ZkpvbnhrckdtUlFXSnhadFhmYTNacGkyNW5TWnNxdlV1LWdkRERDdmVIUkw4SVVsRUJqVENBeTk2ZGV0NHBPVUdkWkN6c2p4Q2xkaU1Ua3B4X05ncTJnX3F1MENHQzJvT0ZOc2hGdTFOQ2hQcmpVZW1sS0RKUHh1cjVtZw?oc=5",
-    "ts": 1798630920000,
-    "summary": "From Venezuela to Cuba, Trump promised change. Now, people wait USA Today Opinion | Trump’s invocation of the Monroe Doctrine should set off our alarm bells MS NOW Is this the reason Trump chose to strike Cuba now? Vox We texted 1,000 Ameri",
+    "t": "Latest updates as Lindsay Clancy returns to court for pretrial hearing",
+    "url": "https://www.cbsnews.com/video/latest-updates-as-lindsay-clancy-returns-to-court-for-pretrial-hearing/",
+    "ts": 1798659585000,
+    "summary": "Lindsay Clancy returned to a Massachusetts courtroom Wednesday for a pretrial hearing ahead of her expected March retrial for the killings of her three children. CBS News' Meg Oliver has more.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2pGa3RDejc4SzMzTTJoNGFyOTd1Y2t5c3J2dnZvRndSUnJqb3VwYnZLZzIyQ01Jc3ZnS1BwSDBnUHR4RF80UDdBM2JKc0pmTjlNaDdzbDFjeG15YjNBVDJkN3FseFdUUkpvTmJyemhJTDJ2SW5YWTNDVDJ3a2xfY0xhNmpJYmNYaHdQWk5lWUpfX1dfMTh2QVRmUmJGVDhZbzVmeDlB0gGrAUFVX3lxTE1oRlVfNHVORnVmWjBsTnYyWFZyOUdIVXg4TG1zTXJHMUFwTGVDQVdMR3g4QmYySElyaGh6aDBGRjF5UVdqbHg5WG9ldFotZVVYY0VoeHJCQlBYbjNvcG9DcWtnUklDUndkZ1RCRTlDWTFCMmFkNEd0cHRUNlZBV3JCZUh0aWVoZHlxNlplQ0dJSmRHSXVoWnV5aVlvVWFLbE5GMXpldi1WMXZrbw?oc=5",
+    "ts": 1798647964000,
+    "summary": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use CNBC Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims The New York Times Ohio to receive more than $13 milli",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "Eagles great Jason Kelce suggests team mishandled Zach Ertz's pursuit of franchise record",
+    "url": "https://www.foxnews.com/outkick-sports/eagles-great-jason-kelce-suggests-team-mishandled-zach-ertz-pursuit-franchise-record",
+    "ts": 1798663548000,
+    "summary": "Nick Sirianni apologized to Zach Ertz after the Philadelphia Eagles tight end played four snaps without a target in the home finale vs. the Texans.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798648051000,
+    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+    "src": "BBC",
+    "lean": "C"
+   },
+   {
+    "t": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
+    "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
+    "ts": 1798658441000,
+    "summary": "Settlement with 38 states requires Snapchat's parent company to blur nudity for teen users, implement daily time limits and make other changes.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace - The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+    "ts": 1798647926000,
+    "summary": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace The Guardian Russia and Ukraine trade deadly strikes ahead of New Year ceasefire CNN Second 48-hour ceasefire between Ukraine and Russia takes effect BBC Russia St",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "Fanatics Sportsbook promo code FOXNEWS: $1000 FanCash bonus when you bet on Miami vs Utah, Vrbo Fiesta Bowl",
+    "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-bonus-when-you-bet-miami-vs-utah-vrbo-fiesta-bowl",
+    "ts": 1798663294000,
+    "summary": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, for Miami vs Utah in the Vrbo Fiesta Bowl.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "ts": 1798647132000,
+    "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+    "src": "BBC",
+    "lean": "C"
+   },
+   {
+    "t": "Doctors debunk \"mystery illness\" claims amid winter virus season",
+    "url": "https://www.cbsnews.com/news/respiratory-virus-winter-mystery-illness/",
+    "ts": 1798657320000,
+    "summary": "Social media users are worried about a \"mystery illness.\" Doctors say there's something less mysterious going on.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Major Tahoe ski resorts preemptively close as blizzard intensifies - SFGATE",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSVc4bWNtMTNYMVdtZ0N5TzRfRE5hRnNraTJIQVdlTnZNallVMUhNbkZ6d0VESDh4ZlVMalZpY20zVFZYenFQZU1yQVNYSGd2Y0NmbExHTVIwSVpSbTY3bk50dnlmby1oYkltZkk5eVZvQjFnd0RSaDFKb2J6UlJ3UVpEeHBqTW0yVDM3TmJB?oc=5",
+    "ts": 1798645919000,
+    "summary": "Major Tahoe ski resorts preemptively close as blizzard intensifies SFGATE Winter Storm Warnings: Up to 11 Feet of Snow and 80 MPH Gusts Through Saturday Autoblog Snowed in Up in Tahoe? What You Need to Know to Stay Safe KQED Operations Upda",
     "src": "Google News",
     "lean": null
    }
   ],
   "staffing": [
    {
-    "t": "KTJ Krug LLC Opens Winter 2027 Housing for Travel Nurses in San Juan - IndyStar",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeFZ3cTE5OVAwaEN2RUpZWWxGTnRMTEY4S2pQdXB1Y1BfalczMGNFX0FaLTd3TzN1cVBqRGg3cEV0bHVabDE5S0s2eVQxQmZRXzdia2ZkZ0k3MC1lVXBoX2JJdjBqY1hHaXBmemV5a2poU3ViN0hfRW0wRUNKblFKUEdEdGppVkhabWF2MWVRUlJVVGIzcmNBbXFBUF92bFZuZzFfLUdhYkVrSC1lZjJ2d1lCMnhfeWE3bDNud0J3?oc=5",
-    "ts": 1798642685000,
-    "summary": "KTJ Krug LLC Opens Winter 2027 Housing for Travel Nurses in San Juan IndyStar",
-    "src": "Staffing Industry (Google News)",
+    "t": "Mexico 1Q27 Hiring Outlook Hits 44%, Led by Finance and West - Mexico Business News",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWhhSlNDU0FCNGYxbnVhMTEzRHhNZUgyMlcwUW55LUJZd21RZnFQdjR1REc0LWt5RXBsenNtMG5wMG1PUFJTRV84OE5PaWhCdGN5bHUwREtVbWZyUnJ0ODJlal9HZDg2TlJONXQ2Z2xpZ2htYUtZSXhzazZmS1BvVWFMb3dHUHM4cTZUYXAteGxKdUNPRlRmYmh3Yw?oc=5",
+    "ts": 1798654067000,
+    "summary": "Mexico 1Q27 Hiring Outlook Hits 44%, Led by Finance and West Mexico Business News",
+    "src": "Hiring & labor (Google News)",
     "lean": null
    },
    {
-    "t": "Minnesota Adds Jobs and Workers in November, Outpacing National Trends - North Shore Journal",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNWV1cDROSjRFM2h4Qmh2Wk85em53NkxXYjY3Q2YzN1VjYlFRYWs4SlNUQXVHeDZMY3BkRHlqUVJudGFrRjhVQnRkajBqMHlyZkM5TmZoNFk5Y0RHeHZxS1hXN1oyR25NVWs3U1VqbE5mMi1mVEpYdWJEZ2xOSWRYd2c1eEk1MC1EN3NpYl9rN3JpSzl3VWN5WlBLYllXeUI0ZW85dDNYX3FUVE1h?oc=5",
-    "ts": 1798636267000,
-    "summary": "Minnesota Adds Jobs and Workers in November, Outpacing National Trends North Shore Journal",
-    "src": "Hiring & labor (Google News)",
+    "t": "KTJ Krug LLC Opens Winter 2027 Housing for Travel Nurses in San Juan - Knoxville News Sentinel",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1BZemh1MVZrLW5RazRhdG4zVmJuUjBnQV9sZkxTanZCQ20wWkIxcDJLMUw4S3MxSFE3eU5GV2RUZ05HODZSWnZka05TQTU0TGRXZkl4Y0E4TGxSaVE5RVBsN0JCclBjWl9QbGVsUjZlRk1BV0xCLUktNjZKQzJleTRtM3BEdllkdXVYMWVVUkNlaGtTZTJDWmZEU2J6V0gxNXcwQWZqN3Z1Y0NtMWRBTXpaXzNvZ3QydmJaRzRB?oc=5",
+    "ts": 1798642267000,
+    "summary": "KTJ Krug LLC Opens Winter 2027 Housing for Travel Nurses in San Juan Knoxville News Sentinel",
+    "src": "Staffing Industry (Google News)",
     "lean": null
    },
    {
@@ -1079,6 +1078,14 @@
     "lean": null
    },
    {
+    "t": "US Unemployment Falls in Most Metro Areas, but Only 14 Record Significant Job Gains - CEO Magazyn",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTjh4cUxPV0xGMlR4NU9WWjI4NTRQRkpXWk5vRm5uOUt4bXNZT0NPdFlmZnJYSjNLSGRXNFl1dWdBclI5alhuLVBwcy11X21zazBvR19Bci1SdnJqNGo2dkxIUHViU05EelpqNW1wMzA?oc=5",
+    "ts": 1798652264000,
+    "summary": "US Unemployment Falls in Most Metro Areas, but Only 14 Record Significant Job Gains CEO Magazyn",
+    "src": "Hiring & labor (Google News)",
+    "lean": null
+   },
+   {
     "t": "Trump's US jobs push: What it means for Indian IT and GCC stocks - Dailyhunt",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2duOThHdUVxekFHMVZGTXg2UkxEUlRCUXU0NllaMGJuQnZhYmxEakFqTTZWcVVLLUJEa0dBMXp5RlhsQlE3b0Jwb2lNME5yR3hKMnlZRl9OOVZaYXlhSnk0aXFCWGluQ0pGQnhxYmpYQmpoUGc4T051QXZwWlpKVkltQ2wyQlRILUVQa2c1b1VZUlYwLUZCT2w0ZTFLR3RLMmJlMkJHWlBZYTlWQTB0Y1E1YzdLTF9JNHB6T2Z0MFVNcW9rMTZTZzBqdTBySE1yV1B0R0hrcG5CMFU?oc=5",
     "ts": 1798620724000,
@@ -1087,19 +1094,19 @@
     "lean": null
    },
    {
-    "t": "In today's frozen labor market, is gray hair a liability at a job interview? What the science says about how to get hired - MoneyWise.com",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV3lvclIyS2dNSnBTdUUxWE5mSE92OVB3NjJsMDFZdXBXWF9IZGdORXpyOG9BM1VscExuaTJRejBzM2YzRWEyTEFLakRqcG1abW1ReHBVbS10S2tBUDY0MTJfMlRSUW9rM1ljS1ItbmVYSDJfM1h1RzFaaFVrd0lfNFhzaDRRMGdmTU9DRjBzWVR6U05q?oc=5",
-    "ts": 1798628416000,
-    "summary": "In today's frozen labor market, is gray hair a liability at a job interview? What the science says about how to get hired MoneyWise.com",
-    "src": "Hiring & labor (Google News)",
+    "t": "- Staffing Industry Analysts",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3oxSlE3MkZPRlRBUXNweTFDZmFyZk9qQmhzaFkxdUpkZkY4b196MWg3RHRIamxXXzBma3lnZ3dKSnBQUG5kT2owOG1kTTBiemlXSXRRUVB1dGttNXRoYmJLUmNhSDVrZ2xvTzRJWEJmRk1MeTA3bHh0Sk5SMUVHTllXYjZULUJDalBJSF9zUURlZHlLYTlDSGlBelMwNmVuUUdtejFyQQ?oc=5",
+    "ts": 1798064817000,
+    "summary": "Staffing Industry Analysts",
+    "src": "SIA (GN)",
     "lean": null
    },
    {
-    "t": "Do Talview AI interviews, fraud detection amount to illegal lie detector test? - Staffing Industry Analysts",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRV9hU1RxWVAwTnYwOHdaOWY2X3lqeTlTY2lndUt6dTZxNHFHUFNsV0UzZTd4aHp2b3AzTjU1ZW91aFBtTUpIQkg1S1NvWGEyWURYUlVHbGowamY2WE13SXlxRUI5RUZIb001X19KY0tORlQwOS1Qc241U1lhSVpHRkV6R2EzUkwyWEJKMG5xRFVMYkVnSVJvWjUyN3I1TVk4bEhaNmtSTU9LeWlocldhX21WbDVveE1XY3BraWdKUV9sYnR6Qllod3JyRzZOSUl1b2M5cGlDQ0NkRWdfOF8yY2g0NHBOSHZfZWxRN1hyT3Y?oc=5",
-    "ts": 1798059817000,
-    "summary": "Do Talview AI interviews, fraud detection amount to illegal lie detector test? Staffing Industry Analysts",
-    "src": "SIA (GN)",
+    "t": "Minnesota Adds Jobs and Workers in November, Outpacing National Trends - North Shore Journal",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNWV1cDROSjRFM2h4Qmh2Wk85em53NkxXYjY3Q2YzN1VjYlFRYWs4SlNUQXVHeDZMY3BkRHlqUVJudGFrRjhVQnRkajBqMHlyZkM5TmZoNFk5Y0RHeHZxS1hXN1oyR25NVWs3U1VqbE5mMi1mVEpYdWJEZ2xOSWRYd2c1eEk1MC1EN3NpYl9rN3JpSzl3VWN5WlBLYllXeUI0ZW85dDNYX3FUVE1h?oc=5",
+    "ts": 1798636267000,
+    "summary": "Minnesota Adds Jobs and Workers in November, Outpacing National Trends North Shore Journal",
+    "src": "Hiring & labor (Google News)",
     "lean": null
    },
    {
@@ -1111,19 +1118,19 @@
     "lean": null
    },
    {
-    "t": "Lowest-paying Jobs in Chattanooga - Stacker",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHZfYnNQWEJlem1IYkdfbEhKSGwyR3EtTnI3RmpOUzVNaW42Rk9QNWNfVnZObEVZTVF1b3oyNDV6aU9yN2ZCOUVzVXJvRmNsRDZ0cjJ3Nk9vM0pGX0pWVm1LYzNfUVJ5ZUZpSWFYbDF4TG5LU0dabTJCdXc4dnBtZ3EyVVpObGc?oc=5",
-    "ts": 1798603297000,
-    "summary": "Lowest-paying Jobs in Chattanooga Stacker",
-    "src": "Hiring & labor (Google News)",
+    "t": "Russell Reynolds acquires board consulting firm Boardspan - Staffing Industry Analysts",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1JHUTk1VFpfcTMzSllMczdUVnNhRk5DQklRbFQ3U1puenQzUk9ocjFnaFozOGxrNU5UazdoWXBFUXZzd3hsVHl5NDBjdVpjUGhjUHNxU2FURFk0N3VEbFhvLU5ucFd2ODVnVVJyX2xHOTRhcTJBcHFNdElGMFZtQ05OUFI5VnBfOHpnME5MTHhJQ3dTM19ITWlNX2RsTVFndHd0V0pqbUxDd2dQcmktMWhWdw?oc=5",
+    "ts": 1796231083000,
+    "summary": "Russell Reynolds acquires board consulting firm Boardspan Staffing Industry Analysts",
+    "src": "SIA (GN)",
     "lean": null
    },
    {
-    "t": "ICIMS takes software offline after security incident - Staffing Industry Analysts",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHZRZGtseVFtQUx1QnFzS2diNEdQb0g2dG9MQlBnbllaRUdlV0FEQ19EM2dRdTRIemtVZ1pOQnFwRWlISXhnbFpvZ1gwazRjVzlyZlhsZHdLY0lCOHRaNkt1UUxhMF9iOGE0M2xTV0dFY0trTmtSUmliZnJBazRNRkRsRnllR3pQZXluRHk3Zk4zM2FHZkxrUFh4M0FlSUg2TEVLRUhYaEYwNGZB?oc=5",
-    "ts": 1798049651000,
-    "summary": "ICIMS takes software offline after security incident Staffing Industry Analysts",
-    "src": "SIA (GN)",
+    "t": "In today's frozen labor market, is gray hair a liability at a job interview? What the science says about how to get hired - MoneyWise.com",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV3lvclIyS2dNSnBTdUUxWE5mSE92OVB3NjJsMDFZdXBXWF9IZGdORXpyOG9BM1VscExuaTJRejBzM2YzRWEyTEFLakRqcG1abW1ReHBVbS10S2tBUDY0MTJfMlRSUW9rM1ljS1ItbmVYSDJfM1h1RzFaaFVrd0lfNFhzaDRRMGdmTU9DRjBzWVR6U05q?oc=5",
+    "ts": 1798628416000,
+    "summary": "In today's frozen labor market, is gray hair a liability at a job interview? What the science says about how to get hired MoneyWise.com",
+    "src": "Hiring & labor (Google News)",
     "lean": null
    },
    {
@@ -1135,19 +1142,19 @@
     "lean": null
    },
    {
-    "t": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvVTEwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
-    "ts": 1798597800000,
-    "summary": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed The Guardian",
-    "src": "Hiring & labor (Google News)",
+    "t": "Diatonic Healthcare takes majority stake in nearshore staffing platform - Staffing Industry Analysts",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTmoxMTdqVk5pWUdTNGVza1RQcDBYTXZOLXlyc21RNldUSU11VlRwUWFNaGRNXzJRQVR2U184NlZTY3lTREdVUUlPS3JVbi0zWXdRaVlhZFFTeTgwak4xaEhBTU8ySlhpWHlSMjRPdHhySm03aU5PUVNUdXAwY2QwQlRlanJnMXBDSGhwWkh2LXZZQnFjRVBGNEZMRUFVSGlLZE1ocWtFZEkySlV1T2F5b09MYmdkVHllaTlqX2VRZHllUlJCSUE?oc=5",
+    "ts": 1795475612000,
+    "summary": "Diatonic Healthcare takes majority stake in nearshore staffing platform Staffing Industry Analysts",
+    "src": "SIA (GN)",
     "lean": null
    },
    {
-    "t": "Stop talking: Healthcare staffing leaders share their habits for success - Staffing Industry Analysts",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLTdHOHQxSldxbE40V0pOeDYzMGtCMW94dTJsaUhqdHY1TmFNYkI2ejhjWFBwaGRLclVRelB1ZGhPdFpRUGZWbThuRlREb202Z1BTLTYyb2tmcTR6M2I1cG9WZGtNWmtjRE5nWldMejdVbDhzcHdWb3dQY1JIaTFLSThDQjA1TjlUOWUyRllKSzh5V1JVWHVMd3ljN2l4Z25vN0hHRTVtT0stTi1YMnBFeGhoRjJxVUluUmQ5OFNhVWd6dGhqZGc?oc=5",
-    "ts": 1798040016000,
-    "summary": "Stop talking: Healthcare staffing leaders share their habits for success Staffing Industry Analysts",
-    "src": "SIA (GN)",
+    "t": "Lowest-paying Jobs in Chattanooga - Stacker",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHZfYnNQWEJlem1IYkdfbEhKSGwyR3EtTnI3RmpOUzVNaW42Rk9QNWNfVnZObEVZTVF1b3oyNDV6aU9yN2ZCOUVzVXJvRmNsRDZ0cjJ3Nk9vM0pGX0pWVm1LYzNfUVJ5ZUZpSWFYbDF4TG5LU0dabTJCdXc4dnBtZ3EyVVpObGc?oc=5",
+    "ts": 1798603297000,
+    "summary": "Lowest-paying Jobs in Chattanooga Stacker",
+    "src": "Hiring & labor (Google News)",
     "lean": null
    },
    {
@@ -1159,46 +1166,6 @@
     "lean": null
    },
    {
-    "t": "Minimum Salary Changes Announced - Fragomen",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
-    "ts": 1798592538000,
-    "summary": "Minimum Salary Changes Announced Fragomen",
-    "src": "Hiring & labor (Google News)",
-    "lean": null
-   },
-   {
-    "t": "24 Seven marks 3rd deal of ’26, buys IT staffing provider Ursus - Staffing Industry Analysts",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFZBaUJqYU9pMzFiaWNGcHhvZFRxRjZzMVZLZ2wtMW1JTjk3cU1EdF9POXFRaExTSEpMckF1Si1KcjNfd2tYVlFLMXNXY3VBV3F0NGRGclV5S3FaSXA4SXExM0FjMFd3LVhUZ3FJZzdBbmZqZEo4NzBQN3RFZnl3UUUyZTRydVZrVFFvUGY4b0dQNXY0UTNSa3N6SzNtM2NBVDkxcXcyel9qZmI1TDlYQ0R5d2djWG9X?oc=5",
-    "ts": 1798040016000,
-    "summary": "24 Seven marks 3rd deal of ’26, buys IT staffing provider Ursus Staffing Industry Analysts",
-    "src": "SIA (GN)",
-    "lean": null
-   },
-   {
-    "t": "More Labor Mandates, Fewer Job Opportunities: What's Coming in 2027 - Reason Magazine",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOenY2U3UyWU0zd0ZhMG41VTJsSGdLeEV4QjlLM1d3OGZaSm1hRUFiNlkxSXZaNGNiRVJxXzJlSzNxOXpHY1FkcWVIa3E1VGxkYkVQTWtlN1RmTzhCWjBCMlM3b2tZdHlQc1htSWx6QWpEUm5QV3EwYUoybm94a3dqc0xCTjhOTWNoTS12ZUJENXR1NS1pZDJIaVBFSQ?oc=5",
-    "ts": 1798574445000,
-    "summary": "More Labor Mandates, Fewer Job Opportunities: What's Coming in 2027 Reason Magazine",
-    "src": "Hiring & labor (Google News)",
-    "lean": null
-   },
-   {
-    "t": "Everforth updates revenue forecast, discontinues legacy trademarks - Staffing Industry Analysts",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFNvQXNqTkN1YVBtdXFLdkwyaVJucl9rZXQ1MEFVR3pUMDljUEZGVmkzTDVENE5kRS1CMnFGazdFY0JlbFpoOHBOaHQzSm8tUlQ0VXpFQTVodlhxZmxGd3YzYW9KaW80LVZaR01kYkdTQ0F4Z1p3UlY2Sk0zZDc0MklBS3ItYzljc0JPcG1OdXRoMWR2TWpvcngwdU9SZGNoUDNIZGN0dmg1NTBtMTBvRDQyeFRub1FwRnZBVXp3?oc=5",
-    "ts": 1798040016000,
-    "summary": "Everforth updates revenue forecast, discontinues legacy trademarks Staffing Industry Analysts",
-    "src": "SIA (GN)",
-    "lean": null
-   },
-   {
-    "t": "2026 Workforce Insights Wrapped - Revelio Labs",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5la21jeTFUVEpMQ3paeDhtV0JsX2x0RHlZVUhrSmJBckhlMFZZMVFLcnV6T3BWVE1paENWU3RoMTBCLXhVYkFfa2tlczB4SEtueXFGcG11OEVmYks2Y0tvXzExbGNYQWhJeU11TFZiRUdtcEx2dDhUa1ZoUQ?oc=5",
-    "ts": 1798563600000,
-    "summary": "2026 Workforce Insights Wrapped Revelio Labs",
-    "src": "Hiring & labor (Google News)",
-    "lean": null
-   },
-   {
     "t": "CSI Companies acquires healthcare IT firm HCTec - Staffing Industry Analysts",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZENVazhqb1FWenJtSTJSWGxHNnZFbGlsSk0xYzVReXN5azkwM01qakpLZldvSlZ3WmU5Y3RqZnNWcWlBaGxaZXVseTItS1NDbUVoaEpzWW56Q0hocTYzSnBuTXdIN2l5SElCM2s1R1J1VVBNNnBVRjlGUkRpQlpwc2ZRNzljenFyWms3aWJaSldJajdGWFFwMV9DVjJ0a2U4WWZXQzln?oc=5",
     "ts": 1795475398000,
@@ -1207,10 +1174,10 @@
     "lean": null
    },
    {
-    "t": "Despite labor reform, Argentina’s job market continues to deteriorate - Buenos Aires Herald",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPakpNaEdoQWtXaHJ6V05mSkN4R2xLVXVwOFBRcXhyeUR2a25QZGZVOGJjaVRFVHZjSEVfMVVZTm1LbG1oNHdMeExKWnRNVTh0bThjeGtGWVkxZXgzQW5MR1NPRjBVV2U3NlVRSmlYV0dKNHY4Sm0zdWNvUzdCbS1wMWgtdUVvLWxucVlwOVE4VGtHR2RZX1RjNjBfU1lOcWI1Q21jRTNCc1NRUlk?oc=5",
-    "ts": 1798502159000,
-    "summary": "Despite labor reform, Argentina’s job market continues to deteriorate Buenos Aires Herald",
+    "t": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvVTEwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
+    "ts": 1798597800000,
+    "summary": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed The Guardian",
     "src": "Hiring & labor (Google News)",
     "lean": null
    },
@@ -1223,10 +1190,10 @@
     "lean": null
    },
    {
-    "t": "Cheshire's November Employment Data Released, Here's What The Numbers Reveal - Patch",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3pGOHN2a3NvZHRBMWs3U3RQZHc3ZThjakdTZjZySndNQjZSaHBoZE5XU0JoUDItbWJfZ3NIRFpEWjNWdnF6cmtuQkc4TVljYlo0MW9mRGI3QTVTdi1KckpsQ0tjTHpWVHdCVVNHZzdSMEwxOHpzZThpNFRQenJGcVNISWJkU3I3b1VOU1dhV3QtLVZRUlUxVkNHdi03QjF1a3BDdlh4bnpwRXJOZUHSAcQBQVVfeXFMTmVRYjBpTXIzdUZWOXZkeVF6ekk4RjV0enhDV1ZZVWJPM09DTkEyUEJNc2tjLTdnWGpGRjkyRDJsQ2lCMzJTaXQyWkQ0VExQX1ozVjR6RGdCOGJwckY0eTBXTjNDZFdmT3czMGRSODhacDZubzhyRVJIeEtPSzhKY2FscDA0RnVwYVRMYmRrWXRYZVB0MkZQYXlGbnREVzZ2SjVnSEpNV1NsZHo5N25LTUsycHowZ0kyaExvTnV3dXlJeWVwcQ?oc=5",
-    "ts": 1798494477000,
-    "summary": "Cheshire's November Employment Data Released, Here's What The Numbers Reveal Patch",
+    "t": "New Layoff Data Show Job Cuts Down 41% So Far This Year - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
+    "ts": 1798589848000,
+    "summary": "New Layoff Data Show Job Cuts Down 41% So Far This Year WSJ",
     "src": "Hiring & labor (Google News)",
     "lean": null
    },
@@ -1239,10 +1206,10 @@
     "lean": null
    },
    {
-    "t": "West Haven's November Employment Data Released, Here's What The Numbers Reveal - Patch",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeFRVOTdGbDVHR3lFRjdaQWJXcFBfdkJmZzVzNDVUSUN4NWJTNU5TV1A3UmVsNHozQkllZHR2cG9janA5X01Qbm15RDE5b1NNeDJaVlJWM1FYOF8xa1dxX2F0VGctNkpHNEdvLUFVdHdZbGxMMzJsSnBxWFVBWUxmVGRGQXlWdUdwYXlVUHptd2FqNzlya0wtMnRDLVZUOElDclZUN1hyR2VzNnB3b1l0V2hn0gHIAUFVX3lxTE4yS0l1M0t5amVWQ2VPc2U0enpxSVB3Y2NZU3l5ZmN4SlhON1FUSDdYZ1VWUzZDRXBPNXdUdEdVaWV5eHUyMUpyWWZyZUIybkFKWU5tRDg2XzBZWUdla2wxemZVTW9kQnF0MmUtZjRzQVN4aVpvMzd4U1hzZG5ZaklDeXA1b0ZLRDBnd0Y0VjRWODV5Mm43eWdlNkk1bmU1akVBc1lzNk9Bck1HZV8xVFRuaWl5clU2Vm1Fam1COUZCVHhheFZwS1dx?oc=5",
-    "ts": 1798494176000,
-    "summary": "West Haven's November Employment Data Released, Here's What The Numbers Reveal Patch",
+    "t": "More Labor Mandates, Fewer Job Opportunities: What's Coming in 2027 - Reason Magazine",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOenY2U3UyWU0zd0ZhMG41VTJsSGdLeEV4QjlLM1d3OGZaSm1hRUFiNlkxSXZaNGNiRVJxXzJlSzNxOXpHY1FkcWVIa3E1VGxkYkVQTWtlN1RmTzhCWjBCMlM3b2tZdHlQc1htSWx6QWpEUm5QV3EwYUoybm94a3dqc0xCTjhOTWNoTS12ZUJENXR1NS1pZDJIaVBFSQ?oc=5",
+    "ts": 1798574445000,
+    "summary": "More Labor Mandates, Fewer Job Opportunities: What's Coming in 2027 Reason Magazine",
     "src": "Hiring & labor (Google News)",
     "lean": null
    },
@@ -1255,10 +1222,10 @@
     "lean": null
    },
    {
-    "t": "AI’s Impact on Jobs Is Becoming Clearer - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaHB5eHJScjRfOHlXalNUcHRuenozZ2tKOWpCS0R2VEtldmxoQ1Fnd3VGUlBaVEc5UjN0UUFyamZBTU9kLVBGVnZYcGc1cW8xYnh1bU1ZNWo0cHpObG1fbmJtU2pUY0tpVWEyeHhUT3JNeU5WMjRQOXBoVU5FQkNMaQ?oc=5",
-    "ts": 1798484700000,
-    "summary": "AI’s Impact on Jobs Is Becoming Clearer WSJ",
+    "t": "2026 Workforce Insights Wrapped - Revelio Labs",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5la21jeTFUVEpMQ3paeDhtV0JsX2x0RHlZVUhrSmJBckhlMFZZMVFLcnV6T3BWVE1paENWU3RoMTBCLXhVYkFfa2tlczB4SEtueXFGcG11OEVmYks2Y0tvXzExbGNYQWhJeU11TFZiRUdtcEx2dDhUa1ZoUQ?oc=5",
+    "ts": 1798563600000,
+    "summary": "2026 Workforce Insights Wrapped Revelio Labs",
     "src": "Hiring & labor (Google News)",
     "lean": null
    },
@@ -1271,20 +1238,156 @@
     "lean": null
    },
    {
-    "t": "Labor market news: slow hiring and India's job growth - Revelio Labs",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Pd1BSMUVBLTBiSURueTJvVDAybFFFRFBEcjZuZ3VRMk1lQm5jSnBDampEaUkycEtIYzY1NGdxTHUwOVhXck1Wc2M1ZWMzREVleVdLY3E0OVVGSE9qdi1WVkZwNEhJZGtmazRVNVhXYVFyQkl1ejhj?oc=5",
-    "ts": 1798476693000,
-    "summary": "Labor market news: slow hiring and India's job growth Revelio Labs",
+    "t": "Lowest-paying jobs in North Port - Action News Jax",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGx1TFBJSHAyb3B0R0xIRElDRnAwUzJybE9KQ3EzYWJxamFaR0k5TFdKN3RYXzc0VTVsbTR4LTVOWWVwc1RIcm80ZGY3LTlXTUkzODlFWXYwV01iR2dfQ3IwM3pjNUtGZFl3TFFvQVQ0ODBTcHgtTTVEQU9CS0VoQThacWpuUTB4OEJWaVlHYVlTOFV4bzNHZUpjT2jSAZwBQVVfeXFMTzhsdUxQSUhwMm9wdEdMSERJQ0ZwMFMycmxPSkNxM2FicWphWkdJOUxXSjd0WF83NFU1bG00eC01TlllcHNUSHJvNGRmNy05V01JMzg5RVl2MFdNYkdnX0NyMDN6YzVLRmRZd0xRb0FUNDgwU3B4LU01REFPQktFaEE4WnFqblEweDhCVmlZR2FZUzhVeG8zR2VKY09o?oc=5",
+    "ts": 1798559954000,
+    "summary": "Lowest-paying jobs in North Port Action News Jax",
+    "src": "Hiring & labor (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Despite labor reform, Argentina’s job market continues to deteriorate - Buenos Aires Herald",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPakpNaEdoQWtXaHJ6V05mSkN4R2xLVXVwOFBRcXhyeUR2a25QZGZVOGJjaVRFVHZjSEVfMVVZTm1LbG1oNHdMeExKWnRNVTh0bThjeGtGWVkxZXgzQW5MR1NPRjBVV2U3NlVRSmlYV0dKNHY4Sm0zdWNvUzdCbS1wMWgtdUVvLWxucVlwOVE4VGtHR2RZX1RjNjBfU1lOcWI1Q21jRTNCc1NRUlk?oc=5",
+    "ts": 1798502159000,
+    "summary": "Despite labor reform, Argentina’s job market continues to deteriorate Buenos Aires Herald",
+    "src": "Hiring & labor (Google News)",
+    "lean": null
+   },
+   {
+    "t": "West Haven's November Employment Data Released, Here's What The Numbers Reveal - Patch",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeFRVOTdGbDVHR3lFRjdaQWJXcFBfdkJmZzVzNDVUSUN4NWJTNU5TV1A3UmVsNHozQkllZHR2cG9janA5X01Qbm15RDE5b1NNeDJaVlJWM1FYOF8xa1dxX2F0VGctNkpHNEdvLUFVdHdZbGxMMzJsSnBxWFVBWUxmVGRGQXlWdUdwYXlVUHptd2FqNzlya0wtMnRDLVZUOElDclZUN1hyR2VzNnB3b1l0V2hn0gHIAUFVX3lxTE4yS0l1M0t5amVWQ2VPc2U0enpxSVB3Y2NZU3l5ZmN4SlhON1FUSDdYZ1VWUzZDRXBPNXdUdEdVaWV5eHUyMUpyWWZyZUIybkFKWU5tRDg2XzBZWUdla2wxemZVTW9kQnF0MmUtZjRzQVN4aVpvMzd4U1hzZG5ZaklDeXA1b0ZLRDBnd0Y0VjRWODV5Mm43eWdlNkk1bmU1akVBc1lzNk9Bck1HZV8xVFRuaWl5clU2Vm1Fam1COUZCVHhheFZwS1dx?oc=5",
+    "ts": 1798494176000,
+    "summary": "West Haven's November Employment Data Released, Here's What The Numbers Reveal Patch",
     "src": "Hiring & labor (Google News)",
     "lean": null
    }
   ],
   "boston": [
    {
-    "t": "Boston To Continue Offering Free Rides On 3 MBTA Bus Routes - Patch",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUURXeGxtaC1CVm5pLUtTY1gwaERtdkZsU3VzR042bGZqVzFoZWpUQjR1RF9Odm9xSGpxZnB5VmczNDFvTFFJLV94YnFGUy1HUEEycjc5enV4Vk5wT1FTakExY2dGSXlPejY3Z0J2cWpBRHlxYU5rUm1VczZNZGVRUVNQQnhNaWVkVTFac2RHOXhnMUpEal930gGwAUFVX3lxTE9tbTlVMnUxd3NFbWtKdk4zc053VmJVeEFfODZSTHU3NlhVOW9wal80anU5S0FiYWlPLUlqTTlFa0lldnlMRHQxbWpDZDNIYW9OU2V0czlwQ3RMZXBpR05VU3pxYW10cm5va0hsRWpPTlY2aDA1bEVvaC1zSlBHbWMxcHRCN0lwOExveVE1X2JsQ3djbTNwVlBYNkNaTzZQS2FZaVlfdjZBUF9CT2JweFNB?oc=5",
-    "ts": 1798641721000,
-    "summary": "Boston To Continue Offering Free Rides On 3 MBTA Bus Routes Patch",
+    "t": "MEMA launches crisis hotline to help clean up storm damage - NBC Boston",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVldmM2syZ0E0SWJNWnlrR3UzWEM3OGdVekQwbmNtMzEtYWI2RjJpODJnWHJjenI1bEd3OVVQd2VtQjdSc3NjVFNWLVBTdkVwLTRZLWViTmFSeExadXBaRXFJbmZnNDN5NEI0WmN5akRSMG8wZk5TMjN3MndTNFJremlSOGtHekkzTmNjazVNQk52M3JvcW1VUtIBoAFBVV95cUxNVFJpYzUtelVlczBrNU9nUERVbzNxQnIyRTZYUXRFSjBDakw3cFExYVN5SUFSY0hHYWdTbGJaaDRGQlRFeFZYbk5QM3o1TFZtUzl2YWwtUXZKdC0tdXlteTZhRTlWaEdtXzBLODhjSllTVU95Z2tBU18wdC1qRWZHeWp5R3ZtYjl2Vm5WOFFOQWdZaThsTmg4bFc0ejRXNmp5?oc=5",
+    "ts": 1798663430000,
+    "summary": "MEMA launches crisis hotline to help clean up storm damage NBC Boston",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Man dead, woman rescued in four-alarm Jamaica Plain house fire - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORDFWSlliM2tpYWs0YTM5UE53SldlSVZvc1NUV1BoZ1pYbDZwUFBVRjF5SEdWYWZGbmhNYm9NS1liTlBROWtBb1ZZdHBsSTltOFhtNnB6YXVLcmNPaWs2UGVESEtDSi1DaExoNlVreDJld2Q1NlliNDBITVNHSWsxUGFHeFk2bDBHTUJDX0c0Qmw5T2hxWjJvLS1IazhTUDZGUk1LZg?oc=5",
+    "ts": 1798660487000,
+    "summary": "Man dead, woman rescued in four-alarm Jamaica Plain house fire Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "Here are Greater Boston’s hottest markets heading into 2027 — and what buyers are paying - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd3VyeTg4TUdKcXBneHBaRVYxdmcycDFJYndYQ3BUbi1SNkNKYnpySEQwbmVzZWMyUzZ2aURWOGRFUjgwaGlFUUd1SFk3WS16OTVsaFRfcnUwNkEycWlLTUNyN0xNUTZpVmlGTWlUTFdadm9Xcm1NODcyT3g5akl4eHJRMlNmUQ?oc=5",
+    "ts": 1798636181000,
+    "summary": "Here are Greater Boston’s hottest markets heading into 2027 — and what buyers are paying The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "Snapchat settlement brings 90-minute limit for kids, $$$ for Mass. - NBC Boston",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV1JHX2VSdGRvTDJpY19HaU5jbEREcnZONnlKTWdka3ZVZEFfVXY5UkxSLTNOb2g5YkxiMEw4cmRxdUplcTFLdUEwcERzcjRBWk5OUks2SGpPT1N6em93ZEZ4c25TWVowbEh1dWdvaTg1LUFYelkyWXVLSkdBZFYtN1FkZHE2R3llSWxNendtSWzSAZgBQVVfeXFMTmpnSkZDaDQ3WS02dWtNM1VyZHJHUk5NOXNvY1pYby00YmpCWUZPS2ZwR2I2TGFoTjlrYUdSZ1MtYzdDaTFqX3Vhd3RKZ0xHRjNwcUlKMWpobmJfOUlNVHZVNElDbzBkODQwV2JnelJnMm9mVUJmZU52STI4T3dDVDViQ29RZFo4eUdfWmFDZzZsazVqS21xU24?oc=5",
+    "ts": 1798661155000,
+    "summary": "Snapchat settlement brings 90-minute limit for kids, $$$ for Mass. NBC Boston",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Bruins need more balance from top line - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOUI2WURjYTBIM2Rob3JpUmM0SFNNOXdlZ3JpekVzN2RpZlRrOXFndS1XRWI1N1ZkdVhMNTFYVGN5VEx5Z0xPSHpmV0g5Y2xUa1hvQjB5SzNPeDZMZmFzSkJ3WTNBa1lXVEozNmo4MWwxaU42QXJxQWl3aU05dHNzd3dLZ0FtUQ?oc=5",
+    "ts": 1798653388000,
+    "summary": "Bruins need more balance from top line Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "Measles surges toward 10,000 US cases - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wYVhHVTAtaC0tb05ZUHhmUmM5MWVQR3c4NENraUllMG9lWFZHRHRHN2ZHdzhKQ2IyUGdFT0dlRWgyc1RGR0hERFJqdHRKQW9yTnc0d1RVeDBxck81dnBsRTQxVjd6RDZZenQyN0M5dmkyZDNPS1M3NA?oc=5",
+    "ts": 1798628280000,
+    "summary": "Measles surges toward 10,000 US cases The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "Red Sox's Biggest Steal Isn't Roman Anthony or Garrett Crochet - Sports Illustrated",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRV80bi16SnNhSnJRYlptUGtjb1lCSHVhbXk0Q2NHRlNUUzJwV1lhSWg0dXROSTBuVU9IbDJ3aG1QVXpnY0RMRUpUaEJzT1JlcHlQa2poRUF5bVotN21mYU45d0R1RjBKV3ZBMlRZeGpqSFVpVGprNlVRdE83UzNMNFFvU0syNk9tTl9wTlhsRHp4RnNCa0ozeXZOWUJtNUpYX2xjbnl3?oc=5",
+    "ts": 1798660801000,
+    "summary": "Red Sox's Biggest Steal Isn't Roman Anthony or Garrett Crochet Sports Illustrated",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Celtics reportedly among Draymond Green’s desired landing spots; should they want him? - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEdYNXZlSjJoZllfZ3lvZHpodVBOWnhSYWVOd2JReHZKQ2RZcWtQS2V1X2tERHN1RGFzVjMyb3VkN0VZSDlzZmNWSWlZWjcxcTJtNWRtLWFOWVRrWXIwcWV4QjNKSHp6V0VIQXBZLUVoeld1ckFkZkVnMS1Uek9MaFZfXzNYOUg0elpnQ295eWF2SzhSNG92Mk5uV3g5b1piS21keFFza1hDZTdRZG05dTltdndsaXdSbUVzdXFRV2tLZw?oc=5",
+    "ts": 1798646642000,
+    "summary": "Celtics reportedly among Draymond Green’s desired landing spots; should they want him? Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "A Dunkin’ uproar. A stolen mascot. Gas station concertos. Boston’s local business stories of 2026 were anything but dull. - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWtPeGdqUXZVT2hjR2JfQTh2UFdGUlN2c3JWS1BrRWg1bVNldmVTcnpiTTAwaVJGM3RiZHpPcTdvb3hWUTRTbTFwUi1zUm9JbEhqTmk0LVRPR2Y3U1hZTDduQWk0MzhvUUMxYjBaNDd6UUkzS2lPT3NKVlRCMU4yRXcxQVJnMV9BQmNaa1hOdFJYRDZT?oc=5",
+    "ts": 1798627080000,
+    "summary": "A Dunkin’ uproar. A stolen mascot. Gas station concertos. Boston’s local business stories of 2026 were anything but dull. The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "THOMAS BRENNAN Obituary (1939 - 2026) - Milton, MA - Boston Globe - Legacy | Obituary",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHd1VWJYNk03NERSMDVnMmZneFFrRW5XV1Y4M2RPbWNET2pLTFZ4RUdOTDk0dklXYi1oQ0Z2ODQ0Q3RscVQ0ZUd1MzhaaF90d09YTlNQcmVaZmFxMnBOSGN4UUY5X3ZZWWFjY0hQMDZQNWc3M040YUUwTXFUUzN2aEJZRTAzNk9yY0FLWmdOMFp1b2c?oc=5",
+    "ts": 1798657174000,
+    "summary": "THOMAS BRENNAN Obituary (1939 - 2026) - Milton, MA - Boston Globe Legacy | Obituary",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Meta AI chief apologizes for using a slur at a private event - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zV1hlQnNEakdGSkoxTnJXN1dTTm42UHkwZDVPZEV6UTRPMHNWTnBWZUQxQWIxclFpMDlrNHlzdU84SzBzczBMUHk4b01XSzNPREN3OW5Sc2dLeXA3ZVNqN3k4QVgzYkVYRERZ?oc=5",
+    "ts": 1798644515000,
+    "summary": "Meta AI chief apologizes for using a slur at a private event Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "Mass Save needs an audit. So do other Massachusetts energy programs. - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnVRTjlKTzVFaFhaS1BzU2hmMWJieUF3NHdYQUJIejV5NUxMeWZNZ1A4Rmt3dW5IM2k2bnhVVEVFd0ZuVV90SVJINHFiMEluZ3lZUGNWeHBvTmxVeUJxWlRXSDhtV0NCNExzLXEwS0U1dmxMV1Q5WGdzWUtQQzM4amtyQTVhdmk1bHhidjU5VjFQd3VOR19sMkoyTHlmZw?oc=5",
+    "ts": 1798617735000,
+    "summary": "Mass Save needs an audit. So do other Massachusetts energy programs. The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "5 Mass. tech companies that joined the 'Unicorn Class of 2026' - The Business Journals",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOel8xYWE3YVFDSVBZTjYzTGw5TFhwRTZXWktpdF92OVVPdE0wa3FiVFpvWURTVWdEUXZJM1FUSURVZnpkTDZoZko2X0pZSVkzVk1iSzB6UVVHLWdEdFJqVm5JT0xRaWxTZ09tZjkyYXpfVUZXRGV6T243bGJVOTJvcGlNOWt6em9CNDNoQlF3?oc=5",
+    "ts": 1798655940000,
+    "summary": "5 Mass. tech companies that joined the 'Unicorn Class of 2026' The Business Journals",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "26 for ’26: Looking back at top high school sports photos of the year - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2RBT3hhcmg1Y2hEQUdWQ2lJT3VhRk05NjZaMldSaEdmXzVsclhXVTdWNXJIUXVaX3RZUkVWN0gyTXIzc3hmejhlLVFUUXNQb2hXQlBIN3RtR1VxUEI5YU9KX045OE56dUh3Z1p0WWdONEphaTl3X0c1bXpTQWVTVmRrc0x6eERLTDd6aGxGS3loaUxVMDN6TnVtWGd1STBmdGlCWDV0UVd2T1VN?oc=5",
+    "ts": 1798626455000,
+    "summary": "26 for ’26: Looking back at top high school sports photos of the year Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "Want to find your next favorite dish? Try the Globe’s 12 best recipes of 2026. - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xdjNiUk9TNEhnR3ZoR09qUy1jc2NiRmZYbVJYZkVoZTB0ckVzRnBWOU1tdDBnRTZmUkFvczFkSXpQQVFVV2lzYW02TWcxUVRvcmY1T3ctb24xVW01WURabTBRYTlxNWpHamszSHQ4Nks4b3Fza3pLNmxOaTlEUQ?oc=5",
+    "ts": 1798613452000,
+    "summary": "Want to find your next favorite dish? Try the Globe’s 12 best recipes of 2026. The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "Boston Celtics vs. Chicago Bulls: Stream, lineups, injury reports, broadcast (12/30) - Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWG9hOW1mSVhPSFJkTW8teVYzRWZhZXh6MFBnTXpENnJoUFRXT1RVbTloZzhRbjkwTjBBUUlPYlVJVm9wdDFKSlBfWUlwMVkyM3FzaDdXVWNvbUxPX010UktOZHp4YTY3V3Q2aUZQUnlieTVEbzJER3dtUGQzVmRmc2NNRi1QRnFmS2otYw?oc=5",
+    "ts": 1798653250000,
+    "summary": "Boston Celtics vs. Chicago Bulls: Stream, lineups, injury reports, broadcast (12/30) Yahoo Sports",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1297,10 +1400,18 @@
     "lean": "R"
    },
    {
-    "t": "How Cavaliers Are Still Trending in Right Direction, Despite Hiccup in Boston - Sports Illustrated",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRGVJNXIydkM0dTE2c2ZJMXFkeXZkWThLYm9ueTBnVjZGYjVUZjZaa0RRRDZsSGFXYVdrUGdvRmNQMzROMGlxazZNNGM1NGJnLUN1T0IyUWVnVS1IVlYxN3ZFckFqZkVQbWd0V1BQaWlnMVNnbGp3elNBU2d3RVUyMG1pSlN3VjU2bExkbEppeTRPbm1OLTJTOHpEdllaMVVKbE5HVFRITG1GVUZHYVpPRU1XOGR0NFVZQkhyZ2I4Mkd4ZXB6a2c?oc=5",
-    "ts": 1798641000000,
-    "summary": "How Cavaliers Are Still Trending in Right Direction, Despite Hiccup in Boston Sports Illustrated",
+    "t": "In memoriam: Famous faces in Boston and beyond who died in 2026 - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GZTcyNURwbHAwZWR3QW14bzNFZ29PZ0p0M0JBVUNhbHdyZHlYY05JWm4ta0FaaV8xR3BWNVY0Q1ZmbUFYY0tJSDNNYmtlUmRtTFZGTkp2M0oxUW5BaUJIV0RVWk9yYW1nSVlYSm9iZw?oc=5",
+    "ts": 1798609800000,
+    "summary": "In memoriam: Famous faces in Boston and beyond who died in 2026 The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "Snapchat, Massachusetts reach settlement for new standards on app - Boston News, Weather, Sports - WHDH",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMEV3OThTZXg3QVdVOTlLakhCbGlCajdiRzZ1Z3JCc05vazBfTDVwLTZzWTNETmNpbktRNDZHbWlKVXhOOFJDRS1LZldrcFhtOTVmYlZRU05RUG10RS1fUlktU0xwRUV0dEtoY2hnQU1CVnJqaUpEWTRXUGRqdTY0T05jWnE2V0oyUURGYS1DdE8?oc=5",
+    "ts": 1798652533000,
+    "summary": "Snapchat, Massachusetts reach settlement for new standards on app - Boston News, Weather, Sports WHDH",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1313,26 +1424,18 @@
     "lean": "R"
    },
    {
-    "t": "First Night Boston 2027: Schedule, fireworks, performers, and more - Boston.com",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbENXYzBDYzNFbmdrUGFiTEpsVTllOGxidjF4Y3BtX2dUREJmVDZLanliWlExZDY5VTUxUVZlVGRJYXJMOV9TWUpzODVFaF9ueFVQRXQzbWNsMTRmWEVoQks3cUJRN21GSVJtRFhZanhCcjkwN0ZqMjZ6cmpnRDRLNzN3?oc=5",
-    "ts": 1798640393000,
-    "summary": "First Night Boston 2027: Schedule, fireworks, performers, and more Boston.com",
-    "src": "Boston (Google News)",
-    "lean": null
+    "t": "The six 2026 moments in politics that we won’t forget in 2027 - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUEs3MVRaWnJ4bEN2MzhqZWsyNnBrUW03MkV6UndGNUtyd3gzQVprb2lNclZXYUdnTkZzVnVZZWxFRjlSa2tLTnpaeHBfNXZuaERvNlZOU21IT0hxRWhkbjdBZ0VqVkxhTmctTFNGQmthM1RtNDJTVnZHekJtQ1dtbE5Rdw?oc=5",
+    "ts": 1798609500000,
+    "summary": "The six 2026 moments in politics that we won’t forget in 2027 The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
    },
    {
-    "t": "Seth Rogen’s mom defends him against Joyce Carol Oates ‘unattractive’ diss - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT2hkVlFfRWF4VklneW96NmpqeVo5UVFCNTN6WkhHS2p1SzZPa3pqV3g0RENmVTFvQl9OcGJBcGhnOGl0OG9YRXhzeXpSYXgzVHBEcDZ5U1hfMzNmaGQ1QXJQVnJfMGhlVnQ4amRNNk1Rc1ZuOEtyZWd2elFHcVhqX01KOHBZX3VMTWkyNUlKODFMcWc4NlgwN3JmeHJLc0VhcTY2bHNUTXpyYjNqZS1vUGpR?oc=5",
-    "ts": 1798605146000,
-    "summary": "Seth Rogen’s mom defends him against Joyce Carol Oates ‘unattractive’ diss Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Tens of thousands remain without power across Massachusetts after powerful nor’easter - Boston 25 News",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQczVqOVJUZEVJemRteWV5YUlTblZoY25WRkFsMXlJdHFuQnIySjladlF4UGl0LUpScFFQOC01RENvdHlUUHV2d3ZNM1JwQUx3bGNhM04xbENnbEpBSlNtS3VyWUhWWXY4bVJvUXEzRDRuVVJYNk0zNUttbU1uOWhQbG5iWWUyVUVPblgycWxRR1dGWENFN3VGRmIxMnNvaUhRY3J2MmM3STRJNUd6YldNR2xEclV2aW1Nb040M3VWcjVJMy0tdWZFTHRSZmIxdE5FejNfLUdzel8tdXctemNndHhUY9IB9wFBVV95cUxNTWpqbjdQcnhfbTFTcTlBM2NTanI4dVhzUVBrSGw0dTVkMkRhU0RpeXBUbFd1YkxhSGNpTEdhOXNWeWE4NWlKRGNPTkxQaFlGVjhpdWI4QTRSVk5mOHJ5VWZmaTczelNYX19kRjF1ZWswZ2cwTTNXVExQNUJQWHcxR0hsN3hyRkZBMUVZMi1nT21oOFJ3NER3RzQwQ1hIRENUZnB4bjdsMjQ1OUF6MHVwbDRicktfTVQ0anNhNnlMVzRCcWltWVJkdEo4ZkVsakwwOEpOcDdLZ1RyMmFWSnZrckNPdk5sbEhHSlZ6NlRneGppaV9mb2Zj?oc=5",
-    "ts": 1798636923000,
-    "summary": "Tens of thousands remain without power across Massachusetts after powerful nor’easter Boston 25 News",
+    "t": "Thousands still without power in Massachusetts after nor'easter - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeGM5eUxEcGhHOWFGQ1VLRlI3V0ZrMF9vWVFpejRxY2x6V0tfb0RjUUdzV0tUSTk4eTloOFE0TzVZU2JlRzBTRTR4V183MmtlVDY2aG4ySXNHbUdqSTRmTUZ5d2RyNFZGVlNSVTVydjBtX0VScTlzRzZwRjg3NXJaNVdfMHRiNkVPNlN2eE1vODIzaC1GeThOM3pRX2dYUV8xVXc?oc=5",
+    "ts": 1798651320000,
+    "summary": "Thousands still without power in Massachusetts after nor'easter CBS News",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1345,10 +1448,42 @@
     "lean": "R"
    },
    {
-    "t": "The 50 most expensive Massachusetts home sales of 2026 - NBC Boston",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRXBoNFFjWjVDclRqcTl3OWd0Qk9kY2JhdDBNTThJenJpTDJLRS1IbEFOdHl6a212UG5wczNVZHFCSkc2a0ZnSjRaYWtWaFNNSTYxQzJKWUZRQlgtNlBrZ1JDS3JaSkhGX3FvUWtWUkROTnRGTU00clE0MmFhb0F3al9ZdWFkMmxwZ3ZjQmtfcVU1OF85bGZKMEtVelhNT09Cb3VzY0JKbmJyanU3UWlrcURfa9IBuwFBVV95cUxOeXJmVUNYLVpibWFLTkRsZkQ2YzB4TC1jOFVzZ3BZVXp3VUxYSUN3T0hpZEJYdUVaR0VDcVdwcnZDdlppMmtPRERZVGMtYUNvT0UxX1dKSTdKYXRCejloVWNRbXV4YjN6NXFrYjRZbzFrdHpfREc5XzQ0ekNLczVBcklNYkVBU0NFQVJQampzSzhjQnFITHRYMUkzWl9jb1kxdEM1bXhTY2k5Z0prVjlIY0djSW1FeUNWd2Vr?oc=5",
-    "ts": 1798635361000,
-    "summary": "The 50 most expensive Massachusetts home sales of 2026 NBC Boston",
+    "t": "Jacob Kvasnicka scores in overtime to lift United States past Finland at world juniors - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzRaWW00Z0pSS1VLdW9PaDRQNDRDZ0VSOWc3LXpGRkFBcmw2STdWQlRXV2VGMlkyRWZDV3c1dzA4LXhvX0tCU29tblR1ZXdSUl9wLUZ3NnozNDE0VEJvejMzcXZ4SHhTNC1PajZicmYxMHVaTjZUS29yd2R1SzhIWnFtNWU3R3U2bEdV?oc=5",
+    "ts": 1798603318000,
+    "summary": "Jacob Kvasnicka scores in overtime to lift United States past Finland at world juniors The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "Total enrollment for largest colleges and universities in Mass. topped 288K this fall - The Business Journals",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZGdwUzRUbXNUQUd6M0FYRUpuZEhWc0xYOUowbWZZM1RlUEVBLXVUYUNybVpxYlA0Z3E0djBjbWZvN3ozQnQ3QzYwcVJUaXQwZ2N1cnNaOG9jTkR1OU85bGRnQlNCdVhFZDhHODJIMnBPQUN2SW1qSXAxS0RMTEstMVlGY2hiMm1jVjg5Z1FYd1ZLd1RhbzczaTNTVUFsVS1wRDZv?oc=5",
+    "ts": 1798650600000,
+    "summary": "Total enrollment for largest colleges and universities in Mass. topped 288K this fall The Business Journals",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Watered-down version of public records law advances on Beacon Hill as DiZoglio blasts House mid-vote - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcFhYck1aT0E4cG4yc0wwNWZGUG9hOWx4azR3N3lLcldBT05vc1hKNDB0eUU4YkdCaDhjdUl2STN0VWNNVmtyYm5xbHBZMHptM1M4ejdVblRyWDliTndlZ1FiMzVtMjhqME1uVUg4dHIwU0h5YmtFMVlTNWhmWnFxWmhVQmZJMWpMdjBIa0piNmhaRXNfOGZHQWNMZ05ZZmlZRXR5N0VnYWlVMGlsdFJHeDNPN2l5MzNCa1V2NjA2X04xUG9QOENkNXlUVzN3Q2JPbDJuWFpaNTQ?oc=5",
+    "ts": 1798591745000,
+    "summary": "Watered-down version of public records law advances on Beacon Hill as DiZoglio blasts House mid-vote Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "Go it alone if you must. But try bipartisanship first - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON0Vrb3YzdVN4RUh4UkJUeE1wMlFmZjZJUDJ1TWg3Y2xvUEVwZnY4MFpsa3JTcHNUbHFVSmY2d1dmYnNaNEtXa3E2czVCZi1UbDJMRm5IOGEtRHBzMVFpeTdsTUpzNnhyN0VCQ284T0tIaXJVMDRsUGtZQUE3MjB0VWx6c0FyRms5MlBkdENZYjAtcmFpT2lCeTBVRQ?oc=5",
+    "ts": 1798603200000,
+    "summary": "Go it alone if you must. But try bipartisanship first The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "1 Rescued From 4-Alarm House Fire In Boston - Patch",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56YndiRnRIV0hhVHlCcFVVb1hRcUlMVmxmMGY0Z0NvanFyVU1tNGhQaG8xREhmSWtUN2Z2OGFVSDhiQ0c2ajBPcFNycFNPd1R6eXhpY2JKYUdtdGg1U2I2QTB3NFEwOHpaU1NRUnBwenJlZm5xSGItVmVCcDkwVUHSAZsBQVVfeXFMTnVjbzBPVDNTNmluWjZrVzBLT3RBcHJkT1NfeHFodUEyNFgzTDh6VGNnR1lNOWtscG9uU0FCSlB6dUROZkJLczJJdzJfMDdSQlpmenRCS2lIVEZkUkc2NW1kemVjRnd5Q3hCVUtlNE9YeHhYNFBQSjJHejE2d29qWFFHV3lUWWhTN0c3UVlDTXNzLVZBamR0TDQySGc?oc=5",
+    "ts": 1798647276000,
+    "summary": "1 Rescued From 4-Alarm House Fire In Boston Patch",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1361,116 +1496,12 @@
     "lean": "R"
    },
    {
-    "t": "Power outages linger in Mass. after Monday's nor'easter - NBC Boston",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1FsNjFQZkpEcU5VX1NWQ2phaEwyTkVjZ0k1V1RaT1R1aTlmY0poTkNuamVZc3BtbHVnZXZxNTFCNTdaN0syUnd4U05tZ3Q4MzBlU3FKYURLb2RIaEtLbjJKc2Z5RDRXcE1fd1hORXRiOFJWOUVFMENpTGNBWVV5NzJCMlpRby05M0J4UE00bjl1Qld3bXJKSHNva9IBowFBVV95cUxOZmFTRXNCY09IQmZCVVdlYU5haUJUbkUtTmluX1ZRSzhlZW5FQzBkUGJqZWZSZExmNWRjQjRCSmt0SW1LMHlwOG1MRS03ck1rXzYwMC1jN2VWV3ZzNENsT1pGaG1SMS1VQjI1RTNDTkp5dGNRaTBvRW94WXpPejZ1UUpjckRtOHFzMVM5ekVMTFNlQWZmM3B1XzBqYVFINllIOUlr?oc=5",
-    "ts": 1798629104000,
-    "summary": "Power outages linger in Mass. after Monday's nor'easter NBC Boston",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "Monster storms take aim at California with huge amounts of rain and snow possible - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZOEVCdjJ2WDZ0NjA0MWRfNUN3UFdJd1FGRWxIemFzX2htWDRNRnQ4eU5SWVc3WEdKeTgybjZ5X0VzSDBKR1A2azNhUjN1c0JlRlg5enlEOXpkUnVJTGttSDNPdmlyTXpBOXlsclQtOElteWkxM25uVA?oc=5",
-    "ts": 1798587153000,
-    "summary": "Monster storms take aim at California with huge amounts of rain and snow possible Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "At least 50 Mass. homes topped $10M in 2026, more than half on the Cape and Islands - The Business Journals",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdHE1aDRPc2JjUmY4S0lpZ1RTUHRNNktqWWZUUEhXcThuYldqUG1FVU9RTWdNTjd5REJ5NHVFN3pzaWtIdEk4RWkwN3VBZWlHQ1dtUXR0cXd3ckNkRkUxZ2p4QmRlc2dEX1JNMlVWUjlSQmF3NjBYVUVRMUU4alQwN0RiR1RYUEN1ZXFBZl9PN3g?oc=5",
-    "ts": 1798628100000,
-    "summary": "At least 50 Mass. homes topped $10M in 2026, more than half on the Cape and Islands The Business Journals",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "Boston City Councilor Henry Santana discloses heart failure diagnosis ahead of reelection battle - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVVXenktekVJLTYwWklhb2ZNdk5WZF9ZMHdlZTlvekEtVjlSUUhzanhEaS1TZ1NDNDBsVkNoZHBncE0wUjBTR0pJb1libW13ZV9vem9zaFJhMUVRMFJWejdFNUwzaTN1RW5VaWFTRzA4eml0dlpzMThGdFBPQXRYT25xelR2MXNHazBid0prVGJiNjhtS2wxSW1aRHBoTF9EbVNhcFpzOUlfYkxMTjVQcGw5QURKdTFXNVVkUEJ4MmczMmx4aWRValhNNWo4cWgzekpF?oc=5",
-    "ts": 1798585534000,
-    "summary": "Boston City Councilor Henry Santana discloses heart failure diagnosis ahead of reelection battle Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Corner office shuffle: From biotech to banking, Mass. leaders who debuted, exited in 2026 - The Business Journals",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORVVBUnAwVFRhOVBBaWhZRW9SZ2lBSER1SnNzU1ZUczFncWswcFVKU3RROExPcktua3pZQ2RUaXFmM0h1SGM3TktRY2V6WW5tazBWTC1hQ2tVNmltRXNNZlJVYlZKZzdWWFRYWXhrelAwWGU4T3lveEx4OHEtVkJWZW1KY1F1eDh3RWc?oc=5",
-    "ts": 1798624800000,
-    "summary": "Corner office shuffle: From biotech to banking, Mass. leaders who debuted, exited in 2026 The Business Journals",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "Massachusetts man who 'savagely executed' his parents and sister has been denied parole: 'Never shown remorse for this heinous crime' - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNlpBQmpoWlJRcG5ORDVMNXkxM2ZyanJBeVkyMXAxaDB4bHlxTEwyNTNBbWRWcFQyWWpXMUlOdzFsUURrQ1pjS2tJRzJGT2JVZ3NfeHFEdFZScF9UMUl1S0YtdXlFUzJjU3RJai04dVVnSU13d25jdDZTcGxMRzhCd2lyZXpWSzRZLVRWY2tJeDFqNzBseHljOFZNWHhndEdpVldpUVlsVjRvblc5Mm1RVFcxQ25VaGJ4SEZ6WDBfQmdfeldjRExfd016RF9XTGJZQjIwQTJBZHZjbGlHRFpEbFBsSGFidDV0RGlaZFpiakpkeGZnbzF1RENRRENMUQ?oc=5",
-    "ts": 1798574763000,
-    "summary": "Massachusetts man who 'savagely executed' his parents and sister has been denied parole: 'Never shown remorse for this heinous crime' Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Arctic birds that look like \"baby penguins\" are showing up in Massachusetts after the nor'easter - CBS News",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WbWFxUHh3M0ZLZVVLRllGX1hqN3Z2R2xMTXI1aEtNSFI5ZHF0QUJLcUNqbURldnJPQTVnSWtCM1BnVXphVk1zNEZLSTlvWGRQaUd0Nl9JVlF5dEppUGxMT205U3FYSTBfR1MyWUpTbDVVTXVpX0xHanF0aXN3Zw?oc=5",
-    "ts": 1798606165000,
-    "summary": "Arctic birds that look like \"baby penguins\" are showing up in Massachusetts after the nor'easter CBS News",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "Bruins goalie returns after \"really scary situation\" - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENZVnB2ZWxqWnJjUXhhTU9NdGt3REdSMnJxOGhWTUcyUWRueDNSVzU3NkRBUllpQjJfaEJ6TWZSUWJyUC1UZDRmV1RyOE9YRmdKN24tMGVwVEdPTDd2ZldWbVZ3VFJvNlRpS2J1OUpmc0xZSXVYUGpCX2N2MmdFekVyUW1OanNnUkJIb3dYLWJHaE9NaEE?oc=5",
-    "ts": 1798568989000,
-    "summary": "Bruins goalie returns after \"really scary situation\" Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages - Boston 25 News",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVmh5V0U2MGFCa053Wkc5MlVSOEg1blVRZUtoM0g0RGx6endOUlBLamlrZHlKSHhLaUwtYzY3aTZieXhQLTlmM1VUQ1I4dUJHeld1T3Ryek5lWFV2aUIwUDRLTVp4NVQtclhmbGNhSnpJbGtoMGNXSmZOcldGU3RROXEyM2Z3d1Y2dlBQNHFUVjJWWURPZnFoU2JTa296WHVPeXl5UEVhRHhvaVN2c3JHWVJYWHNydG1rVEU2N3M5QlFwU25UTWFwalVQU0ZYbVZTSEpYUHZoOUVDZlloa0tKVVVOMXotdFpFSzhXMjFTSkh3QdIBhgJBVV95cUxPTWZBY2htZlF3QTI2Z3huUDc5VUhjbG8tZWRCNUpyMmRqTnpRaE5mTkpTTEI4N3lON19qWkpNd19aSG0zNC13cWVnb3hvVTFCX19yOG5ISzlPUXdFRTI3aHFEc3ItMEFsQ2pfV2ZxVWZLV2ljVDgzNDY0QklWVWh4S0d6bkc5bHhILW1OaTdyUE5LdDNNbHhtRXdpOVZGZUJlMlI3dGFQLW41bDA2ZXF2dldvemQtMTZDQmdVc2lYcXR0V1hvcVZmd3FoZWV3QVQ0a0xCcm9DR2h6dW1SQ1J6ZFllNV9nZDJGV0VXbHFRM2lfeVlzQVJzSzEyb3ZrUjl4SzBsWVR3?oc=5",
-    "ts": 1798603980000,
-    "summary": "Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages Boston 25 News",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "ICE arrests 53 murderers, rapists, pedophiles in western Massachusetts raid - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWHBETm15R0lJZ2x5Y2VFdHlTelExZUs2XzQzZU9Vd01xTDA3UVgtQ3Q4Z0d0VEE5dWxITmU4Vld3SlgtSTJaajZZUUtFOEdYWXJCc2ZSYXplMjBwWGV5MDA5TTQ3d2s1LWFSMXFxODdLbkllN0N2eWVhelVUZ21nTE9BX3R1MTRLbzVkY3ZGZlFvSHBqOElwbGFmM09GUXhxYlpGMUtDYm14OC1zODFfZXRQRGI?oc=5",
-    "ts": 1798563617000,
-    "summary": "ICE arrests 53 murderers, rapists, pedophiles in western Massachusetts raid Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Massachusetts Lottery sales surge thanks to online games - CBS News",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1dHMHc1WGFNbVo2Znk2UUNVeVNQSjJRVldsdGp5LS1DaG9VQmxCYmtFX29IbWtIZTdVZ0dfNmJEdG1Nall6b3VRNUxsMkliT0p0czl5WklncXFYNFEzanZ2NDFwSHh6V3E4S0k0NklsODh0MTFkRzQ5MzhXOXI5cGN3YjIyWl9qV3g2Njdab19NekNnckxmSm9n?oc=5",
-    "ts": 1798594440000,
-    "summary": "Massachusetts Lottery sales surge thanks to online games CBS News",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "How Joe Mazzulla reacted to Celtics’ longest win streak in nine years - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb3F0eTVrdUJ2NW9wSWJWekJxTkcxeTJhQjRXVmpZa0xabGxId0ozZzhtQzUxSzNkVUVoSW5NdXJwYlhJVnRQNGZjU0JFSE4zV0dySUJ5SVVlX0RnRjJEMVh6Z21jdGhvVjdzTGQzXzlrOVRRamVzbkxWYlBVdVFNVDNTUWszUWhoSVZvVFFOT0U1Xzk0VXRmLUxXLUFwLVowSjRtZkJvaU43UXlNTGc?oc=5",
-    "ts": 1798562548000,
-    "summary": "How Joe Mazzulla reacted to Celtics’ longest win streak in nine years Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Storm floods brewery in Massachusetts: \"Bring your ice skates tomorrow.\" - CBS News",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EV2VBMGxNWWdOMWFfOEtpSy1aMl9Jd1Zzb2xVVG5HamxvWVloZ1N4cVpSbExpM3N0NlpXRVUwN1VLZWJlOFhzUXVKOG1ZSE92ZzlLNDB5d2YyM2pTOWxVeVowTnphc1BsSGpCN2puMjEzX2FIM0hycllJdFk?oc=5",
-    "ts": 1798588380000,
-    "summary": "Storm floods brewery in Massachusetts: \"Bring your ice skates tomorrow.\" CBS News",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "Fun and Games - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzUUxva3hTQ2dFQUROcXlycGEwWVJaMTViM1kwcjQ5UmViS3RLRGZzRG9hdTdVTW1lVXZnbmpnLWQzeE5fYkJXZ0V5QWdhemktWTF0Z29n?oc=5",
-    "ts": 1543922460000,
-    "summary": "Fun and Games Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
+    "t": "No. 8 Catholic Memorial answers call, explodes in second half to take Garden City Classic title - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmU0WldDd1YzRnMxd2llNGZhNGFrU0tsckJfcTMxdFBXS2lHM21raWRkbk1kMHJCQjdDdkw0Z1dTZmpWZzBodVhKZmoxQkJ2ZlFueXktcnBfV1ZDS3RELXQxZjlnSC14U0FWVHl1d2ZtUHZ1MG83bnU1NVptMzZ4ZVJISlVPXzcwRzV2anFvdEFaR0RHbEpjOG5lUlBfNFNuYXlGSElSVQ?oc=5",
+    "ts": 1798591799000,
+    "summary": "No. 8 Catholic Memorial answers call, explodes in second half to take Garden City Classic title The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
    }
   ]
  }

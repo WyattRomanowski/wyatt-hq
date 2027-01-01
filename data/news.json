@@ -1,24 +1,152 @@
 {
- "updated": "2026-12-31T22:24:53.661Z",
+ "updated": "2027-01-01T02:58:22.129Z",
  "errors": [
   "The Guardian US: 403 https://www.theguardian.com/us-news/us-politics/rss"
  ],
  "sections": {
   "politics": [
    {
-    "t": "US citizen smuggled Revolutionary Guard associates across border: Prosecutors",
-    "url": "https://www.washingtonexaminer.com/news/crime/4849126/sharon-gohari-convicted-human-smuggler-aided-irgc-associates-prosecutors-say/",
-    "ts": 1798755451000,
-    "summary": "A naturalized U.S. citizen convicted of human smuggling aided more illegal immigrants tied to Iran’s military than previously thought, according to court filings. Iranian-born New Yorker Sharon Gohari helped at least three people affiliated",
+    "t": "California's Rose Parade postponed for first time ever over relentless storm",
+    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798771388000,
+    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+    "src": "BBC US",
+    "lean": "C"
+   },
+   {
+    "t": "Federal planning commission approves Trump’s DC golf course overhaul",
+    "url": "https://www.washingtonexaminer.com/news/white-house/4849504/federal-planning-commission-approves-trump-dc-golf-course/",
+    "ts": 1798770953000,
+    "summary": "The National Capital Planning Commission voted to approve President Donald Trump’s plan to overhaul Washington, D.C.’s East Potomac Golf Links. The committee voted 7-4 to approve the plan to update and remodel the public course into a new c",
     "src": "Washington Examiner",
     "lean": "R"
    },
    {
-    "t": "Rep.-elect Mark Teixeira ‘not picking sides’ in MLB lockout",
-    "url": "https://thehill.com/policy/sports-gaming/6310864-rep-elect-mark-teixeira-mlb-lockout/",
-    "ts": 1798755132000,
-    "summary": "Rep.-elect Mark Teixeira (R-Texas) said he’s “not picking sides” in the Major League Baseball (MLB) lockout, with the former MLB player adding that Congress should not get involved with negotiations over a new contract almost a month after ",
+    "t": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+    "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+    "ts": 1798770931000,
+    "summary": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Board backs Trump’s DC golf course plan in rushed meeting before Dems take control of Congress",
+    "url": "https://nypost.com/2026/12/31/us-news/board-backs-trumps-dc-golf-course-plan-in-rushed-meeting-before-dems-take-control-of-congress/",
+    "ts": 1798770284000,
+    "summary": "The chief goal of the Thursday meeting was to push through the four projects approved before Trump's loyalists lose control of the panel.",
+    "src": "NY Post",
+    "lean": "R"
+   },
+   {
+    "t": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
+    "url": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
+    "ts": 1798768240000,
+    "summary": "California Democratic Gov. Gavin Newsom opted into Trump's federal tax credit scholarship program for 2027, insisting the move is not a voucher.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire",
+    "url": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
+    "ts": 1798767329000,
+    "summary": "Conservative commentator Tucker Carlson’s recent claims that Defense Secretary Pete Hegseth ordered White House aide Natalie Harp to show President Trump “graphic war pornography” drew a sharp rebuke from the commander in chief Thursday. “S",
     "src": "The Hill",
+    "lean": "C"
+   },
+   {
+    "t": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+    "ts": 1798758996000,
+    "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+    "src": "NPR",
+    "lean": "C"
+   },
+   {
+    "t": "Trump Hits Gas On Trade War With New Tariffs On Canadian Cars",
+    "url": "https://www.huffpost.com/entry/trump-hits-gas-on-trade-war-with-new-tariffs-on-canadian-cars_n_6b36d767e4b0871b5abf6a0c",
+    "ts": 1798756767000,
+    "summary": "The White House said the move came in reaction to “actions taken by Canada that undermine the national security of the American automotive industry.”",
+    "src": "HuffPost",
+    "lean": "L"
+   },
+   {
+    "t": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+    "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
+    "ts": 1798725609000,
+    "summary": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
+    "src": "Politico",
+    "lean": "C"
+   },
+   {
+    "t": "Board approves Trump's plan to remake DC park into pro-level golf course",
+    "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798767976000,
+    "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
+    "src": "BBC US",
+    "lean": "C"
+   },
+   {
+    "t": "Trump orders DOJ to target Cuba-tied groups using Communist Control Act",
+    "url": "https://www.washingtonexaminer.com/news/white-house/4849478/trump-doj-cuba-tied-groups-communist-control-act/",
+    "ts": 1798765621000,
+    "summary": "President Donald Trump invoked the Communist Control Act on Thursday, ordering Attorney General Todd Blanche to investigate “persons and organizations involved with the Communist Cuban regime” and enforce the act accordingly. His move to di",
+    "src": "Washington Examiner",
+    "lean": "R"
+   },
+   {
+    "t": "Justice Department investigating former WilmerHale attorney for allegedly spying for China",
+    "url": "https://www.cbsnews.com/video/justice-department-investigating-former-wilmerhale-attorney-allegedly-spying-china/",
+    "ts": 1798764727000,
+    "summary": "The Department of Justice is investigating a former attorney at a prominent U.S. law firm, WilmerHale, who allegedly used her position to spy for China, specifically targeting U.S. diplomats. Nicole Sganga has the details.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Trump announces Lee Zeldin as acting UN ambassador, replacing Mike Waltz",
+    "url": "https://nypost.com/2026/12/31/us-news/trump-announces-lee-zeldin-as-acting-un-ambassador-replacing-mike-waltz/",
+    "ts": 1798752166000,
+    "summary": "Zeldin is a a former Long Island congressman who has helmed the EPA during President Trump's second term.",
+    "src": "NY Post",
+    "lean": "R"
+   },
+   {
+    "t": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
+    "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+    "ts": 1798763330000,
+    "summary": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Cuban drones could reach Mar-a-Lago, Trump says",
+    "url": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
+    "ts": 1798765753000,
+    "summary": "{beacon} {beacon} Defense &National Security Defense &National Security The Big Story Trump says Israeli intelligence warned Cuban drones could reach Mar-a-Lago President Trump said Thursday he was briefed on Israeli intelligence that Cuba’",
+    "src": "The Hill",
+    "lean": "C"
+   },
+   {
+    "t": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+    "ts": 1798757575000,
+    "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+    "src": "NPR",
+    "lean": "C"
+   },
+   {
+    "t": "Katie Miller’s Praise For Pete Hegseth As A Husband Backfires Spectacularly",
+    "url": "https://www.huffpost.com/entry/katie-miller-pete-hegseth-husband-divorce-infidelity_n_6b369f11e4b0871b5abf625a",
+    "ts": 1798750055000,
+    "summary": "“If he is all husbands everywhere, we are cooked,” one person wrote of the defense secretary, who has been married three times.",
+    "src": "HuffPost",
+    "lean": "L"
+   },
+   {
+    "t": "26 Wuerker cartoons that defined 2026",
+    "url": "https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260",
+    "ts": 1798682603000,
+    "summary": "A look back at the past year through the cartoons of editorial cartoonist Matt Wuerker.",
+    "src": "Politico",
     "lean": "C"
    },
    {
@@ -30,92 +158,20 @@
     "lean": "C"
    },
    {
-    "t": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
-    "url": "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/",
-    "ts": 1798753298000,
-    "summary": "The attorney was quietly fired from WilmerHale after federal authorities alerted the law firm of her suspected ties to Chinese intelligence.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
-    "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
-    "ts": 1798752490000,
-    "summary": "EPA Administrator Lee Zeldin adds acting U.S. ambassador to the United Nations duties while keeping his agency role, President Donald Trump announced.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "Trump announces Lee Zeldin as acting UN ambassador, replacing Mike Waltz",
-    "url": "https://nypost.com/2026/12/31/us-news/trump-announces-lee-zeldin-as-acting-un-ambassador-replacing-mike-waltz/",
-    "ts": 1798752166000,
-    "summary": "Zeldin is a a former Long Island congressman who has helmed the EPA during President Trump's second term.",
-    "src": "NY Post",
-    "lean": "R"
-   },
-   {
-    "t": "2026 was the year that AI became impossible to ignore",
-    "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-    "ts": 1798738263000,
-    "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
-    "src": "NPR",
-    "lean": "C"
-   },
-   {
-    "t": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
-    "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
-    "ts": 1798725609000,
-    "summary": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
-    "src": "Politico",
-    "lean": "C"
-   },
-   {
-    "t": "47 Times Trump Said The Iran War He Started Was Almost Over",
-    "url": "https://www.huffpost.com/entry/47-times-trump-said-the-iran-war-was-almost-over_n_6b2a9d61e4b0c4efa9a38820",
-    "ts": 1798718417000,
-    "summary": "“It’ll be a total victory,” Trump said in June. “It’ll happen very soon.”",
-    "src": "HuffPost",
-    "lean": "L"
-   },
-   {
-    "t": "Trump’s terrorist-financing crackdown backed by government records on US-Somali money transfers",
-    "url": "https://www.washingtonexaminer.com/news/investigations/4849315/terrorist-financing-crackdown-somali-money-transfers/",
-    "ts": 1798755167000,
-    "summary": "Federal records, including government documents that predate the first Trump administration, support the national security concerns behind President Donald Trump’s Somali remittance ban, which he signed this week to crack down on terrorist-",
+    "t": "Trump hikes tariffs on Canadian vehicles and auto parts to 35%",
+    "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/",
+    "ts": 1798760741000,
+    "summary": "President Donald Trump announced Thursday that he would increase tariffs on Canadian passenger vehicles and automobile parts to 35% from the current 25% rate. The president had threatened a 50% tariff on the goods in August, but adjusted th",
     "src": "Washington Examiner",
     "lean": "R"
    },
    {
-    "t": "Key Republicans condemn Trump’s latest vetoes, eye overrides",
-    "url": "https://thehill.com/policy/energy-environment/6310951-republicans-trump-veto-permitting-reform/",
-    "ts": 1798754657000,
-    "summary": "President Trump’s vetoes this week of bills that would tweak recent permitting reform and ease the construction of a water pipeline in Colorado are spurring bipartisan condemnation and calls for overrides in the new Congress. The veto of th",
-    "src": "The Hill",
-    "lean": "C"
-   },
-   {
-    "t": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
-    "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798751639000,
-    "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
-    "src": "BBC US",
-    "lean": "C"
-   },
-   {
-    "t": "Trump's 50% tariffs on Canadian cars, steel to take effect Jan. 1",
-    "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
-    "ts": 1798746552000,
-    "summary": "The new tariffs, announced by President Trump in August, will double U.S. import duties on Canadian autos and car parts.",
+    "t": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
+    "url": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/",
+    "ts": 1798763710000,
+    "summary": "For Cuba's ruling elite, Dec. 31 is a night to celebrate the revolution that ended 68 years ago. But for the large majority of the island, there are more meager and humble observances for surviving another year under a communist dictatorshi",
     "src": "CBS News",
     "lean": "C"
-   },
-   {
-    "t": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
-    "url": "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies",
-    "ts": 1798747282000,
-    "summary": "Gov. Abigail Spanberger activated the Virginia National Guard and authorized $12 million in emergency funding after Christmas cyberattacks hit agencies.",
-    "src": "Fox News",
-    "lean": "R"
    },
    {
     "t": "Massive win for California parents over Newsom-backed trans child secrecy law as top court issues ruling",
@@ -126,43 +182,43 @@
     "lean": "R"
    },
    {
-    "t": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-    "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-    "ts": 1798670649000,
-    "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+    "t": "White House axes State Department aide after AmericaFest stint with Iran critic McEntee",
+    "url": "https://www.foxnews.com/politics/state-department-fires-aide-ali-motamedi-turning-point-appearance-john-mcentee",
+    "ts": 1798762940000,
+    "summary": "Ali Motamedi was fired by the State Department after appearing with John McEntee at events where McEntee slammed the Iran war and mocked Marco Rubio.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Trump directs officials to use anti-communist law against those ‘involved’ with Cuban regime",
+    "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
+    "ts": 1798763612000,
+    "summary": "President Trump is directing officials to use the Communist Control Act of 1954, an anti-communist law, against those believed to be “involved” with the current regime in Cuba following his administration’s strike this week on the island na",
+    "src": "The Hill",
+    "lean": "C"
+   },
+   {
+    "t": "2026 was the year that AI became impossible to ignore",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+    "ts": 1798738263000,
+    "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
     "src": "NPR",
     "lean": "C"
    },
    {
-    "t": "26 Wuerker cartoons that defined 2026",
-    "url": "https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260",
-    "ts": 1798682603000,
-    "summary": "A look back at the past year through the cartoons of editorial cartoonist Matt Wuerker.",
-    "src": "Politico",
-    "lean": "C"
-   },
-   {
-    "t": "2026 Was The Year The American People Defeated Trump",
-    "url": "https://www.huffpost.com/entry/2026-was-the-year-the-american-people-defeated-trump_n_6b2a9562e4b0ab8a9209c7ef",
-    "ts": 1798714825000,
-    "summary": "As powerful institutions caved to the president’s bullying, regular people stood up and fought back ― and it made all the difference.",
+    "t": "New Report Details What Melania Trump Really Thought On East Wing Destruction",
+    "url": "https://www.huffpost.com/entry/new-report-details-what-melania-trump-really-thought-on-east-wing-destruction_n_6b35e525e4b03dba02ab0b21",
+    "ts": 1798733482000,
+    "summary": "Clearly, the president has never heard the phrase “happy wife, happy life.”",
     "src": "HuffPost",
     "lean": "L"
    },
    {
-    "t": "Trump taps Lee Zeldin to serve as acting ambassador to UN",
-    "url": "https://www.washingtonexaminer.com/news/white-house/4849349/trump-taps-lee-zeldin-acting-un-ambassador/",
-    "ts": 1798753406000,
-    "summary": "President Donald Trump announced that Environmental Protection Agency Administrator Lee Zeldin will immediately begin serving as acting U.S. Ambassador to the United Nations. Mike Waltz, the current ambassador, is slated to take over as Tru",
-    "src": "Washington Examiner",
-    "lean": "R"
-   },
-   {
-    "t": "GOP attacks Newsom’s farewell video: ‘Watching you govern has been the horror of a lifetime’",
-    "url": "https://thehill.com/homenews/state-watch/6310664-gop-attacks-newsom-farewell-video/",
-    "ts": 1798754251000,
-    "summary": "The Republican Party’s social media attacked California Gov. Gavin Newsom’s (D) farewell video, resulting in a short back-and-forth online this week. The GOP replied to the governor’s Tuesday goodbye message in a post to social platform X, ",
-    "src": "The Hill",
+    "t": "Ro Khanna and Andy Beshear plan to announce presidential runs in January",
+    "url": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234",
+    "ts": 1798660456000,
+    "summary": "The moves would be the first serious steps in a potentially crowded 2028 Democratic primary.",
+    "src": "Politico",
     "lean": "C"
    },
    {
@@ -174,20 +230,20 @@
     "lean": "C"
    },
    {
-    "t": "Virginia is 5th state to declare emergency over cyberattacks",
-    "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
-    "ts": 1798745760000,
-    "summary": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
-    "src": "CBS News",
-    "lean": "C"
+    "t": "Trump’s new fraud division closes 2026 with more than $8 billion in alleged fraud cases",
+    "url": "https://www.washingtonexaminer.com/news/justice/4849359/trump-doj-fraud-crackdown-8-billion-780-defendants/",
+    "ts": 1798759504000,
+    "summary": "President Donald Trump’s new fraud division has announced charges against more than 780 defendants since April in cases involving over $8 billion in alleged fraud. More than 300 defendants received prison sentences totaling over 1,100 years",
+    "src": "Washington Examiner",
+    "lean": "R"
    },
    {
-    "t": "Anti-Trump protesters blame US for Cuba’s lack of freedom, call criticism of communist rulers ‘absurd’",
-    "url": "https://www.foxnews.com/politics/anti-trump-protesters-blame-us-cuba-lack-freedom-call-criticism-communist-rulers-absurd",
-    "ts": 1798746350000,
-    "summary": "Protesters in Washington, D.C. blamed U.S. policies for Cuba's hardships, saying Donald Trump's strikes won't free Cubans from the communist regime.",
-    "src": "Fox News",
-    "lean": "R"
+    "t": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
+    "url": "https://www.cbsnews.com/video/between-ukraine-iran-cuba-trump-ends-2026-multiple-foreign-policy-challenges/",
+    "ts": 1798763562000,
+    "summary": "As the year ends, President Trump is focused on multiple foreign policy challenges. The war in Ukraine rages on, Iran warns it is ready for fresh attacks and Cuba put on a notable display of military presence. Ed O'Keefe has more.",
+    "src": "CBS News",
+    "lean": "C"
    },
    {
     "t": "Virginia gov deploys National Guard, declares state of emergency over cyber threats",
@@ -198,84 +254,36 @@
     "lean": "R"
    },
    {
-    "t": "With few federal or state rules on kratom, counties make their own",
-    "url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
-    "ts": 1798669009000,
-    "summary": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
-    "src": "NPR",
-    "lean": "C"
-   },
-   {
-    "t": "Ro Khanna and Andy Beshear plan to announce presidential runs in January",
-    "url": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234",
-    "ts": 1798660456000,
-    "summary": "The moves would be the first serious steps in a potentially crowded 2028 Democratic primary.",
-    "src": "Politico",
-    "lean": "C"
-   },
-   {
-    "t": "‘Absolutely No Defense’: Republican AG Blasts Trump DOJ Over Withheld Epstein Files",
-    "url": "https://www.huffpost.com/entry/oklahoma-attorney-general-epstein-files-lawsuit_n_6b35a30fe4b0a1b65003beb9",
-    "ts": 1798690858000,
-    "summary": "The Oklahoma attorney general was the first state official to file a lawsuit against the Justice Department under the Epstein Files Transparency Act II.",
-    "src": "HuffPost",
-    "lean": "L"
-   },
-   {
-    "t": "Democrats will vote Monday to reverse Medicaid cuts: Jeffries",
-    "url": "https://www.washingtonexaminer.com/news/house/4849316/democrats-to-vote-reverse-medicaid-cuts-hakeem-jeffries/",
-    "ts": 1798752200000,
-    "summary": "House Democrats will waste minimal time in voting to repeal Medicaid cuts passed as part of President Donald Trump’s signature tax and spending bill in 2025, with a vote expected Monday. Speaker-designate Hakeem Jeffries (D-NY) announced th",
-    "src": "Washington Examiner",
-    "lean": "R"
-   },
-   {
-    "t": "Stephen Miller says Trump’s domestic terrorism directive will be a priority in 2027",
-    "url": "https://thehill.com/homenews/administration/6310770-trump-directive-political-violence-2027-crackdown/",
-    "ts": 1798752794000,
-    "summary": "White House chief of staff Stephen Miller said a Trump administration directive seeking to root out domestic terrorism and political violence will be a priority next year, though he did not provide additional details on the potential target",
-    "src": "The Hill",
-    "lean": "C"
-   },
-   {
-    "t": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-    "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798744280000,
-    "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
-    "src": "BBC US",
-    "lean": "C"
-   },
-   {
-    "t": "Trump bans U.S. money transfers to Somalia with executive order",
-    "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
-    "ts": 1798741772000,
-    "summary": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "The politicians who lost their careers to scandal in 2026",
-    "url": "https://www.foxnews.com/politics/politicians-lost-careers-scandal-2026",
-    "ts": 1798743617000,
-    "summary": "Graham Platner abandoned his Maine Senate campaign in July in response to sexual assault allegations he denies after allies like Ro Khanna withdrew endorsements.",
+    "t": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
+    "url": "https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures",
+    "ts": 1798759255000,
+    "summary": "President Donald Trump signed the ROTOR Act, mandating new collision-prevention tech nearly two years after the deadly midair collision killed 67 people.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Democrats turn on Gavin Newsom over astonishing death row plan, raise ‘serious concerns’ in brutal letter",
-    "url": "https://nypost.com/2026/12/31/us-news/gavin-newsom-faces-democratic-backlash-over-death-row-plan/",
-    "ts": 1798744358000,
-    "summary": "The governor is attempting to get the state supreme court to approve his mass commutations of death row prisoners despite currently being short on votes from the justices.",
-    "src": "NY Post",
-    "lean": "R"
+    "t": "DC planning commission approves Trump’s East Potomac Park golf course renovations",
+    "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
+    "ts": 1798763476000,
+    "summary": "The National Capital Planning Commission (NCPC) approved President Trump’s plans to remake the East Potomac Park’s golf courses Thursday after five hours of public testimony decrying the move. The commission voted to approve the plans in a ",
+    "src": "The Hill",
+    "lean": "C"
    },
    {
-    "t": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-    "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-    "ts": 1798633172000,
-    "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+    "t": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+    "ts": 1798670649000,
+    "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
     "src": "NPR",
     "lean": "C"
+   },
+   {
+    "t": "47 Times Trump Said The Iran War He Started Was Almost Over",
+    "url": "https://www.huffpost.com/entry/47-times-trump-said-the-iran-war-was-almost-over_n_6b2a9d61e4b0c4efa9a38820",
+    "ts": 1798718417000,
+    "summary": "“It’ll be a total victory,” Trump said in June. “It’ll happen very soon.”",
+    "src": "HuffPost",
+    "lean": "L"
    },
    {
     "t": "What’s next after the Cuba strikes",
@@ -284,17 +292,25 @@
     "summary": "What’s next after the Cuba strikes lead image",
     "src": "Politico",
     "lean": "C"
-   },
-   {
-    "t": "Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'",
-    "url": "https://www.huffpost.com/entry/cuba-us-trump-congress_n_6b35933be4b0871b5abf3612",
-    "ts": 1798673479000,
-    "summary": "In a letter sent Tuesday, Trump wrote that the strikes were “limited, measured, planned, and executed in a manner designed to minimize civilian casualties.”",
-    "src": "HuffPost",
-    "lean": "L"
    }
   ],
   "business": [
+   {
+    "t": "New Year's Day 2027: What's open and closed among major retailers, grocery stores and restaurants",
+    "url": "https://www.foxbusiness.com/lifestyle/new-years-day-2027-whats-open-closed-major-retailers-grocery-stores-restaurants",
+    "ts": 1798764159000,
+    "summary": "Find out what’s open and closed on New Year's Day 2027, including holiday store hours for Walmart, Target, Costco, Whole Foods, CVS, McDonald’s and more.",
+    "src": "Fox Business",
+    "lean": "R"
+   },
+   {
+    "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "ts": 1798760700000,
+    "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+    "src": "MarketWatch",
+    "lean": "C"
+   },
    {
     "t": "Celebrity deaths in 2026: Remembering famous people we lost this year",
     "url": "https://www.businessinsider.com/celebrity-deaths-famous-people-who-died-2026",
@@ -312,20 +328,20 @@
     "lean": "C"
    },
    {
-    "t": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-    "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-    "ts": 1798750740000,
-    "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-    "src": "MarketWatch",
-    "lean": "C"
-   },
-   {
-    "t": "FCC approves Starcloud’s 88,000 satellite constellation for orbital data centers",
-    "url": "https://www.foxbusiness.com/fox-news-air-space/fcc-approves-starclouds-88000-satellite-constellation-orbital-data-centers",
-    "ts": 1798744277000,
-    "summary": "The FCC has approved Starcloud's application to launch an 88,000-satellite constellation for solar-powered orbital data centers using optical links.",
+    "t": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+    "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+    "ts": 1798760143000,
+    "summary": "President Trump signed a proclamation hiking tariffs on Canadian passenger vehicles and core auto parts to 35% in response to Ottawa's retaliation.",
     "src": "Fox Business",
     "lean": "R"
+   },
+   {
+    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "ts": 1798759860000,
+    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "src": "MarketWatch",
+    "lean": "C"
    },
    {
     "t": "Read Alexandr Wang's memo telling Meta employees he doesn't believe 'humans are stupid' or replaceable",
@@ -344,20 +360,20 @@
     "lean": "C"
    },
    {
-    "t": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-    "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-    "ts": 1798749300000,
-    "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
-    "src": "MarketWatch",
-    "lean": "C"
-   },
-   {
-    "t": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
-    "url": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher",
-    "ts": 1798722005000,
-    "summary": "The CPI rose 3.7% year over year in November, reinforcing the inflation pressures that prompted the Federal Reserve's September and December rate hikes.",
+    "t": "FCC approves Starcloud’s 88,000 satellite constellation for orbital data centers",
+    "url": "https://www.foxbusiness.com/fox-news-air-space/fcc-approves-starclouds-88000-satellite-constellation-orbital-data-centers",
+    "ts": 1798744277000,
+    "summary": "The FCC has approved Starcloud's application to launch an 88,000-satellite constellation for solar-powered orbital data centers using optical links.",
     "src": "Fox Business",
     "lean": "R"
+   },
+   {
+    "t": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+    "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+    "ts": 1798758900000,
+    "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+    "src": "MarketWatch",
+    "lean": "C"
    },
    {
     "t": "9 items to remove from your closet before 2027, according to professional stylists",
@@ -376,20 +392,20 @@
     "lean": "C"
    },
    {
-    "t": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-    "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-    "ts": 1798747200000,
-    "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-    "src": "MarketWatch",
-    "lean": "C"
-   },
-   {
-    "t": "US intelligence agencies warn AI breakthroughs pose urgent risk to public key cryptography",
-    "url": "https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography",
-    "ts": 1798683203000,
-    "summary": "The U.S. government flags DSA, deprecated Diffie-Hellman groups and elliptic curve pairing cryptography, urging migration to post-quantum standards.",
+    "t": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+    "url": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher",
+    "ts": 1798722005000,
+    "summary": "The CPI rose 3.7% year over year in November, reinforcing the inflation pressures that prompted the Federal Reserve's September and December rate hikes.",
     "src": "Fox Business",
     "lean": "R"
+   },
+   {
+    "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+    "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+    "ts": 1798758420000,
+    "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+    "src": "MarketWatch",
+    "lean": "C"
    },
    {
     "t": "The first Times Square ball was just 5 feet in diameter. See how it's evolved over more than a century.",
@@ -408,20 +424,20 @@
     "lean": "C"
    },
    {
-    "t": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-    "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-    "ts": 1798744860000,
-    "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-    "src": "MarketWatch",
-    "lean": "C"
-   },
-   {
-    "t": "Gucci parent Kering slides as CEO apologizes for ‘cows’ remark: report",
-    "url": "https://www.foxbusiness.com/retail/gucci-parent-kering-slides-ceo-apologizes-cows-remark",
-    "ts": 1798671406000,
-    "summary": "Kering shares slipped in early Paris trading after leaked town hall video showed CEO Luca de Meo apologizing for calling Gucci’s top luxury buyers “crazy.\"",
+    "t": "US intelligence agencies warn AI breakthroughs pose urgent risk to public key cryptography",
+    "url": "https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography",
+    "ts": 1798683203000,
+    "summary": "The U.S. government flags DSA, deprecated Diffie-Hellman groups and elliptic curve pairing cryptography, urging migration to post-quantum standards.",
     "src": "Fox Business",
     "lean": "R"
+   },
+   {
+    "t": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+    "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+    "ts": 1798750740000,
+    "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+    "src": "MarketWatch",
+    "lean": "C"
    },
    {
     "t": "We've lived on a sailboat for 10 years. Some of the challenges are much harder than I ever imagined.",
@@ -440,20 +456,20 @@
     "lean": "C"
    },
    {
-    "t": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-    "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-    "ts": 1798742580000,
-    "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-    "src": "MarketWatch",
-    "lean": "C"
-   },
-   {
-    "t": "Snapchat parent agrees to pay up to $500M, add youth safety controls in multistate settlement",
-    "url": "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
-    "ts": 1798656930000,
-    "summary": "Snapchat’s parent company will pay about $350 million—and up to $500 million if more states join—and roll out time limits and quiet hours for teens.",
+    "t": "Gucci parent Kering slides as CEO apologizes for ‘cows’ remark: report",
+    "url": "https://www.foxbusiness.com/retail/gucci-parent-kering-slides-ceo-apologizes-cows-remark",
+    "ts": 1798671406000,
+    "summary": "Kering shares slipped in early Paris trading after leaked town hall video showed CEO Luca de Meo apologizing for calling Gucci’s top luxury buyers “crazy.\"",
     "src": "Fox Business",
     "lean": "R"
+   },
+   {
+    "t": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+    "ts": 1798749300000,
+    "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+    "src": "MarketWatch",
+    "lean": "C"
    },
    {
     "t": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex",
@@ -472,20 +488,20 @@
     "lean": "C"
    },
    {
-    "t": "How the stock market has been transformed heading into 2027",
-    "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-    "ts": 1798740960000,
-    "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-    "src": "MarketWatch",
-    "lean": "C"
-   },
-   {
-    "t": "Millions of Americans to get a pay bump in days — states with minimum wage increases for 2027",
-    "url": "https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027",
-    "ts": 1798651468000,
-    "summary": "An Economic Policy Institute analysis finds 16 states raising minimum wages Jan. 1, 2027, boosting pay for 6.6 million workers by an average $645 a year.",
+    "t": "Snapchat parent agrees to pay up to $500M, add youth safety controls in multistate settlement",
+    "url": "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
+    "ts": 1798656930000,
+    "summary": "Snapchat’s parent company will pay about $350 million—and up to $500 million if more states join—and roll out time limits and quiet hours for teens.",
     "src": "Fox Business",
     "lean": "R"
+   },
+   {
+    "t": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+    "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+    "ts": 1798744860000,
+    "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+    "src": "MarketWatch",
+    "lean": "C"
    },
    {
     "t": "After getting laid off from my marketing job, I became a 'divorce coach.' The career pivot paid off more than I imagined.",
@@ -504,20 +520,20 @@
     "lean": "C"
    },
    {
-    "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "ts": 1798740900000,
-    "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-    "src": "MarketWatch",
-    "lean": "C"
-   },
-   {
-    "t": "Home Run Inn recalls 55,000 pounds of frozen pizza over plastic contamination fears",
-    "url": "https://www.foxbusiness.com/lifestyle/home-run-inn-recalls-55000-pounds-frozen-pizza-over-plastic-contamination-fears",
-    "ts": 1798596823000,
-    "summary": "Woodridge 31 Copacking Company LLC, operating as Home Run Inn Pizza, is recalling about 55,103 pounds of frozen sausage and pepperoni pizza shipped to five states.",
+    "t": "Millions of Americans to get a pay bump in days — states with minimum wage increases for 2027",
+    "url": "https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027",
+    "ts": 1798651468000,
+    "summary": "An Economic Policy Institute analysis finds 16 states raising minimum wages Jan. 1, 2027, boosting pay for 6.6 million workers by an average $645 a year.",
     "src": "Fox Business",
     "lean": "R"
+   },
+   {
+    "t": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+    "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+    "ts": 1798742580000,
+    "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+    "src": "MarketWatch",
+    "lean": "C"
    },
    {
     "t": "They're retirement age and became parents again — this time, raising their grandchildren",
@@ -534,39 +550,23 @@
     "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
     "src": "CNBC",
     "lean": "C"
-   },
-   {
-    "t": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-    "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-    "ts": 1798740060000,
-    "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
-    "src": "MarketWatch",
-    "lean": "C"
-   },
-   {
-    "t": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
-    "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
-    "ts": 1798595845000,
-    "summary": "Leaked audio captures Meta chief AI officer Alexandr Wang telling founders AI will be better at making money than humans, prompting his apology on X.",
-    "src": "Fox Business",
-    "lean": "R"
    }
   ],
   "finance": [
    {
-    "t": "Tesla debuts Optimus V3 in action - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2hfQm8zamt4M3UxV2J2S3lHODhLNjFrVTRJTmUzRU5Za3dwanByVURxX0ZOWkJXWE5YN3AtRUlnOVk2bmpacmVlTW9MbHZjT09faUJwZTdRam5JN2o1MDZ6UmpmN0ZmQ3Roengzenl4Q3MtemFYSl8xRV9qVk9YN2dSSFZ1REV2a293bktONTBLcjRaMDJtMQ?oc=5",
-    "ts": 1798743918000,
-    "summary": "Tesla debuts Optimus V3 in action Yahoo Finance",
-    "src": "Yahoo Finance (GN)",
+    "t": "MarketWatch: Stock Market News - Financial News - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
+    "ts": 1798767940000,
+    "summary": "MarketWatch: Stock Market News - Financial News MarketWatch",
+    "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027 - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX1VibmJxLXhCQ1pSdXh0TFFCVDRSUXpoc0tnaThGREFQRDdKVmdmRXNfd1hoZ1pOeWt1N2pLNlVqWHliVkF5QkhWQW1YbVVNT0hRRlAwVEVyLTFUMUZsNUJPejBSZVpzRHBhLWxJRHBMVTNBeVdtbnRHOHdCMWgwaGQ3RXROLUZoUm03eXpuVUJQcmp3WExsSDVlU1hkbjh4ZU5DWUtibGtlTUZrYmhLeldUd0NEaW00MnFQU1NkaEc?oc=5",
-    "ts": 1798742580000,
-    "summary": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027 MarketWatch",
-    "src": "MarketWatch (GN)",
+    "t": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRklSTWNzdmhwWnRkUU9NMWxJb3hENF9mWmFob2VyVGhycVdHQXhPUmlKYk1jTWQ0TDRRU3NRYzA3bkgxZ0lDTXprYzJLTzl2bDZkdlMyUzRfMk9TdXY1SmdKdWdHd1J1c1ZBYWRZQjNWOC05WFQxcDY0TXIxQlJHbXByNzduN1pwRlplakdmd3VqdGxyOUVKUjFYVGdIQkIzaG9pOWxvOTBXdWRGOXlMRTVwR2Vnc3liOVJkVmhOLUNaOGZydEU2dkNYTkJTZ05fcFhFX3NUd0NuMzNBR0U0?oc=5",
+    "ts": 1798744176000,
+    "summary": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs Yahoo Finance",
+    "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
    {
@@ -578,19 +578,19 @@
     "lean": "C"
    },
    {
-    "t": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMm02S3ZSbU9KX0NTTTBqNXdHUzBjM3hGcGFQZm5zV0FQaXhoQ25CNV9jalo0V0hmRk9EMWZQS0Y5WFV6Q19pUVVRRkZyaEQ2dkhDZG9RTktqU2x4VlhtckdQaDJSekNqSmFRdHNESnVFcnZMNTVfbGNLNmRDZ3laYUs4QmRwQWRJM2lUbl9JY3BFRGFUSm1yeEJRVDhEcXFGZlNDRUtDdlJzdFk?oc=5",
-    "ts": 1798739893000,
-    "summary": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match Yahoo Finance",
-    "src": "Yahoo Finance (GN)",
+    "t": "NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rTUx0am9SNU4zUG1rZG02REFwVHRBSmgyanJKb1ZFRHZNbG91b2RIN1NTUUxsTS1JX0xFWmVkTmxsQWxleG1nN1VXZnVJby13cEdlX1B2dUs4aEhr?oc=5",
+    "ts": 1798763257000,
+    "summary": "NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) MarketWatch",
+    "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWV9XTDFMNlE0WW5YMElWYXlBbXVlQVZkWjJUeGJ2RlF0T19ic0s0MkZTZC1XS0ZWM0FWUk9nTE9pZFFPR0VWR1VqaTZCUHByaUhOVDM4Zl9TU2w3V1g4VUhWQXBRd2pmNDZwUGpPWXdCVzl6TTlVeUR6TnkyR00zaDI1MVh0YmVValZWQjh5MWVHQy1rTDBiNnRiRkF0RDNKQUxyNGZiSlZUVmZrU0RqaUp3U21ZUndWdmc?oc=5",
-    "ts": 1798740900000,
-    "summary": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? MarketWatch",
-    "src": "MarketWatch (GN)",
+    "t": "Tesla debuts Optimus V3 in action - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2hfQm8zamt4M3UxV2J2S3lHODhLNjFrVTRJTmUzRU5Za3dwanByVURxX0ZOWkJXWE5YN3AtRUlnOVk2bmpacmVlTW9MbHZjT09faUJwZTdRam5JN2o1MDZ6UmpmN0ZmQ3Roengzenl4Q3MtemFYSl8xRV9qVk9YN2dSSFZ1REV2a293bktONTBLcjRaMDJtMQ?oc=5",
+    "ts": 1798743918000,
+    "summary": "Tesla debuts Optimus V3 in action Yahoo Finance",
+    "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
    {
@@ -602,19 +602,19 @@
     "lean": "C"
    },
    {
-    "t": "Anthropic stock is off to the best start of any giant US IPO since 1999 - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJsWmNTbENnUDQ0cjFIamxlM0ZydG1BbXNkR1pIRk5ObDBXNFY4Z3FXZG8zMDFJeXpUU0hQSmFIcHlXVUwzc2QtZndxVU1RV3NSR29DcVNuYzNjcklVaG9Gc1hxSGsxd0N5N3lXa3R4SkVyb3JFQzRQWERPWlN5d3lIaVZNUzNMSU1hUUQwWTZRQ1N5N0hVazNOaGVLdk1yYzIwaVpOV3BUZkdmWWdCNmR2SE9qcTV4SHA0TXFyMjB6YlV1eEFB?oc=5",
-    "ts": 1798736921000,
-    "summary": "Anthropic stock is off to the best start of any giant US IPO since 1999 Yahoo Finance",
-    "src": "Yahoo Finance (GN)",
+    "t": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZnVRSEFrQjRXZDl1ZFhaZXVHVW1jVXRWUDlPZHgzeVdvU0lnakpoM3Rwd0R5bE42N0RjLVE2WGt1REZkR2w4aXpmNmFHSFFwbEFEN1FlT2xPb2M3VGRCTjNfZVpfRXVFUjlPdWxmWE5IOTIyNXRBSGJqQm5BM1N4ZHhuN193UG1zN1JRVlJ1cllLUTYteWtoVF9MMElGOGk0cHdXR1c4bGdObDA4ZWt0czhfYnNyeGJEQUUySTVnZjRiRGxmWFdmRF9WdFhXOTJfbkg1bDY4NA?oc=5",
+    "ts": 1798749300000,
+    "summary": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. MarketWatch",
+    "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWmVFS2x2YS1INDRlLVpMTzBZMV9IZkRmeUFaeV9wSXVfdHZDNEowMTk1eEhlNDZhVWhQd0NvLVhRT1RRRDBwNVFoUUdhV3J0YXNWa2FNWHJUNFVMVFhIZ2drU2RRa21YeXVCUk1vbHFjSi1LVUt4UjIwQ3hTM2c5d0E1RW5WNzUzVUQ3VzhEdVhYNndjZUExaTRiYkJGckpjTU5OYmE5cERlODF0ek1BdGgxa1BadW1QU0lUQ3Z5YkhIVEN5cGpnWg?oc=5",
-    "ts": 1798740000000,
-    "summary": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart MarketWatch",
-    "src": "MarketWatch (GN)",
+    "t": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMm02S3ZSbU9KX0NTTTBqNXdHUzBjM3hGcGFQZm5zV0FQaXhoQ25CNV9jalo0V0hmRk9EMWZQS0Y5WFV6Q19pUVVRRkZyaEQ2dkhDZG9RTktqU2x4VlhtckdQaDJSekNqSmFRdHNESnVFcnZMNTVfbGNLNmRDZ3laYUs4QmRwQWRJM2lUbl9JY3BFRGFUSm1yeEJRVDhEcXFGZlNDRUtDdlJzdFk?oc=5",
+    "ts": 1798739893000,
+    "summary": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match Yahoo Finance",
+    "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
    {
@@ -626,19 +626,19 @@
     "lean": "C"
    },
    {
-    "t": "Trump hits refined copper imports with 15% tariff - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkp3dUg2NkpMbjFiY1JtbUhpUEh6SWpYMG10TTd1N0R4bTQtQ19iVmdILXZ0dDF0b2xjYi1nd1hKR002eGMyMC1SNVRNSFBtbkpwMFV2bXU0TjBVS1VCcEdnZmRpU25mLVQydHNnbUN4MkdoWE5DSkI2Q182cTVPaTNQNHIwVzd2UzVnYjJQM3hYd3JBaUszaW04OUxaaGZFMk1R?oc=5",
-    "ts": 1798735388000,
-    "summary": "Trump hits refined copper imports with 15% tariff Yahoo Finance",
-    "src": "Yahoo Finance (GN)",
+    "t": "SPCX Stock Price | Space Exploration Technologies Corp. Stock Quote (U.S.: Nasdaq) - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Wkl4bFZCeGQzZ0pyMnlZa19JNkROS3dpaVg1MXp2U09URDRmeUxlRGducV9oVXdQOExKVFhTWF8tY2JsM3pHZjRJUU5meXVyVlhyY1EzYVFVczZ4?oc=5",
+    "ts": 1798749021000,
+    "summary": "SPCX Stock Price | Space Exploration Technologies Corp. Stock Quote (U.S.: Nasdaq) MarketWatch",
+    "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPazRzM1hUdFUwMTVlQlVISlBzU2RuSHEwdDNXZ0phNy1RQ1F5cjhaZVYwVG54RkFiZ2xKLURmdlYtYkQxNnFMWmxiSmtNTW9XMlV5UGl2bmJlWjdwaGFNVW5nNlE0bmxDbDRvejg0eFNHVmtsU2p5eDE2OFFEbkxpY2VwU2VJeGVJWERCZndUaHhfYkpWYV8xd2hJZHoxejNIdTJSTDk1NzZGSF9Ea2JMRWwxUVZnNVp5YVBkSlBfbmx2Ml9wMmc?oc=5",
-    "ts": 1798731120000,
-    "summary": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way MarketWatch",
-    "src": "MarketWatch (GN)",
+    "t": "Anthropic stock is off to the best start of any giant US IPO since 1999 - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJsWmNTbENnUDQ0cjFIamxlM0ZydG1BbXNkR1pIRk5ObDBXNFY4Z3FXZG8zMDFJeXpUU0hQSmFIcHlXVUwzc2QtZndxVU1RV3NSR29DcVNuYzNjcklVaG9Gc1hxSGsxd0N5N3lXa3R4SkVyb3JFQzRQWERPWlN5d3lIaVZNUzNMSU1hUUQwWTZRQ1N5N0hVazNOaGVLdk1yYzIwaVpOV3BUZkdmWWdCNmR2SE9qcTV4SHA0TXFyMjB6YlV1eEFB?oc=5",
+    "ts": 1798736921000,
+    "summary": "Anthropic stock is off to the best start of any giant US IPO since 1999 Yahoo Finance",
+    "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
    {
@@ -650,19 +650,19 @@
     "lean": "C"
    },
    {
-    "t": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
-    "ts": 1798732277000,
-    "summary": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta Yahoo Finance",
-    "src": "Yahoo Finance (GN)",
+    "t": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027 - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX1VibmJxLXhCQ1pSdXh0TFFCVDRSUXpoc0tnaThGREFQRDdKVmdmRXNfd1hoZ1pOeWt1N2pLNlVqWHliVkF5QkhWQW1YbVVNT0hRRlAwVEVyLTFUMUZsNUJPejBSZVpzRHBhLWxJRHBMVTNBeVdtbnRHOHdCMWgwaGQ3RXROLUZoUm03eXpuVUJQcmp3WExsSDVlU1hkbjh4ZU5DWUtibGtlTUZrYmhLeldUd0NEaW00MnFQU1NkaEc?oc=5",
+    "ts": 1798742580000,
+    "summary": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027 MarketWatch",
+    "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Is the stock market open on New Year’s Eve and New Year’s Day? - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3pBeFBJNjhnVm9iMWpZdFBTdDJsM2pic3FZM3N6WFVTUlQxRDE1WFNEaXFITEl1amJ1RFVUaVhkamRnaExzMmVnNU5oMzhKSjgxbTd1dGtmX3NlMlJtQ1R4cmVnNC05NWhrZzZCVWJRSDRidUxpdndQcng3bm84LTFrX0w3a0dXY1A4bDVkQ0I2M3Rhd0xSR0ptc3hjVmxWUlR2MQ?oc=5",
-    "ts": 1798727220000,
-    "summary": "Is the stock market open on New Year’s Eve and New Year’s Day? MarketWatch",
-    "src": "MarketWatch (GN)",
+    "t": "Trump hits refined copper imports with 15% tariff - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkp3dUg2NkpMbjFiY1JtbUhpUEh6SWpYMG10TTd1N0R4bTQtQ19iVmdILXZ0dDF0b2xjYi1nd1hKR002eGMyMC1SNVRNSFBtbkpwMFV2bXU0TjBVS1VCcEdnZmRpU25mLVQydHNnbUN4MkdoWE5DSkI2Q182cTVPaTNQNHIwVzd2UzVnYjJQM3hYd3JBaUszaW04OUxaaGZFMk1R?oc=5",
+    "ts": 1798735388000,
+    "summary": "Trump hits refined copper imports with 15% tariff Yahoo Finance",
+    "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
    {
@@ -674,19 +674,19 @@
     "lean": "C"
    },
    {
-    "t": "What Apple needs to do — and not just say — about AI in 2027 - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1ZscHMxdUdWMGpueEFicHdrSld0anU0Sm9LcTBHZU9yNWtSa3BPUk9FQ0VSZzZ2ZkpJQjc0bU45aUMzXzF1V1drNkl2MkxQUWRJRnQxdXpGMlFETzNHTTVXYnhlNmFQWl9RRVk0OXJxX3ZJRTg5WW9YWDhwbjkzLW1rZzNuS3pUUkVZcXZXaFRRN2tpWHktMUtBZWk5bFNONWs1aWYwcGFsOGVnaE9iN2FONk5OSDhfWXc?oc=5",
-    "ts": 1798725600000,
-    "summary": "What Apple needs to do — and not just say — about AI in 2027 Yahoo Finance",
-    "src": "Yahoo Finance (GN)",
+    "t": "Is the stock market open on New Year’s Eve and New Year’s Day? - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3pBeFBJNjhnVm9iMWpZdFBTdDJsM2pic3FZM3N6WFVTUlQxRDE1WFNEaXFITEl1amJ1RFVUaVhkamRnaExzMmVnNU5oMzhKSjgxbTd1dGtmX3NlMlJtQ1R4cmVnNC05NWhrZzZCVWJRSDRidUxpdndQcng3bm84LTFrX0w3a0dXY1A4bDVkQ0I2M3Rhd0xSR0ptc3hjVmxWUlR2MQ?oc=5",
+    "ts": 1798727220000,
+    "summary": "Is the stock market open on New Year’s Eve and New Year’s Day? MarketWatch",
+    "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "The unlikely driver of value stocks’ dramatic outperformance this year - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVQ2azF4TVR0eU5fU1lueUVhWmctT3BBa1prY3duTTltTzBBbGE3bEVOeGJUbHFUMkJJNWo5aXV6Z056WDRIQVBKTTFLZFdBaVZtX1BFYTRNM05Wel9jWFJfb1NfenFKOFZQSnFEa1VHOF9ibE1JV2hwd2FpaGstNGxYV0FuWGc5WTBodEQ3Qk4zSkkwN3laeVpjNWxuLWFaNGZMZmR6SWpETFJqZzV6eDZoOHdUbVBqeGdVSlZNOA?oc=5",
-    "ts": 1798721280000,
-    "summary": "The unlikely driver of value stocks’ dramatic outperformance this year MarketWatch",
-    "src": "MarketWatch (GN)",
+    "t": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
+    "ts": 1798732277000,
+    "summary": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta Yahoo Finance",
+    "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
    {
@@ -698,19 +698,19 @@
     "lean": "C"
    },
    {
-    "t": "Palantir stock hits record high as its biggest Pentagon contract surges - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5",
-    "ts": 1798724196000,
-    "summary": "Palantir stock hits record high as its biggest Pentagon contract surges Yahoo Finance",
-    "src": "Yahoo Finance (GN)",
+    "t": "The unlikely driver of value stocks’ dramatic outperformance this year - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVQ2azF4TVR0eU5fU1lueUVhWmctT3BBa1prY3duTTltTzBBbGE3bEVOeGJUbHFUMkJJNWo5aXV6Z056WDRIQVBKTTFLZFdBaVZtX1BFYTRNM05Wel9jWFJfb1NfenFKOFZQSnFEa1VHOF9ibE1JV2hwd2FpaGstNGxYV0FuWGc5WTBodEQ3Qk4zSkkwN3laeVpjNWxuLWFaNGZMZmR6SWpETFJqZzV6eDZoOHdUbVBqeGdVSlZNOA?oc=5",
+    "ts": 1798721280000,
+    "summary": "The unlikely driver of value stocks’ dramatic outperformance this year MarketWatch",
+    "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish. - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb1lWdlJIM3pNQ0g5MGFCTVA4Zl96bF91Y1YyVWo5ZEpTaVJlQV9zRDNob3p5dkE2dWQ4M3E0VlVSY1Nua1VsQWg3ZlhoenJnT3BrZnR0MG85TE41c3ZXWGVyNzRfUUFZTVg4dWNxUW1aaFFaazN6elNHdWtCalBtRmtEU2ZqZTNJdzUyRUcwTjRUY214TTJEV2czN05rQXRONHhzSktaeGpxUnpudmRIakF0eTBJUGhBZVh5aHluWjA0WE04QnZUUlF0V0tleWhycXpfTEFhenBmWWpMcElyVWNla0o4UlFJTjdZ?oc=5",
-    "ts": 1798720260000,
-    "summary": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish. MarketWatch",
-    "src": "MarketWatch (GN)",
+    "t": "What Apple needs to do — and not just say — about AI in 2027 - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1ZscHMxdUdWMGpueEFicHdrSld0anU0Sm9LcTBHZU9yNWtSa3BPUk9FQ0VSZzZ2ZkpJQjc0bU45aUMzXzF1V1drNkl2MkxQUWRJRnQxdXpGMlFETzNHTTVXYnhlNmFQWl9RRVk0OXJxX3ZJRTg5WW9YWDhwbjkzLW1rZzNuS3pUUkVZcXZXaFRRN2tpWHktMUtBZWk5bFNONWs1aWYwcGFsOGVnaE9iN2FONk5OSDhfWXc?oc=5",
+    "ts": 1798725600000,
+    "summary": "What Apple needs to do — and not just say — about AI in 2027 Yahoo Finance",
+    "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
    {
@@ -722,19 +722,19 @@
     "lean": "C"
    },
    {
-    "t": "Here's what could steer the Fed away from more rate hikes in 2027 - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcy0taFR3cDc4QThERmNuNHlMRk01WWdOUGZmeEZDeEZadWgyanY2TkZ6YzhpZE44Z21sZm44ZkZFTHBfLVhPUE1Gc25GWGFIZlRwM3lGWGtLaEk4Z2JIMkIyMnY4TFpndE02OVE1ZFhyNlBOaFB6LW9qWm9la0dkclMzelBJWENZOVNNRWhsQlNxSS1Yc1ctY0V0QS0xNXV5cndoeUd3SWN4bHV4MHZsX2l3Znk4c3lMVGdsclZncDBzNXVjNlhZ?oc=5",
-    "ts": 1798714800000,
-    "summary": "Here's what could steer the Fed away from more rate hikes in 2027 Yahoo Finance",
-    "src": "Yahoo Finance (GN)",
+    "t": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish. - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb1lWdlJIM3pNQ0g5MGFCTVA4Zl96bF91Y1YyVWo5ZEpTaVJlQV9zRDNob3p5dkE2dWQ4M3E0VlVSY1Nua1VsQWg3ZlhoenJnT3BrZnR0MG85TE41c3ZXWGVyNzRfUUFZTVg4dWNxUW1aaFFaazN6elNHdWtCalBtRmtEU2ZqZTNJdzUyRUcwTjRUY214TTJEV2czN05rQXRONHhzSktaeGpxUnpudmRIakF0eTBJUGhBZVh5aHluWjA0WE04QnZUUlF0V0tleWhycXpfTEFhenBmWWpMcElyVWNla0o4UlFJTjdZ?oc=5",
+    "ts": 1798720260000,
+    "summary": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish. MarketWatch",
+    "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSE9HdndBaFZmWFVGbklpclpXcjkwNU5rNjFIZVVka295YXlEYUVMb3BqZXFpYmdkX2JxcmxsV2VRSVFiUm1YdEoxSkd0VDFqRVliNHlhOVhQSVBKSUpyajFnZjNPaDRhZU16X2tnczl1OTRGYTN6bjdlWW54ZWEtZTM1a1F1RHNnMk9MaTBtcFFpSTREQTZYVm9HcXVyRndhMVpEMmV3eGVsemV0WTZmRW5HNy1NMzBzYXFkblRjZzRuSVMtM0pOLVk5c3k?oc=5",
-    "ts": 1798720200000,
-    "summary": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 MarketWatch",
-    "src": "MarketWatch (GN)",
+    "t": "Palantir stock hits record high as its biggest Pentagon contract surges - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5",
+    "ts": 1798724196000,
+    "summary": "Palantir stock hits record high as its biggest Pentagon contract surges Yahoo Finance",
+    "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
    {
@@ -746,19 +746,19 @@
     "lean": "C"
    },
    {
-    "t": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5",
-    "ts": 1798714800000,
-    "summary": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day Yahoo Finance",
-    "src": "Yahoo Finance (GN)",
+    "t": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSE9HdndBaFZmWFVGbklpclpXcjkwNU5rNjFIZVVka295YXlEYUVMb3BqZXFpYmdkX2JxcmxsV2VRSVFiUm1YdEoxSkd0VDFqRVliNHlhOVhQSVBKSUpyajFnZjNPaDRhZU16X2tnczl1OTRGYTN6bjdlWW54ZWEtZTM1a1F1RHNnMk9MaTBtcFFpSTREQTZYVm9HcXVyRndhMVpEMmV3eGVsemV0WTZmRW5HNy1NMzBzYXFkblRjZzRuSVMtM0pOLVk5c3k?oc=5",
+    "ts": 1798720200000,
+    "summary": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 MarketWatch",
+    "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcXNGSDlwT05LNWVFQ0dqWWk3Vm5pX3R5QXNYYXNJakY4NldkRmh1Nk1QS0hXVjgteEZLb3dMNEtxZFc5cWRyNGpuay1ZZXlHVkxhbHNEOXl4NXhFLWFKTE9KWmhocnVzQWZ2ZFJmOThPTmRNMllBTDhKMUU1UkNvVExZYmg4QU1nUDJ0bjROS2JaSHNCckIwaUpkSXRBV2x2RzdYSVpEVG4tMmI1MERJbGpELWlraDVYdGZuUmVEZkk0TEh2Y0FOTWt0dE1BNXJsYmRLektWa2hybGgxZW5FaGZmbTVZWXllczhMenJzMA?oc=5",
-    "ts": 1798717200000,
-    "summary": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ MarketWatch",
-    "src": "MarketWatch (GN)",
+    "t": "Here's what could steer the Fed away from more rate hikes in 2027 - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcy0taFR3cDc4QThERmNuNHlMRk01WWdOUGZmeEZDeEZadWgyanY2TkZ6YzhpZE44Z21sZm44ZkZFTHBfLVhPUE1Gc25GWGFIZlRwM3lGWGtLaEk4Z2JIMkIyMnY4TFpndE02OVE1ZFhyNlBOaFB6LW9qWm9la0dkclMzelBJWENZOVNNRWhsQlNxSS1Yc1ctY0V0QS0xNXV5cndoeUd3SWN4bHV4MHZsX2l3Znk4c3lMVGdsclZncDBzNXVjNlhZ?oc=5",
+    "ts": 1798714800000,
+    "summary": "Here's what could steer the Fed away from more rate hikes in 2027 Yahoo Finance",
+    "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
    {
@@ -770,19 +770,19 @@
     "lean": "C"
    },
    {
-    "t": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNi1FaXpnalJuTU1jdTBRejVlMFNHZVNoSjB2SG1aellaNFpDamFWMFQ2NkJ4ckN4MHU5Nk1JM3phQk1ZbmZFbVRJVzdOMHVBaUkyLTljZUV2UDd5eHRMcjJRVTlvUVBxcEM5bEd2Z0M5ZjN3MXcwWWQxemt1Z0k0d2l1c3FNMi1aTVBpSkUyVXlKdjRCT0txNFpBNi1UdXJjT1lsX0l0UEZnakNWMDMwS2FSU0NzbVpDOGJldWZyQmpjZjNs?oc=5",
-    "ts": 1798714800000,
-    "summary": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more Yahoo Finance",
-    "src": "Yahoo Finance (GN)",
+    "t": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcXNGSDlwT05LNWVFQ0dqWWk3Vm5pX3R5QXNYYXNJakY4NldkRmh1Nk1QS0hXVjgteEZLb3dMNEtxZFc5cWRyNGpuay1ZZXlHVkxhbHNEOXl4NXhFLWFKTE9KWmhocnVzQWZ2ZFJmOThPTmRNMllBTDhKMUU1UkNvVExZYmg4QU1nUDJ0bjROS2JaSHNCckIwaUpkSXRBV2x2RzdYSVpEVG4tMmI1MERJbGpELWlraDVYdGZuUmVEZkk0TEh2Y0FOTWt0dE1BNXJsYmRLektWa2hybGgxZW5FaGZmbTVZWXllczhMenJzMA?oc=5",
+    "ts": 1798717200000,
+    "summary": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ MarketWatch",
+    "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Copper prices are surging. Here are the winners and losers in Trump’s latest tariff action. - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnlMVE1ZQTRXbWlmYldZeG9iR1JJZDZLNVlib1lpdmVxcnlwdmlWb1JSUUFPaGQ3bmNNcVo1V0o4ZExrWHo2aEZRZk5rWVl2ZnNZdUtJQTF5XzdVVUUtQjdJRXMyVms3aFNMUkdISWNhZ2J0VER0YUQyd3J2RXgwcnoxdFNGbmdzcS03aTloVnQwbjQ4Y3NuNTZKcEk3WGZWM243UUdfbF9UYllOQXZjRmZqT1lGQUJXQmZURXJtczNwVnoxRWptTXozLV9uUQ?oc=5",
-    "ts": 1798711140000,
-    "summary": "Copper prices are surging. Here are the winners and losers in Trump’s latest tariff action. MarketWatch",
-    "src": "MarketWatch (GN)",
+    "t": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5",
+    "ts": 1798714800000,
+    "summary": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day Yahoo Finance",
+    "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
    {
@@ -796,268 +796,268 @@
   ],
   "trending": [
    {
-    "t": "'It's a boy': Ronda Rousey and husband Travis Browne expecting their first son together",
-    "url": "https://www.foxnews.com/outkick-sports/its-boy-ronda-rousey-husband-travis-browne-expecting-first-son-together",
-    "ts": 1798755319000,
-    "summary": "Ronda Rousey and husband Travis Browne announced on Instagram they're expecting their third child, a baby boy joining daughters Laʻakea and Likoʻula.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-    "ts": 1798754972000,
-    "summary": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes CNN Cuba leader calls for",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-    "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798754494000,
-    "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
-    "src": "BBC",
-    "lean": "C"
-   },
-   {
-    "t": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
-    "url": "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/",
-    "ts": 1798753298000,
-    "summary": "The attorney was quietly fired from WilmerHale after federal authorities alerted the law firm of her suspected ties to Chinese intelligence.",
+    "t": "New Year's celebrations ring in 2027 around the world. See the photos.",
+    "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+    "ts": 1798771292000,
+    "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "Luigi Mangione’s family makes New Year’s Eve jail visit as judge pushes for killer to be closer to home",
-    "url": "https://www.foxnews.com/us/luigi-mangione-family-new-years-eve-jail-visit-judge-pushes-killer-closer-home",
-    "ts": 1798755035000,
-    "summary": "Luigi Mangione's family visited the Brooklyn jail as Judge Margaret Garnett recommended he serve his 35-year sentence near Maryland to keep family ties.",
+    "t": "WATCH: Three women stroll into wrong Texas home, then apologize to doorbell camera in viral video",
+    "url": "https://www.foxnews.com/us/watch-three-women-stroll-wrong-texas-home-apologize-doorbell-camera-viral-video",
+    "ts": 1798769505000,
+    "summary": "A Texas homeowner's doorbell camera caught three women walking into her Beaumont home by mistake before politely apologizing on their way out.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Trump to slap 35% tariff on Canadian cars and auto parts - NBC News",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
-    "ts": 1798753680000,
-    "summary": "Trump to slap 35% tariff on Canadian cars and auto parts NBC News Trump Raises Tariffs on Canadian Cars, Reigniting Trade War The New York Times Trump hits Canada with 35% auto tariffs. Americans are set to pay the price CNN US raises tarif",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Child killer Mary Bell has died",
-    "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798754074000,
-    "summary": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+    "t": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+    "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798769231000,
+    "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "Millions of iPhones may be vulnerable to hackers. Here's what to know.",
-    "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/",
-    "ts": 1798753260000,
-    "summary": "Security experts said they've recorded hackers quickly changing tactics to exploit security vulnerabilities in some iPhones.",
+    "t": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve - NBC News",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWpRRkRDZW9kcGE1ejF5bXdnWDRsUUQzUmEwRi1WWXNpLUVUUkxtamxQSzhVbFVqems5aUpmekJJdFNOWlQ0UmZDeTBOWHVMbjJsczVLQ0tFWTBRLVZlZkxOOVd3aWlFeE5QZUNxQUFvZ05BbFlZWEpicTlxY0JmNEszdV9NRGNVWjJhYUdaMEJWSlJKTUU2bVZjd3JPQUo3dWJ3VDJEY2I5NVR4MXRZ?oc=5",
+    "ts": 1798767960000,
+    "summary": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve NBC News El Niño-fueled superstorm tears up SoCal with mudslides, tornado Los Angeles Times California storm a New Year's high risk flood danger for LA Th",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+    "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+    "ts": 1798770931000,
+    "summary": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "After Tucson F-16 ground crash, why Taiwan’s jets train under US codes — and what Washington gains",
-    "url": "https://www.foxnews.com/us/tucson-f-16-ground-crash-taiwan-jets-train-us-codes-washington-gains",
-    "ts": 1798754400000,
-    "summary": "Two Taiwan F-16 jets collided while taxiing during training at Tucson International Airport, and officials are weighing conflicting accounts of the crash.",
+    "t": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
+    "url": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
+    "ts": 1798768240000,
+    "summary": "California Democratic Gov. Gavin Newsom opted into Trump's federal tax credit scholarship program for 2027, insisting the move is not a voucher.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Trump taps EPA boss Lee Zeldin for acting UN ambassador - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pY24tTmJINmZNQ1A3bm55REZTbDBLU2pESUpiOFlzQ0Fnb2QxbEhkZkdVbmxOWFQ0RzBhcHMtTGlMYnQ3TXJKVU5CT3JmUnlPSmptbFdTNThPU3JFcTlwQ3BCcmo4Rm9vY3lfamc3VUtiUGUxc3fSAXtBVV95cUxNTS0zaFNQVVZITTAwSkJ4a2FJM0pLbjNrUE9rYXZaUnR3MXFXTU5kYTRMZUx2SkNOSGYzVGZGQzRkcWJFLTZCX0FkdTQ5VEFySFBvNDJRZ0ZrWXdTSEYzTmdGN3BRV0t4UWIzVTg1MFBsbEdEYnJZQnZoTEE?oc=5",
-    "ts": 1798751931000,
-    "summary": "Trump taps EPA boss Lee Zeldin for acting UN ambassador CNBC Trump names EPA chief Lee Zeldin as acting U.N. ambassador NBC News EPA administrator picks up a second job: acting US ambassador to the UN CNN Trump chooses a replacement for Mik",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798748131000,
-    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "t": "'They only want change' - One Cuban's hope for the future of the island",
+    "url": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+    "ts": 1798769131000,
+    "summary": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "How raising the federal minimum wage could work and what it could change",
-    "url": "https://www.cbsnews.com/video/how-raising-federal-minimum-wage-could-work-what-it-could-change/",
-    "ts": 1798752170000,
-    "summary": "Some Democrats heading into the new Congress want to raise the federal minimum wage, which has been stuck at $7.25 for 17 years. How would a raise work, and what impact could it have, if any? Kelly O'Grady explains.",
+    "t": "Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNlaXdXRGJqd3J5T3BneVBtcWxtWk1sZ3BtN3k5WTMtLTI3aFFXVGVJTzN1M0wtMWJwV2IzUkpzeVdab01LQ3d3WWhYcjlhenZNOElDSnBhOEJrSjFCWFZCaGxub1hBN3BvU1A0RnItT3JXZ3JpalRGQUJnM3lxUGpTcTc2Wl94c2p6TGdnZFpVZXNRLW5NSmZ3?oc=5",
+    "ts": 1798762980000,
+    "summary": "Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing CBS News Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control The New York Times Federal panel advances Trump’s planned promenade at",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "Breaking down the new laws in 2027 that will impact daily life",
+    "url": "https://www.cbsnews.com/video/breaking-down-new-2027-laws-that-will-impact-daily-life/",
+    "ts": 1798768380000,
+    "summary": "In 2027, new state laws ranging from minimum wage hikes to social media regulation for minors will take effect. CBS News 24/7 anchor Errol Barnett breaks it down.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
-    "url": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike",
-    "ts": 1798752652000,
-    "summary": "Cuban President Miguel Díaz-Canel activated Havana's territorial defense system after U.S. strikes hit the Port of Havana, vowing to resist aggression.",
+    "t": "UCLA QB Ty Dieffenbach exits Sun Bowl with injury after Bruins' once promising season ends in CFP heartbreak",
+    "url": "https://www.foxnews.com/outkick-sports/ucla-qb-ty-dieffenbach-exits-sun-bowl-injury-bruins-season-ends-cfp-heartbreak",
+    "ts": 1798768123000,
+    "summary": "Ty Dieffenbach ran for a touchdown before exiting with an apparent injury, and Madden Iamaleava stepped in to lead UCLA against SMU in the Sun Bowl.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-    "ts": 1798751636000,
-    "summary": "Iran says it is ready for renewed war as Trump weighs resuming strikes Reuters Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran CNN Iran war live: Araghchi warns any US attack threatens the en",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798739620000,
-    "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+    "t": "At least 60 dead after avalanche buries Kashmir village",
+    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "ts": 1798767798000,
+    "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
     "src": "BBC",
     "lean": "C"
+   },
+   {
+    "t": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+    "ts": 1798762115000,
+    "summary": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War The New York Times Trump hits Canada with 35% auto tariffs. Americans are set to pay the price CNN Trump to slap 35% tariff on Canadian cars and auto parts NBC News The U.S. rais",
+    "src": "Google News",
+    "lean": null
    },
    {
     "t": "Postponed Rose Parade will take place Saturday, officials say",
     "url": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/",
-    "ts": 1798751220000,
+    "ts": 1798766697000,
     "summary": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses President, said.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "Don't let Big AI labs and Democrats turn safety panic into total control",
-    "url": "https://www.foxnews.com/opinion/dont-let-big-ai-labs-democrats-turn-safety-panic-total-control",
-    "ts": 1798752652000,
-    "summary": "Dario Amodei and Sam Altman demand federal regulation of artificial intelligence, a move critics call regulatory capture to crush competition.",
+    "t": "Nirvana co-founder mocks socialism as 'hipster thing' among US activists, politicians",
+    "url": "https://www.foxnews.com/media/nirvana-co-founder-mocks-socialism-hipster-thing-us-activists-politicians",
+    "ts": 1798765722000,
+    "summary": "Nirvana bassist Krist Novoselic said young Americans don't recall the fall of East Germany or the Soviet Union, blasting socialism as a \"hipster\" idea.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks - CBS News",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXN3UzZxOFJTcUdiY2lXaTN4LUhTbXVZZGpkR3A5YnVDamNNaU85Mlc0cU40QXh5ZFlYSWh2eHgzaW5QR0lweWdKUGh5bEJIX2tmZWhiSEsweFdvQzFyUngwU1VBaXpqaHBrMzdTRlpBQ0J2M1R1TU1xWUV4czFWWS05eWFQRW1qdEpxbw?oc=5",
-    "ts": 1798750524000,
-    "summary": "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks CBS News Another state just declared a state of emergency over cyberattacks USA Today Virginia is the 5th state this month to declare a cyber emergenc",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "'This is no way to live': Cubans call for change after US strikes",
-    "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798739480000,
-    "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+    "t": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+    "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798765735000,
+    "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "AI-fueled cyberattacks are overwhelming the experts who stop them",
-    "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
-    "ts": 1798749455000,
-    "summary": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
+    "t": "Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena - ABC7 Los Angeles",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTHJFaHhTWUdZQV8tdXphSHF2RFlkU29JdXM2Z3V0T3BGZGt3Q3RTOVgzOVZadFI3MkVnX3l2dW5YcmN1STNfazFnZVlGX3ZPSHdBSDg2TVFqUzBmZk83bnk2TV9ZWnYxOThwQjhsTTRLWXd1R1RrLTl4blh0dGJVbmdDNGJSbHZyb3Z2cjVSdFNydmxSeVh2WWtBam9hYVNRbXE4aEg1eUdJcEpWMndpODRqSG5OSGZE0gG-AUFVX3lxTFBsNWxIT19tLVVRY29CQlpTa0NaS1BIejNSc2JLTEZPNTdfTjh4bi00UkZLckRtdTZiRlo2azdKSHNMTE9GU2VCYTd0U2hTZDZxT1FDeWUtcE0tbUNLZFF4R1c4NlNfNlJKb0hfNWI4TXBNVXBwTERVdkllX3hOdFd1Mm5aN0NtaERnWEp1SDgyVmlfTnVYckxsQ0VoY2pRLXNka1FIX21BVmJQQ3A5aUdpS3dRVlFkc0VwYTEzRmc?oc=5",
+    "ts": 1798762088000,
+    "summary": "Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena ABC7 Los Angeles Tornado strikes Los Angeles suburb, NWS confirms; RV flips with man inside KTLA Rare tornado damaged trailer in Altadena ne",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "Kids count down to a New Year's noon celebration with the same excitement, just early",
+    "url": "https://www.cbsnews.com/video/kids-count-down-new-years-noon-celebration-same-excitement-just-early/",
+    "ts": 1798764935000,
+    "summary": "For some families with little ones, the clock has already struck midnight. Mark Strassmann explains.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "From the Knicks' 29-point comeback to Lane Kiffin's return to Ole Miss, we ranked the top games of 2026",
-    "url": "https://www.foxnews.com/outkick-sports/knicks-29-point-comeback-lane-kiffin-return-ole-miss-ranked-top-games-2026",
-    "ts": 1798752603000,
-    "summary": "From Josh Allen's Bills thrillers to Ole Miss-LSU chaos, these 11 moments defined the sports year, capped by the Knicks' historic Finals comeback.",
+    "t": "No 21 Ole Miss rallies from early double-digit deficit to defeat No 12 USC in the Las Vegas Bowl",
+    "url": "https://www.foxnews.com/outkick-sports/no-21-ole-miss-rallies-early-double-digit-deficit-defeat-no-12-usc-las-vegas-bowl",
+    "ts": 1798764236000,
+    "summary": "Trinidad Chambliss closed his college career in dramatic fashion as No. 21 Ole Miss erased a 10-0 deficit against No. 12 USC in the Las Vegas Bowl for the win.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
-    "ts": 1798749300000,
-    "summary": "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes WSJ Oil Prices Jump As Trump Says He Hasn’t Made Decision On Further Strikes In Iran Forbes Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll The ",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-    "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-    "ts": 1798736953000,
-    "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+    "t": "Energy bills rise for millions as new price cap kicks in",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798761815000,
+    "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "\"Face the Nation with Margaret Brennan\" guests for Jan. 3, 2027",
-    "url": "https://www.cbsnews.com/news/face-the-nation-margaret-brennan-guests-jan-3-2027/",
-    "ts": 1798749266000,
-    "summary": "This week's guests include Republican Rep. Tom Emmer of Minnesota and Democratic Rep. Jim Himes of Connecticut.",
+    "t": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz - AP News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
+    "ts": 1798760580000,
+    "summary": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz AP News Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N. The New York Times Lee Zeldin appointed acting US ambassad",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "Millions of holiday returns flood shipping facilities as some retailers tighten policies",
+    "url": "https://www.cbsnews.com/video/millions-of-holiday-returns-flood-shipping-facilities-some-retailers-tighten-policies/",
+    "ts": 1798764859000,
+    "summary": "Holiday spending reached an all-time high in the U.S. this season and with it comes the gift returns. Some retailers are making changes that could end up costing consumers when it's time to send stuff back. Kelly O'Grady has more.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
-    "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
-    "ts": 1798752490000,
-    "summary": "EPA Administrator Lee Zeldin adds acting U.S. ambassador to the United Nations duties while keeping his agency role, President Donald Trump announced.",
+    "t": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
+    "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+    "ts": 1798763330000,
+    "summary": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "'Germany sticks together' says Chancellor Friedrich Merz in New Year's address - DW.com",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnpkYjI2RnZVUGZHanFrVlhfbGlVMVdaQkRVLTF0TFVZRjlUR1pMc0dOWkpoeFYxLXhVUjhFRmJiM1ZIaF9sWmFfUUpKajFFbm5fTDA5cWlQbm9TckU5c2lTbUZtZ0tXQ3hVdDM2a1FrWU1PSFZhX1hxSHZJOGM1bFNtZGFEWDl5TjZKUVJ5ZUHSAZABQVVfeXFMTjhNd2Eyd0wtQlRNNTFtLTlmWlhlblhVcUk3NjhNTTZtWTdIeUlkZl9KYVJoUDgyUy02b0Y0TDNBU0RlQ2VBYXBia3h1OFNSa1AyTjNnRUJxVkhCbGtVWlVXSnloMHNSRk43aW5TT05JMl9nSmREbGxzRm5JTmI3bkJGTWZpT1NETDNQSTY4Mjlr?oc=5",
-    "ts": 1798746791000,
-    "summary": "'Germany sticks together' says Chancellor Friedrich Merz in New Year's address DW.com See more headlines & perspectives on Google News",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Wildcats breed in England for first time in a century",
-    "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798734659000,
-    "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+    "t": "Lifelong smoking ban for under-18s starts in UK",
+    "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798761809000,
+    "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "Trump's 50% tariffs on Canadian cars, steel to take effect Jan. 1",
-    "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
-    "ts": 1798746552000,
-    "summary": "The new tariffs, announced by President Trump in August, will double U.S. import duties on Canadian autos and car parts.",
+    "t": "Trump revives a Red Scare law that sought to outlaw an American political party - Axios",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVBnWGJrYzN4VHVqdl8xd2VwVEJENEZfejVDeElEM2NvX1V5ZFJRQ1J2Z01iVy1SVmptUzZqSzN2YURHUVQyeDJJZGNmWVctSS1fdVlWdFh0bURPVDg1WjJfTlh6NXdOcHlsRFc5S0pfYjJ1SWM4RWl2eFBLSWhHMA?oc=5",
+    "ts": 1798758895000,
+    "summary": "Trump revives a Red Scare law that sought to outlaw an American political party Axios DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats The Guardian DSA’s Responses to Russia Invading Ukraine and US Str",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "Justice Department investigating former WilmerHale attorney for allegedly spying for China",
+    "url": "https://www.cbsnews.com/video/justice-department-investigating-former-wilmerhale-attorney-allegedly-spying-china/",
+    "ts": 1798764727000,
+    "summary": "The Department of Justice is investigating a former attorney at a prominent U.S. law firm, WilmerHale, who allegedly used her position to spy for China, specifically targeting U.S. diplomats. Nicole Sganga has the details.",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "Ranking the most disappointing teams from each Power 4 conference for the 2026 college football season",
-    "url": "https://www.foxnews.com/outkick-sports/ranking-most-disappointing-teams-each-power-4-conference-2026-college-football-season",
-    "ts": 1798752198000,
-    "summary": "As the New Year nears, college football's biggest 2026 underperformers emerge: SMU Mustangs, Kansas State Wildcats, Ohio State Buckeyes and LSU Tigers.",
+    "t": "White House axes State Department aide after AmericaFest stint with Iran critic McEntee",
+    "url": "https://www.foxnews.com/politics/state-department-fires-aide-ali-motamedi-turning-point-appearance-john-mcentee",
+    "ts": 1798762940000,
+    "summary": "Ali Motamedi was fired by the State Department after appearing with John McEntee at events where McEntee slammed the Iran war and mocked Marco Rubio.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting - NBC News",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSUxBazN0a3NWemYzVXlhZDZxNUdUTmJJQWZ3WHF6dDdjZnZUOU5MTnJpb3NsQW5pcVRoOUFiSS0xLXI0UHdWcWZYeURkcmtRRDZJZ2Naa3UtOFU1V0tlbTM5bjAwRFFaQnpYLTRuMmpoMS1ZeGRqR05hSGctbHItNnM4RDNvRlJKcHRRcFhhV2VnZlk5bFZBa3BhckVhRG11akw1dlJhZzllVG1RdzJnWmdrOXl6TmVVSWZIMkphWEQyaHBxRmxKSl9ubw?oc=5",
-    "ts": 1798742483000,
-    "summary": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting NBC News See Trump’s Contentious Plan for a Lincoln Memorial Promenade The New York Times Hundreds turn out to testify against Trump’s Washing",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Mother found dead at Dulwich home helped women flee violence, family say",
-    "url": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798731942000,
-    "summary": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday.",
+    "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "ts": 1798760955000,
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
     "src": "BBC",
     "lean": "C"
    },
    {
-    "t": "Virginia is 5th state to declare emergency over cyberattacks",
-    "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
-    "ts": 1798745760000,
-    "summary": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
+    "t": "Roberts seeks ‘respect’ for courts from Trump, Congress in annual message - Politico",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVNHaTBFMkNoU3dsWVZWeWRad1pubV9wc2Fmek9NeUlhLTNyLUVjZkZkcTUtNHh0SWYtbjNJcVNJck5rUk1yTnZPd296bEdKVVdRdXAtdTlfejFQbGxiTjRBM2x0VGtlSzFLT3lIRW4wQ0dkRHg2bjR1VXNnOFVaWGZBMzdtN1hBVG5uZGFNWkRFdldYdWg1aWVNM3o?oc=5",
+    "ts": 1798758000000,
+    "summary": "Roberts seeks ‘respect’ for courts from Trump, Congress in annual message Politico Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court The New York Times On New Year’s Eve, Chief Justice John Roberts praises a pres",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "This week on \"Sunday Morning\" (Jan. 3)",
+    "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-jan-3-2027/",
+    "ts": 1798763737000,
+    "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
     "src": "CBS News",
     "lean": "C"
+   },
+   {
+    "t": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
+    "url": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
+    "ts": 1798762430000,
+    "summary": "Iran's military leaders say revenge for former Supreme Leader Ali Khamenei's killing is \"certain,\" warning U.S. strikes would trigger unlimited war.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+    "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798754494000,
+    "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+    "src": "BBC",
+    "lean": "C"
+   },
+   {
+    "t": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos. - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95aXV5TFlwR2NjbTJTbUhGenRJQWl0QTJvX0hMS0JYcVJobU0zQktWcTVSRDlheUN2cllKbU9mSEppM0ViWnRtVnpKVzI1MlhQOHpwNUZydTYtWXF5ZkZEMmdJdTI4ZWZrSi14YmlOeENBM2JzRjNUWDZKREowQm8?oc=5",
+    "ts": 1798756560000,
+    "summary": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos. CBS News New Year’s 2027: Celebrations Around the World The New York Times Fireworks light up the skies as the world welcomes 2027",
+    "src": "Google News",
+    "lean": null
    }
   ],
   "staffing": [
    {
-    "t": "US jobless claims rise to 188,000 as employment growth stalls - www.razonysaber.com",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQnNwcTN5bTkwU2FLWTFoNWlreldZMG5mcUN3YmZ0MnpSOXNBRTV2V3dYRklNTGptdFY3M19TQXl1Um1CbGhqYlRTZE5HeHhGbXdKLVlNMmo3aUo4Si02VHZfUC1FNE5SZ05nc0lOYUNVN2xiekg5c1IyS3ljU05MSE83Z2c4WUpBMF9sSDdSMDl4QXJKMmhYYy1TZ2JvR3kzdkRxRloxSGRsa05MY2JUaTM5OVlRb0VoUlZvckJGcnFuVjQ?oc=5",
-    "ts": 1798726251000,
-    "summary": "US jobless claims rise to 188,000 as employment growth stalls www.razonysaber.com",
+    "t": "US weekly jobless claims edge up from cyber-attack induced lows - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYU53bEF0TDYyOWdWUVl0a0hoU1A3VmhKbmI2bHRlT2xXV3RsSzg1SHlwbC1HT21XM01ldV93Wms1dHZzM29WR3J2MWtpMzNHUzVDUExKbDEyQ05hNmNacEFPMFpLSW8xbkFkN1N2YS1FNDAwRElKTTRZWEVBWUFNSE0xdVd3SFNBUlZReGJUekk2dw?oc=5",
+    "ts": 1798735357000,
+    "summary": "US weekly jobless claims edge up from cyber-attack induced lows Reuters",
     "src": "Hiring & labor (Google News)",
     "lean": null
    },
@@ -1074,6 +1074,30 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2NKcUdDdDVwM1c2U0hOUHFOTGFhamlvOWp5UFpkZWtQbDQ5bXZOVS05SkdIVHRjRzRScFJwVUVjM3VKc2s4cmE2ZXZBcTA1UlNwaFFIWXZwVVhQTkNBaVQ5YkFaM2xuZHlNRzdudnhvaEI4WkVmSnVINDhON2ZqR2J1bzFFby1OZTRqTGZhaGN4aWhHZW5jWklzQTBZd3VtU0tBZ1Rmcw?oc=5",
     "ts": 1798560802000,
     "summary": "Staffing Industry Analysts",
+    "src": "SIA (GN)",
+    "lean": null
+   },
+   {
+    "t": "US jobless claims rise to 188,000 as employment growth stalls - www.razonysaber.com",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQnNwcTN5bTkwU2FLWTFoNWlreldZMG5mcUN3YmZ0MnpSOXNBRTV2V3dYRklNTGptdFY3M19TQXl1Um1CbGhqYlRTZE5HeHhGbXdKLVlNMmo3aUo4Si02VHZfUC1FNE5SZ05nc0lOYUNVN2xiekg5c1IyS3ljU05MSE83Z2c4WUpBMF9sSDdSMDl4QXJKMmhYYy1TZ2JvR3kzdkRxRloxSGRsa05MY2JUaTM5OVlRb0VoUlZvckJGcnFuVjQ?oc=5",
+    "ts": 1798726251000,
+    "summary": "US jobless claims rise to 188,000 as employment growth stalls www.razonysaber.com",
+    "src": "Hiring & labor (Google News)",
+    "lean": null
+   },
+   {
+    "t": "90% of organisations are failing to get the most from independent talent, new report finds - HR News",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSlNkQnFxVlR3ZHItdmFrS29xcEYyZjlSbXVJVXdEU2kyY2RjRDh2NzdnVnY5Zk5HZHhIX2RfcVNYdlBhTGtsZElDOW1IOGdHYzN2X1dHY3JlNFoxQ1g2V3VWOWVYSWVjOTlmeHU3bmtLQzk3aExicGx2ekR6cElXLXFpWHBJMkI0aW1QZWE5aDR6MUtqMGdRaTUzdjFtRy00VE1fZXREeDRLR21PRjRj?oc=5",
+    "ts": 1798632651000,
+    "summary": "90% of organisations are failing to get the most from independent talent, new report finds HR News",
+    "src": "Staffing Industry (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Airswift honors ‘instrumental role’ of CEO James Allen, who died in October - Staffing Industry Analysts",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY0ZOZ2tiLVZ4SWlNcTMzakpZV09iMkg0OEdDZk5sVnVEZDdMOXI0SVZUT2VXaFAwZGpWUHBwODd5bm54dVIwZEpjbTR1M2t2Yll1bnpCTWxyOF9uUkpqWTZtMi1QVHdhcmdSSkhXdTc4dHVUQ1BlQ1BJWVhVWC1nTWNSdkdfN3NicG9mTF9qdVMtdm5oeTFxOUhodlhsOWZQQXIyRWtvcWZmTm1QczF2TVdhdl82MkItZlRjb1MtS2g5STgwR3VxNnBDT04yd3ZWaVZDTHdXSTh2Nnc?oc=5",
+    "ts": 1798233104000,
+    "summary": "Airswift honors ‘instrumental role’ of CEO James Allen, who died in October Staffing Industry Analysts",
     "src": "SIA (GN)",
     "lean": null
    },
@@ -1166,10 +1190,10 @@
     "lean": null
    },
    {
-    "t": "US Employment of 22 to 25 Year Olds by Al Exposure of Occupation - economy.ac",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM0laSEdGcFlyNFN2bk1JejdkUGlxampqa0tXYkk3a1NLNWdOdTAtVFp3bFUxY0JxZjJod01VbDBrdnRfWkJ4WWx6MEdUVUZPTmhIRm9MeWtLYlk?oc=5",
-    "ts": 1798699228000,
-    "summary": "US Employment of 22 to 25 Year Olds by Al Exposure of Occupation economy.ac",
+    "t": "Jobs data could provide early 2027 jolt for US stocks - Sun Herald",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qdW84ZTI4RFYybUg4VzVUcVNxeEhlT0dpWHQ3WUNyZWtHeEZsNTN0TmNtSUZYSTBtN3JhMWRCOHdvN29xYktReERXdEdKVWozNjZnNDhOMDE5YlVWZVgwaXNWOVZSRHNoRE5nYWhZTy1qQ2dGM25YaXpEY2oxdmM?oc=5",
+    "ts": 1798714860000,
+    "summary": "Jobs data could provide early 2027 jolt for US stocks Sun Herald",
     "src": "Hiring & labor (Google News)",
     "lean": null
    },
@@ -1212,17 +1236,81 @@
     "summary": "In today's frozen labor market, is gray hair a liability at a job interview? What the science says about how to get hired MoneyWise.com",
     "src": "Hiring & labor (Google News)",
     "lean": null
-   },
-   {
-    "t": "Lowest-paying Jobs in Chattanooga - Stacker",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHZfYnNQWEJlem1IYkdfbEhKSGwyR3EtTnI3RmpOUzVNaW42Rk9QNWNfVnZObEVZTVF1b3oyNDV6aU9yN2ZCOUVzVXJvRmNsRDZ0cjJ3Nk9vM0pGX0pWVm1LYzNfUVJ5ZUZpSWFYbDF4TG5LU0dabTJCdXc4dnBtZ3EyVVpObGc?oc=5",
-    "ts": 1798603297000,
-    "summary": "Lowest-paying Jobs in Chattanooga Stacker",
-    "src": "Hiring & labor (Google News)",
-    "lean": null
    }
   ],
   "boston": [
+   {
+    "t": "First Night Boston 2027: Schedule, fireworks, performers, and more - Boston.com",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbENXYzBDYzNFbmdrUGFiTEpsVTllOGxidjF4Y3BtX2dUREJmVDZLanliWlExZDY5VTUxUVZlVGRJYXJMOV9TWUpzODVFaF9ueFVQRXQzbWNsMTRmWEVoQks3cUJRN21GSVJtRFhZanhCcjkwN0ZqMjZ6cmpnRDRLNzN3?oc=5",
+    "ts": 1798770189000,
+    "summary": "First Night Boston 2027: Schedule, fireworks, performers, and more Boston.com",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Houseboat still stuck at Logan Airport after powerful nor’easter - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcllNM01IcTVHd2FZRmhaM1dCb3llaXI5ZXBzU3ZkYWkyaTlZNmpMeUxXVVQ1VEhaQ3ByZHpybFlmdnVWN2dYNjdYb1BhWkhkYkVYOGJHdTlTM3NvRTVtYVhJZ3N4a01NWEI1M2pnQW1fbDNyeDFyN0FxdmpSNFhlYVJUZjh3a055MmJHVEx3MUpucV9qR1JfYTN3cHB0VWM?oc=5",
+    "ts": 1798765427000,
+    "summary": "Houseboat still stuck at Logan Airport after powerful nor’easter Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "The Broncos are doing their best to not treat Sunday like a revenge game against the Patriots - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMElFLUZvS0ttZmJIbUhmN0E1eG9zNjNGWlFBVFZwQmg0SjZacXBLU2Q2TllqNzRpaHZ0Z203cXFkMER5bUFNRWk2RE9KLTFNWk1kVjVhNDB0X0VaSVpUWUZldE42eGNBSWk0OUNlV1dGWkV6WWl0REZFVUxqRFNHbURR?oc=5",
+    "ts": 1798752657000,
+    "summary": "The Broncos are doing their best to not treat Sunday like a revenge game against the Patriots The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "Boston Red Sox Season In Review: Who Was Team’s Cy Young in 2026? - Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR21fZ0h4VzZjVjNQU195Z3NtX29CYldmQzFyMm1zejRRbXpWejByRFpQSkF5NEFVNWIwb2l1TzJBMmtJbVdJMFlrb05QWUpwZ1ZkMVdlSk5ZbnlsMElKNGx4UUFTS2toLTdIMWNlazJteGlDR2RndVQwN0I3Y1hFTzRyai1sYjVp?oc=5",
+    "ts": 1798765200000,
+    "summary": "Boston Red Sox Season In Review: Who Was Team’s Cy Young in 2026? Yahoo Sports",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "New year could bring new tax on every gallon of paint from Massachusetts lawmakers - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMTh3a3JGV3RmQlU0M3h0TlhvaVJRVHpnZk1JM2tQcFVLaUt1SzgyY0J3WUZsSTI5dTcxQWtva180ak56MU5NMXExaURIQ09zdk5Wby1ILS01VEx6UHhsOVhzbjIzU0JfcFdiekhQeHFJVFloOU43R1RDbFFQbjlZUFpuTXNoZU9PMDZiTEJvX3VFbDFZSWp2QjVleXRCanlRbkJBdENGdE8zdVAzZW9XWXA1ZWpuU0xjR1V3eFRwdm0?oc=5",
+    "ts": 1798756239000,
+    "summary": "New year could bring new tax on every gallon of paint from Massachusetts lawmakers Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "John Connolly, ‘Whitey’ Bulger’s FBI handler, has died at age 86 - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUHBlNGw1TXotOE1tQ3RUbEtTREUyQWN5SThWVTE1b0FzdmhBUjRiaDB2b0dpMFhWcEg5SHBIaUhqRDl6YjRISF8wa08xTWJ5anNlay1jU1gxVVAxZ3c0WUp6UjdEWVhiN1FDcWVjUldUanRRUGN2WmpzODZTYklQNWhndTctNklxX1BFMVEwdkc1SHljR1E?oc=5",
+    "ts": 1798723740000,
+    "summary": "John Connolly, ‘Whitey’ Bulger’s FBI handler, has died at age 86 The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "Thousands still without power in Massachusetts days after nor'easter - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHBYUjJhdHZiX0dIMHJLNUU2eVV3ZVNYbjJKamExSXAzTlItcHVIWFZ4cFVWOUZuRnZGakJ0bTJ0QWdDNDhMOW81TUVDNWN0SXpCc0I1SnlDTjVVdEU1ODlRcXk1QlAtbW9jVGZIdEwwaVdRX3QxZkc5dUJ1ZEZtY3NsaEVCcV82LUE?oc=5",
+    "ts": 1798758960000,
+    "summary": "Thousands still without power in Massachusetts days after nor'easter CBS News",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Ex-FBI agent John ‘Zip’ Connolly has died - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTEppeGpxOTBMYnkwTGpZVzlRUjVPUWZfZ3Y5bW5aakE5bUdCbFNUclVhUmtyVmZvemZpLXpiSTQxM0tSWEtfYWMwTDlqQ3BvWTA4VnBoTHg3cjlzNUlmMlhIN1ZsSEN1X1VYcHE2bzVDQXhxQXFZWFY3T21zUzZkVmlOSVJDU2M?oc=5",
+    "ts": 1798748936000,
+    "summary": "Ex-FBI agent John ‘Zip’ Connolly has died Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "2-alarm blaze on roof of Harvard Medical School lab draws large firefighter response - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcV9oWW12Qk84NEZVR2hTYk1qaVJ0V19zaTBDZm4xZi1oSVF2VkowTWZEYmk1TTdYMnBmbXdLNnBtWDN6T2I3dlNCczl0Nm4xSmlnLUdLV0ktUXJpUHBpVC1DeE5vemR0S21PbUg1bllDbEhVaFdwalowNEhuZHVrTlMwanE?oc=5",
+    "ts": 1798723260000,
+    "summary": "2-alarm blaze on roof of Harvard Medical School lab draws large firefighter response The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
    {
     "t": "The countdown to 2027 is ON! 🎉 From all of us at Boston 25 News, have a safe and happy New Year's Eve! - Facebook",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWc4eUdPUVFFTGtCNDlCMUFmQ2EyMkRTUDNkeHQ2NGlxdGYxNnU0OWt5RjQzX1pvbVd0TFVXMGtvOXpzaDNnaGYzVjNKeW9BU1k5SVRfSVpiUVh3cG9aVHpONHhoMTYySGxkbENtQmZRbTI4WjFvVEhmRGZtSjhScXI5OFBsRE90MEJKYzlnaVgxbzAtM18wczVKcU5aaE56aVJndUpMNmxlNkZkS2czSzhHbnRqTDdDYi1VUXNOYkw4eHItb01TWUtVS2dNUE52VVhWY1B1bmpvUQ?oc=5",
@@ -1232,28 +1320,12 @@
     "lean": null
    },
    {
-    "t": "2-alarm blaze on roof of Harvard Medical School lab draws large firefighter response - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcV9oWW12Qk84NEZVR2hTYk1qaVJ0V19zaTBDZm4xZi1oSVF2VkowTWZEYmk1TTdYMnBmbXdLNnBtWDN6T2I3dlNCczl0Nm4xSmlnLUdLV0ktUXJpUHBpVC1DeE5vemR0S21PbUg1bllDbEhVaFdwalowNEhuZHVrTlMwanE?oc=5",
-    "ts": 1798746024000,
-    "summary": "2-alarm blaze on roof of Harvard Medical School lab draws large firefighter response The Boston Globe",
-    "src": "Boston Globe",
-    "lean": "L"
-   },
-   {
-    "t": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ETk0zckdtMEZzUFBySVprUktodmtjQ0owN3prckZtMTNSQzVBZ3hjQmZBaTZUcWdWOTVDNHJxeDlGTmRUZWw0Vm9DU3ZLUkxMeWdGUGtVN0FuVlRJZk1lRFRuelBQOG5DakxWWkY2MTRkcWMtZFpLUWFB?oc=5",
-    "ts": 1798724760000,
-    "summary": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men Boston Herald",
+    "t": "These baby names were wicked popular in Boston in 2026 - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWRKRGFZNjJ4ZlZuSlNpdDhvQzNpT3VmOHcweHFJWE9tdkFWMVlvSVJkLVdONm9Cd0tTMjl3TFVpTGMwU3QyNWdSZWlEWXpaN3ZzRzlSY2lUZ2hCWXFrVlY0MDkxME94c2lrSk1XYzdJRFlLUk1jZjZNanNIVmhpWFQ0LW53VkMyR29nOUJSMVRCV1dvLUdvSVBVdw?oc=5",
+    "ts": 1798742591000,
+    "summary": "These baby names were wicked popular in Boston in 2026 Boston Herald",
     "src": "Boston Herald",
     "lean": "R"
-   },
-   {
-    "t": "Louisville women's basketball takes on Boston College. See game photos - The Courier-Journal",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNjlWMmV6RUpxQUJCQzF6dVBXeEFXNGNneDhxZTFmTnVaVEl2ZU1aVjZnNzd0YlNiY0FPSTc3OXdpMlhZN0JTb2lXVTdVSThjdVJCNEpQcXBmUHZWV2N6c3FwaEhnc3gyeTBGS3ctZmVjYl95by02NmVLNzlIWVlVTkRjbW0zUklUNFVKUmsycXBVLXFONENISVZXeVhUSWszYklLRnQzeHN1STlrQWY4c09HaTRuMERxdDRyejRvd2ZINDZHeUV2QkwxelhnNkI4NEVnUGFFc1hzN2ZXbUp3dlpVVUVreEx0N2tuMQ?oc=5",
-    "ts": 1798742040000,
-    "summary": "Louisville women's basketball takes on Boston College. See game photos The Courier-Journal",
-    "src": "Boston (Google News)",
-    "lean": null
    },
    {
     "t": "The six 2026 moments in politics that we won’t forget in 2027 - The Boston Globe",
@@ -1264,20 +1336,20 @@
     "lean": "L"
    },
    {
-    "t": "Callahan: How many cards does Mike Vrabel have to play with these Patriots? - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM1MxOG4wc1lzMU5CZm0yVGZtR2tkUWlFUkgtZndqbzl5aWdkX2JESTV2SXFYVzlkVDk4eHhwSGRRak9MX25HUkY4MVF1MVh4TTVqd1IxVGxobnBLbTJuYUVpSFBCZ3ZmYzc2NkwzRVFtN3ZwRGR1QzdBMjJQUmMxTjJsbG03SWEya2ZldE9oR204RXlmV19zbDB2TTI0VC1tX3ZhVWh5STRrOUxCbm5LWnduVXk?oc=5",
-    "ts": 1798712247000,
-    "summary": "Callahan: How many cards does Mike Vrabel have to play with these Patriots? Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Why the Red Sox Were Right to Move on From Marcelo Mayer - Sports Illustrated",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejJrU19MMFhLd09xNmtTbGpMa0JJWjhBdWZPYmZJSVlyNzd6STNramh2VmZxakZGN01XNm5vcHl6UU1oYldUcjRlZW1YUVdtS0p2cGZuRG5fMUdhOVlGWkVTUWZ5UThsWC1VZHdqQmRBWnBUWWlTcDVoOGdUZGR0bmlMSXdiUVdaUHlhbjMxSkFfNnFjYmplMUU2STA0dw?oc=5",
-    "ts": 1798740002000,
-    "summary": "Why the Red Sox Were Right to Move on From Marcelo Mayer Sports Illustrated",
+    "t": "Louisville women's basketball takes on Boston College. See game photos - The Courier-Journal",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNjlWMmV6RUpxQUJCQzF6dVBXeEFXNGNneDhxZTFmTnVaVEl2ZU1aVjZnNzd0YlNiY0FPSTc3OXdpMlhZN0JTb2lXVTdVSThjdVJCNEpQcXBmUHZWV2N6c3FwaEhnc3gyeTBGS3ctZmVjYl95by02NmVLNzlIWVlVTkRjbW0zUklUNFVKUmsycXBVLXFONENISVZXeVhUSWszYklLRnQzeHN1STlrQWY4c09HaTRuMERxdDRyejRvd2ZINDZHeUV2QkwxelhnNkI4NEVnUGFFc1hzN2ZXbUp3dlpVVUVreEx0N2tuMQ?oc=5",
+    "ts": 1798747800000,
+    "summary": "Louisville women's basketball takes on Boston College. See game photos The Courier-Journal",
     "src": "Boston (Google News)",
     "lean": null
+   },
+   {
+    "t": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS3ZwUjlHbURsaGNHcHVsbThjUEtxZ2FiYmdYeFRycmVmWFNhdHRONndDb2ZQZ0FXbWEwdkoxcC1scUN5THVOTWstbFhNWm1IX2ROTjlHeXloUm5haEl6NzY4VkNQTVpwaENSOEV3R1VBN0pDejVoLVpyLXd4cTVMcDk2ZGM?oc=5",
+    "ts": 1798737418000,
+    "summary": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
    },
    {
     "t": "The luxury takeover of hotels, restaurants, and travel - The Boston Globe",
@@ -1288,20 +1360,20 @@
     "lean": "L"
    },
    {
-    "t": "2026 Cadillac CT5-V Blackwing keeps consumers drooling for more - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGhhMG9wOFVTb3AxWmVBY0FONFhpajVfTG1TMUhNMkE0R1VHekxjNE9jS0RXMXkyNHdEcHhOc3Z2cGRGSl9tT3JPQTdsdFRGYWgwVk5mc1ZjUEZPelZyb20tSlAxTWJ5R2UxdVlJbjB5bU01enU3VzhNMENOYzloSnllWnJ2Z1BEUDZSWUNTZEx2NjZEcHdCcEM1TFhHQTA5dUpQNTVLSQ?oc=5",
-    "ts": 1798709420000,
-    "summary": "2026 Cadillac CT5-V Blackwing keeps consumers drooling for more Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Cold end to 2026; chance of snow for some early in 2027 - WCVB",
+    "t": "Cold end to 2026 in Boston; chance of snow for some early in 2027 for Massachusetts - WCVB",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0JfMXlmN0pBLUdDRWxFcmI2aEFSZnViTWZObTBNZE9kUm5rV2dfMlFwYktlRTc2TGJCY2VmaXZkSFFXNEwtbEZwS2pQMkl0OGVGNFllMWRVOUFEVjRLd3MxekhQeEYyVHl6cVhtRVQzM1loY3dXMzVTaTB0cGd1emU3THctem5NcTNOT2pPd0Y?oc=5",
     "ts": 1798739880000,
-    "summary": "Cold end to 2026; chance of snow for some early in 2027 WCVB",
+    "summary": "Cold end to 2026 in Boston; chance of snow for some early in 2027 for Massachusetts WCVB",
     "src": "Boston (Google News)",
     "lean": null
+   },
+   {
+    "t": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ETk0zckdtMEZzUFBySVprUktodmtjQ0owN3prckZtMTNSQzVBZ3hjQmZBaTZUcWdWOTVDNHJxeDlGTmRUZWw0Vm9DU3ZLUkxMeWdGUGtVN0FuVlRJZk1lRFRuelBQOG5DakxWWkY2MTRkcWMtZFpLUWFB?oc=5",
+    "ts": 1798724760000,
+    "summary": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
    },
    {
     "t": "Thousands of Essex County and N.H. residents are still without power after nor’easter. What is the timeline for repairs? - The Boston Globe",
@@ -1312,20 +1384,20 @@
     "lean": "L"
    },
    {
-    "t": "Editorial: Legislature makes an end-run around Mass. voters - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEJmYk9RS1RtS0pEbjNvczVlaERRUHo1LVFWVjd1bVNiLWhIbm9IRkN2cG14RW1rcU11QVhSU0FKRDRaRkw3Z092WU1nRVppWnBhSXFSVjd4UEhibnVteVhHbjV0c19HQlhDSVZRM1h3ZVZtbzlZSlRIdW9fc3pwZkVscXc0TWtEMWdla21XNjYzTi1yVHQyeDdIV3hDUWM?oc=5",
-    "ts": 1798707192000,
-    "summary": "Editorial: Legislature makes an end-run around Mass. voters Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Haggerty: Bruins waiting on reinforcements in Oil defeat - Boston Sports Journal",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWJJdC1HNE9OTFY2SU1xNUZXWWEtemc3TFFsdTk3VjVLWlJ5ZmNmYXBodHU5bC1zdWFocGN2azBEcjBHaU16SVZFeThFT1FSMXdNdEF5cGlPODVDMEVMZzFKM3RwcWtYc1FUMDF6bzdRMDRLYkE2dkE4aVFlSTBWWkg2RzNScjlwaVNWcmJjZXNJZm9EZnQ0X1lGSEx0TUNCZzJRMA?oc=5",
-    "ts": 1798735666000,
-    "summary": "Haggerty: Bruins waiting on reinforcements in Oil defeat Boston Sports Journal",
+    "t": "Crews battle fire on the roof of a building near Boston hospitals - Boston 25 News",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzFqcHFuODFWWmxIbTlCSnZKMG9TUG94S3cwa19LWmNRTERoaTg4U3B1MGItQzBfdFZJSDRENmtJemF2TVBvcUZzVXJfVHRKS0x2aXA2dERWdHgwQW4yeERlazI4c0g1NWF6d0tOWGJuMXBoaE9jMHdoN2RWRjVqcHc5YkEzUmptVDFEcWE3VWRhbWJuMWpQSU1QMW83Tzl5NXBpM09kQzRDT2lIS3l5WnNWNGxNX0lsM2ZudXpB0gHSAUFVX3lxTE9FMmpfOEprZkp3RVRuQU9RMzJOeVctV0pNZlBZRWEybTZ3LXpTSTZRbkhob3U2aGktN01faU10OGQxRVB2dU8tMDQ3Wjl3aUN3XzZueWdYNURlTk9UTWNKdHhKLWgtM3JhYmRuT0tycEFiVk50VkcyUFV3OHdqRkRuSGxyWXBxQ1JfQUY5cEdjb2pkR25kMEdLWHh3TWtRWElMUXJ3UVgxOVNPRlk2Nld3YTBBSFZXNm04S3M3S0piVHFEc3ZETFMzNi0zeUxDQnZOQQ?oc=5",
+    "ts": 1798733591000,
+    "summary": "Crews battle fire on the roof of a building near Boston hospitals Boston 25 News",
     "src": "Boston (Google News)",
     "lean": null
+   },
+   {
+    "t": "2026 Cadillac CT5-V Blackwing keeps consumers drooling for more - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGhhMG9wOFVTb3AxWmVBY0FONFhpajVfTG1TMUhNMkE0R1VHekxjNE9jS0RXMXkyNHdEcHhOc3Z2cGRGSl9tT3JPQTdsdFRGYWgwVk5mc1ZjUEZPelZyb20tSlAxTWJ5R2UxdVlJbjB5bU01enU3VzhNMENOYzloSnllWnJ2Z1BEUDZSWUNTZEx2NjZEcHdCcEM1TFhHQTA5dUpQNTVLSQ?oc=5",
+    "ts": 1798709420000,
+    "summary": "2026 Cadillac CT5-V Blackwing keeps consumers drooling for more Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
    },
    {
     "t": "AI is good at math. Can it teach it, too? - The Boston Globe",
@@ -1336,20 +1408,20 @@
     "lean": "L"
    },
    {
-    "t": "Celtics complete second perfect month in franchise history with win over Bulls - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk50QW45Sk1XQVduMnljblBRVTJUd2dYRGpDcm5xX2lyUzFMX0NnZ0cwQVJjZDl0REw5SERvbDRsSU9wdHZ2WlhqbnBsYWZ0TXBsVHNTak5kU3lsb093VWpYQU9UV3FWQ0NqTGpTOVdkZ2U2UTEtRjR0M3JVQUZlRVZsOFZHeHk5QW01dkQyRFlJWEl1ekI2REZDQXVUX3NIMS04d0RzRWpVa1Bla0dCT3hXemJ2cXYxLTBJ?oc=5",
-    "ts": 1798692912000,
-    "summary": "Celtics complete second perfect month in franchise history with win over Bulls Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Crews battle fire on the roof of a building near Boston hospitals - Boston 25 News",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzFqcHFuODFWWmxIbTlCSnZKMG9TUG94S3cwa19LWmNRTERoaTg4U3B1MGItQzBfdFZJSDRENmtJemF2TVBvcUZzVXJfVHRKS0x2aXA2dERWdHgwQW4yeERlazI4c0g1NWF6d0tOWGJuMXBoaE9jMHdoN2RWRjVqcHc5YkEzUmptVDFEcWE3VWRhbWJuMWpQSU1QMW83Tzl5NXBpM09kQzRDT2lIS3l5WnNWNGxNX0lsM2ZudXpB0gHSAUFVX3lxTE9FMmpfOEprZkp3RVRuQU9RMzJOeVctV0pNZlBZRWEybTZ3LXpTSTZRbkhob3U2aGktN01faU10OGQxRVB2dU8tMDQ3Wjl3aUN3XzZueWdYNURlTk9UTWNKdHhKLWgtM3JhYmRuT0tycEFiVk50VkcyUFV3OHdqRkRuSGxyWXBxQ1JfQUY5cEdjb2pkR25kMEdLWHh3TWtRWElMUXJ3UVgxOVNPRlk2Nld3YTBBSFZXNm04S3M3S0piVHFEc3ZETFMzNi0zeUxDQnZOQQ?oc=5",
-    "ts": 1798733591000,
-    "summary": "Crews battle fire on the roof of a building near Boston hospitals Boston 25 News",
+    "t": "Rooftop Fire Breaks Out At Harvard Medical School Research Building - Patch",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXpSUGpkVzB5c0xYdFJxZDdib3JTOGNTMUtxTzRva1NQeXhpWEJWcmc0TWE3Smd5NWhWbnVDTXZ0Tmdidlc3SlNNdHNEVmJwcEkyUF9jVHhfd0lQM2VOc3NFQWFtU0dnQkdsdF9nVjdTRlZWc1dxcDZWMEtzUzFoVXpRTzdpNXM2TUszTnZYeVhLdkQybDZRbkZWb2Q0blZFTGFwaWpn0gG7AUFVX3lxTE5sYTQ2TVF5UjNJNmpHbS14M0QyNTJYdWNEN2FfQk54Tmo3UzdsSTJxYWZVc3piSVlOQzhsR3A4XzNZU3pjaXBXeXo5TEVIaFlwWFJINUdXaFpGMGVIWlJDRS1YTnoxT19nNEpFemFrT2E3NDNGZGd0U1A3Y0ZYOWU1d2E5MUdDZXBIcTdLYVhvVHc3NWlzZkFVNm5wWUdReUpTR3JxbDNMd0NXNGs0aVZfWTlHS3BISXJ3Mkk?oc=5",
+    "ts": 1798726832000,
+    "summary": "Rooftop Fire Breaks Out At Harvard Medical School Research Building Patch",
     "src": "Boston (Google News)",
     "lean": null
+   },
+   {
+    "t": "Editorial: Legislature makes an end-run around Mass. voters - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEJmYk9RS1RtS0pEbjNvczVlaERRUHo1LVFWVjd1bVNiLWhIbm9IRkN2cG14RW1rcU11QVhSU0FKRDRaRkw3Z092WU1nRVppWnBhSXFSVjd4UEhibnVteVhHbjV0c19HQlhDSVZRM1h3ZVZtbzlZSlRIdW9fc3pwZkVscXc0TWtEMWdla21XNjYzTi1yVHQyeDdIV3hDUWM?oc=5",
+    "ts": 1798707192000,
+    "summary": "Editorial: Legislature makes an end-run around Mass. voters Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
    },
    {
     "t": "Is your ex a narcissist? Hollywood has plenty of examples. - The Boston Globe",
@@ -1360,20 +1432,20 @@
     "lean": "L"
    },
    {
-    "t": "High school roundup/scores: Ayden Valentin nets 38 points, leads Dartmouth to victory - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa2RmZGExNk5aQmJRa1ZPOHI0Q1ZEZGVlTE02R0s1aThxY0wzM1RfMlNvSGRZXy1ncWxMakI3c29xdy1jVEw0TGtoYXNRd3pQSmlqeW9GblZhZHRqNEpwS1VVQlZXSzN2SUFzWktxUmMzODlOS3hSeVA4WmdCenNzYklFVHZTNFl5ajVMeWZ3RUJ6RUI0QVktMlFITThCelZSaXdMVjRWUFZrZm83TE5KeWdTam1qUXg2REVSZlNMNFpLdw?oc=5",
-    "ts": 1798688896000,
-    "summary": "High school roundup/scores: Ayden Valentin nets 38 points, leads Dartmouth to victory Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Boston College Losing All-ACC Star to Transfer Portal - Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdko4QVZVdVRGYmVJb0RSamdSZWMzQTNSSVBFNDZCQ1ZTdllZNlRrTnFudXUzOWMzdXJMR2lrSUFXNUpEdTNoVzloOGtENWJMMDhhaTNWVWQ3Wkw3U3lxN3R1MGUwRVFGQTV1WjBfaFlIN1M3dTRBelNmdjQwWWRSUzJEaHBYdXgxd01IZlZwZU5IcnkxUTNpaFNRMnA?oc=5",
-    "ts": 1798730825000,
-    "summary": "Boston College Losing All-ACC Star to Transfer Portal Yahoo Sports",
+    "t": "Thousands still in the dark on New Year's Eve: See which towns are hardest hit - NBC Boston",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYVFRd0pDOEZVWFlxLXhIQkZIbTRxRDdkUVdjUEc2RG4xTjA3QXlMd0pDQmpWS1JzbFYxVk1HYnA1aFhxTkJ6ZXRoUE1Ndm43Y0FtZmVqUGZybUQ1VEkyTnZYdVRsU0s3aVJwc1Y0dEtLcGdMOXF6MzBrUDFlak9hSmU2TjZuS0pwTTBtaDVXelVMeG1IMkJhbUFnVDl2eFVhcWNOc05acE9UVTU3WUlyYXNaVWJaWEp0MkRtNUFiVdIBxwFBVV95cUxNQUhHcEJkeWJCSFhGVFBfb2FYc2dyeXlKQ3FwY2tpNHJUa09Xd2ZvZ1BLcUhqNzJLcExHWTdGNmk4QTR1VGg5X1dTZ0hIV1pLd2VGUnNRLTM0clVOakNWeFR6cF9zbjNyZEx0NVkwSEMtMGFTREV4ZVNoMmZFZ3NhTDhSMW9CVDBNSEhUNkNWb09ZeTZHU0xwSHNydTBkMk45MHVmaWgyVHBJMS1fbjlmNkc5bDRzcFFpVjRBSkROU1VuaTRTd1A0?oc=5",
+    "ts": 1798723178000,
+    "summary": "Thousands still in the dark on New Year's Eve: See which towns are hardest hit NBC Boston",
     "src": "Boston (Google News)",
     "lean": null
+   },
+   {
+    "t": "Celtics complete second perfect month in franchise history with win over Bulls - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk50QW45Sk1XQVduMnljblBRVTJUd2dYRGpDcm5xX2lyUzFMX0NnZ0cwQVJjZDl0REw5SERvbDRsSU9wdHZ2WlhqbnBsYWZ0TXBsVHNTak5kU3lsb093VWpYQU9UV3FWQ0NqTGpTOVdkZ2U2UTEtRjR0M3JVQUZlRVZsOFZHeHk5QW01dkQyRFlJWEl1ekI2REZDQXVUX3NIMS04d0RzRWpVa1Bla0dCT3hXemJ2cXYxLTBJ?oc=5",
+    "ts": 1798692912000,
+    "summary": "Celtics complete second perfect month in franchise history with win over Bulls Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
    },
    {
     "t": "Marty Walsh gave this Boston jazz club a shoutout in 2019. It’s finally open. - The Boston Globe",
@@ -1384,84 +1456,28 @@
     "lean": "L"
    },
    {
-    "t": "Patriots shut out again days after embarrassing loss to Jets - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnhHTE00aWEtUWF2SDFRUzdIUnNJSW5mVnpwSUpBUE5hVkJTb2p0UUY3UWRqajQ0VGhSRUIyZEVqS0ozWXQwWDZsSUx1eG9rYzZBZG10ZW1tVUJBMGYzdkRWbE9pODhHTjJqZ1ZZTU5ZZnlhWG9ZTlJLRzJmNlY3a2lrOE1GX3V4NkZpaHR1MUNYZWRYQUQ2WlhZSEo5cndnck9Z?oc=5",
-    "ts": 1798688092000,
-    "summary": "Patriots shut out again days after embarrassing loss to Jets Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Rooftop Fire Breaks Out At Harvard Medical School Research Building - Patch",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXpSUGpkVzB5c0xYdFJxZDdib3JTOGNTMUtxTzRva1NQeXhpWEJWcmc0TWE3Smd5NWhWbnVDTXZ0Tmdidlc3SlNNdHNEVmJwcEkyUF9jVHhfd0lQM2VOc3NFQWFtU0dnQkdsdF9nVjdTRlZWc1dxcDZWMEtzUzFoVXpRTzdpNXM2TUszTnZYeVhLdkQybDZRbkZWb2Q0blZFTGFwaWpn0gG7AUFVX3lxTE5sYTQ2TVF5UjNJNmpHbS14M0QyNTJYdWNEN2FfQk54Tmo3UzdsSTJxYWZVc3piSVlOQzhsR3A4XzNZU3pjaXBXeXo5TEVIaFlwWFJINUdXaFpGMGVIWlJDRS1YTnoxT19nNEpFemFrT2E3NDNGZGd0U1A3Y0ZYOWU1d2E5MUdDZXBIcTdLYVhvVHc3NWlzZkFVNm5wWUdReUpTR3JxbDNMd0NXNGs0aVZfWTlHS3BISXJ3Mkk?oc=5",
-    "ts": 1798726832000,
-    "summary": "Rooftop Fire Breaks Out At Harvard Medical School Research Building Patch",
+    "t": "boston bff trip - Atlas Obscura",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BVFVNVGNLVE9aTHQ1WUxjYnVrQVR6TjFxMVo3Qy1Vb3UzbEpROUhpajA1eVFubHFMU3BfRTdGMDNzbEdPbUNPc2E3UTFXZG1yVGptRTJzZmVaTzlnRVAxcmFTeWdvWjFQU3lockNmM1FLMENWOFh1YTVlS1I?oc=5",
+    "ts": 1798713391000,
+    "summary": "boston bff trip Atlas Obscura",
     "src": "Boston (Google News)",
     "lean": null
    },
    {
-    "t": "Gone but not forgotten: Notable sports deaths of 2026 - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpNkhjaHNqaXpWNVFyN0FkbXJZUEg2MldRd3d3LWdKNFJPRDNZdkVMQk9yblEtSWhFYW82REdZOHBhZnRSTDFLNDMzcTlDM21oY3ltZy01cG81YXRDekl1N0VRWnl1M3dkTEprd1dfMTk5X2c?oc=5",
-    "ts": 1798693200000,
-    "summary": "Gone but not forgotten: Notable sports deaths of 2026 The Boston Globe",
-    "src": "Boston Globe",
-    "lean": "L"
-   },
-   {
-    "t": "Man dead, woman rescued in four-alarm Jamaica Plain house fire - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORDFWSlliM2tpYWs0YTM5UE53SldlSVZvc1NUV1BoZ1pYbDZwUFBVRjF5SEdWYWZGbmhNYm9NS1liTlBROWtBb1ZZdHBsSTltOFhtNnB6YXVLcmNPaWs2UGVESEtDSi1DaExoNlVreDJld2Q1NlliNDBITVNHSWsxUGFHeFk2bDBHTUJDX0c0Qmw5T2hxWjJvLS1IazhTUDZGUk1LZg?oc=5",
-    "ts": 1798676574000,
-    "summary": "Man dead, woman rescued in four-alarm Jamaica Plain house fire Boston Herald",
+    "t": "High school roundup/scores: Ayden Valentin nets 38 points, leads Dartmouth to victory - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa2RmZGExNk5aQmJRa1ZPOHI0Q1ZEZGVlTE02R0s1aThxY0wzM1RfMlNvSGRZXy1ncWxMakI3c29xdy1jVEw0TGtoYXNRd3pQSmlqeW9GblZhZHRqNEpwS1VVQlZXSzN2SUFzWktxUmMzODlOS3hSeVA4WmdCenNzYklFVHZTNFl5ajVMeWZ3RUJ6RUI0QVktMlFITThCelZSaXdMVjRWUFZrZm83TE5KeWdTam1qUXg2REVSZlNMNFpLdw?oc=5",
+    "ts": 1798688896000,
+    "summary": "High school roundup/scores: Ayden Valentin nets 38 points, leads Dartmouth to victory Boston Herald",
     "src": "Boston Herald",
     "lean": "R"
    },
    {
-    "t": "Sales of new electric vehicles dropped in Massachusetts in 2026, but used EVs soared - WBUR",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzRYakN4RURpdXYyek5rQkdIaDByS3pfSEZod2xsUzVBRkRzN2g3cjQtUW5HZG02RmJVR19LdHcxNUhBTGYzQVdpTGJBZHlULWp6TDQ3UGo3TDY2Q3ZxTV9PRFFPZWJNMGF1ZGhFU0FwbWMzTjloRS1IbTc0WDhKOWZsNlVPdEdCaG9iUGs1U3pTZGctTGpva3g4SmdoNDZOWGc?oc=5",
-    "ts": 1798723747000,
-    "summary": "Sales of new electric vehicles dropped in Massachusetts in 2026, but used EVs soared WBUR",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "The Broncos are doing their best to not treat Sunday like a revenge game against the Patriots - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMElFLUZvS0ttZmJIbUhmN0E1eG9zNjNGWlFBVFZwQmg0SjZacXBLU2Q2TllqNzRpaHZ0Z203cXFkMER5bUFNRWk2RE9KLTFNWk1kVjVhNDB0X0VaSVpUWUZldE42eGNBSWk0OUNlV1dGWkV6WWl0REZFVUxqRFNHbURR?oc=5",
-    "ts": 1798693200000,
-    "summary": "The Broncos are doing their best to not treat Sunday like a revenge game against the Patriots The Boston Globe",
+    "t": "Imperfect effort enough for perfect December as Celtics take down Bulls for 13th straight win - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcHN4SXROdy1nTHZsb1ZXbHB5cm9vVFNnbjBZa0FPdXJhLTd2Y215WURrelFlRVA0ekJDS1Y0T2ZiRThTWTVjR3NDODFMVWtYVm1DdDY5OTF2NVp1MkNjejRzYjRMR0hHRWVOcTRmTU1UODEtSlhPYk1XLXhsUWVUaGRxaw?oc=5",
+    "ts": 1798694508000,
+    "summary": "Imperfect effort enough for perfect December as Celtics take down Bulls for 13th straight win The Boston Globe",
     "src": "Boston Globe",
     "lean": "L"
-   },
-   {
-    "t": "NYC gay bar apologizes for showing ‘Harry Potter’ after getting death threats - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0hSWlQyU0tDVkEzR0JSWFcybDRTcmpubk9SdXpYVmxXajNQbXZpUWIxVGJKc1k4N2hmM3MxNlBHdE5vd0RpbV9kclEtOTdqcmNhQjlwUHdqRmxIWm9WRkpTMl82U3J4RnZlMDRZa2Q4U1kyTHRMN0NUQ25NbFUyRzRyYklJODhYcE5EZFkwRE52ak5zUzlPeG1lWTBIaDA?oc=5",
-    "ts": 1798672180000,
-    "summary": "NYC gay bar apologizes for showing ‘Harry Potter’ after getting death threats Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Thousands still in the dark on New Year's Eve: See which towns are hardest hit - NBC Boston",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYVFRd0pDOEZVWFlxLXhIQkZIbTRxRDdkUVdjUEc2RG4xTjA3QXlMd0pDQmpWS1JzbFYxVk1HYnA1aFhxTkJ6ZXRoUE1Ndm43Y0FtZmVqUGZybUQ1VEkyTnZYdVRsU0s3aVJwc1Y0dEtLcGdMOXF6MzBrUDFlak9hSmU2TjZuS0pwTTBtaDVXelVMeG1IMkJhbUFnVDl2eFVhcWNOc05acE9UVTU3WUlyYXNaVWJaWEp0MkRtNUFiVdIBxwFBVV95cUxNQUhHcEJkeWJCSFhGVFBfb2FYc2dyeXlKQ3FwY2tpNHJUa09Xd2ZvZ1BLcUhqNzJLcExHWTdGNmk4QTR1VGg5X1dTZ0hIV1pLd2VGUnNRLTM0clVOakNWeFR6cF9zbjNyZEx0NVkwSEMtMGFTREV4ZVNoMmZFZ3NhTDhSMW9CVDBNSEhUNkNWb09ZeTZHU0xwSHNydTBkMk45MHVmaWgyVHBJMS1fbjlmNkc5bDRzcFFpVjRBSkROU1VuaTRTd1A0?oc=5",
-    "ts": 1798723178000,
-    "summary": "Thousands still in the dark on New Year's Eve: See which towns are hardest hit NBC Boston",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "Former Red Sox relief pitcher Bill Landis dead at 84 - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN2pueG1EZUE0SzU0OE9TUHc0VUxvRmZhMXM2eFg0M3Z6YmJ3MS1ZM0VpSklrNVZUOEJuYUEwS0tUNGYtWHlRMkRPdlltM0MtTDBfeF9uX0JSelBCWlNrVW12U3VXVXpmUjhGNTA3YWRJRVJhbi1tczBpMkgzYTRJYw?oc=5",
-    "ts": 1798687327000,
-    "summary": "Former Red Sox relief pitcher Bill Landis dead at 84 The Boston Globe",
-    "src": "Boston Globe",
-    "lean": "L"
-   },
-   {
-    "t": "Online games now top a third of Lottery sales - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaG5SdWhCUlpzMXBLSGpmTjNwNG55elFpRV9Lem1menFtZE1NWFhQaHU5bnhsaERjTEh2QUgxZ3NWYlRnZktTN0pPWXpfeGktbTdBVGVfRjJ6bGthTXlsUGR6MjNpb2tkUWp5Rm9aQ3hDelV5MmpXcHZUbGpvMHltZ3U3d1dGSWxJaS15Ri02Zw?oc=5",
-    "ts": 1798671696000,
-    "summary": "Online games now top a third of Lottery sales Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
    }
   ]
  }

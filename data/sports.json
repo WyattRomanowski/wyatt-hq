@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:24:51.625Z",
+ "updated": "2027-01-01T02:58:19.145Z",
  "leagues": {
   "nba": {
    "key": "nba",
@@ -407,27 +407,27 @@
      "id": "401910230",
      "date": "2026-12-31T21:00Z",
      "name": "DEN @ MIN",
-     "state": "in",
-     "detail": "Halftime",
-     "done": false,
+     "state": "post",
+     "detail": "Final",
+     "done": true,
      "teams": [
       {
        "home": true,
        "abbr": "MIN",
        "name": "Minnesota Timberwolves",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-       "score": "53",
+       "score": "114",
        "winner": false,
-       "record": "22-12"
+       "record": "22-13"
       },
       {
        "home": false,
        "abbr": "DEN",
        "name": "Denver Nuggets",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-       "score": "53",
-       "winner": false,
-       "record": "18-13"
+       "score": "123",
+       "winner": true,
+       "record": "19-13"
       }
      ]
     },
@@ -435,27 +435,27 @@
      "id": "401910231",
      "date": "2026-12-31T23:00Z",
      "name": "BKN @ SAC",
-     "state": "pre",
-     "detail": "12/31 - 6:00 PM EST",
-     "done": false,
+     "state": "post",
+     "detail": "Final",
+     "done": true,
      "teams": [
       {
        "home": true,
        "abbr": "SAC",
        "name": "Sacramento Kings",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-       "score": "0",
+       "score": "105",
        "winner": false,
-       "record": "4-27"
+       "record": "4-28"
       },
       {
        "home": false,
        "abbr": "BKN",
        "name": "Brooklyn Nets",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-       "score": "0",
-       "winner": false,
-       "record": "12-21"
+       "score": "129",
+       "winner": true,
+       "record": "13-21"
       }
      ]
     },
@@ -463,8 +463,8 @@
      "id": "401910232",
      "date": "2027-01-01T01:00Z",
      "name": "LAL @ NO",
-     "state": "pre",
-     "detail": "12/31 - 8:00 PM EST",
+     "state": "in",
+     "detail": "9:58 - 4th",
      "done": false,
      "teams": [
       {
@@ -472,7 +472,7 @@
        "abbr": "NO",
        "name": "New Orleans Pelicans",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-       "score": "0",
+       "score": "81",
        "winner": false,
        "record": "8-27"
       },
@@ -481,7 +481,7 @@
        "abbr": "LAL",
        "name": "Los Angeles Lakers",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-       "score": "0",
+       "score": "94",
        "winner": false,
        "record": "25-8"
       }
@@ -491,8 +491,8 @@
      "id": "401910233",
      "date": "2027-01-01T01:00Z",
      "name": "MIA @ OKC",
-     "state": "pre",
-     "detail": "12/31 - 8:00 PM EST",
+     "state": "in",
+     "detail": "End of 3rd",
      "done": false,
      "teams": [
       {
@@ -500,7 +500,7 @@
        "abbr": "OKC",
        "name": "Oklahoma City Thunder",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-       "score": "0",
+       "score": "86",
        "winner": false,
        "record": "19-14"
       },
@@ -509,7 +509,7 @@
        "abbr": "MIA",
        "name": "Miami Heat",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-       "score": "0",
+       "score": "87",
        "winner": false,
        "record": "20-13"
       }
@@ -519,8 +519,8 @@
      "id": "401910234",
      "date": "2027-01-01T02:00Z",
      "name": "NY @ PHX",
-     "state": "pre",
-     "detail": "12/31 - 9:00 PM EST",
+     "state": "in",
+     "detail": "5:49 - 2nd",
      "done": false,
      "teams": [
       {
@@ -528,7 +528,7 @@
        "abbr": "PHX",
        "name": "Phoenix Suns",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-       "score": "0",
+       "score": "50",
        "winner": false,
        "record": "17-16"
       },
@@ -537,7 +537,7 @@
        "abbr": "NY",
        "name": "New York Knicks",
        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-       "score": "0",
+       "score": "36",
        "winner": false,
        "record": "17-16"
       }
@@ -951,9 +951,9 @@
      "id": "401893039",
      "date": "2026-12-31T20:00Z",
      "name": "STL @ VGK",
-     "state": "in",
-     "detail": "8:46 - 3rd",
-     "done": false,
+     "state": "post",
+     "detail": "Final",
+     "done": true,
      "teams": [
       {
        "home": true,
@@ -962,16 +962,16 @@
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
        "score": "2",
        "winner": false,
-       "record": "21-9-11"
+       "record": "21-10-11"
       },
       {
        "home": false,
        "abbr": "STL",
        "name": "St. Louis Blues",
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
-       "score": "3",
-       "winner": false,
-       "record": "21-16-4"
+       "score": "4",
+       "winner": true,
+       "record": "22-16-4"
       }
      ]
     },
@@ -979,27 +979,27 @@
      "id": "401891812",
      "date": "2026-12-31T23:00Z",
      "name": "COL @ UTA",
-     "state": "pre",
-     "detail": "12/31 - 6:00 PM EST",
-     "done": false,
+     "state": "post",
+     "detail": "Final",
+     "done": true,
      "teams": [
       {
        "home": true,
        "abbr": "UTA",
        "name": "Utah Mammoth",
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
-       "score": "0",
-       "winner": false,
-       "record": "21-15-5"
+       "score": "2",
+       "winner": true,
+       "record": "22-15-5"
       },
       {
        "home": false,
        "abbr": "COL",
        "name": "Colorado Avalanche",
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
-       "score": "0",
+       "score": "1",
        "winner": false,
-       "record": "23-10-5"
+       "record": "23-11-5"
       }
      ]
     },
@@ -1007,8 +1007,8 @@
      "id": "401893040",
      "date": "2027-01-01T01:00Z",
      "name": "WPG @ CGY",
-     "state": "pre",
-     "detail": "12/31 - 8:00 PM EST",
+     "state": "in",
+     "detail": "End of 2nd",
      "done": false,
      "teams": [
       {
@@ -1016,7 +1016,7 @@
        "abbr": "CGY",
        "name": "Calgary Flames",
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
-       "score": "0",
+       "score": "3",
        "winner": false,
        "record": "16-20-4"
       },
@@ -1035,8 +1035,8 @@
      "id": "401893041",
      "date": "2027-01-01T02:00Z",
      "name": "NYR @ DAL",
-     "state": "pre",
-     "detail": "12/31 - 9:00 PM EST",
+     "state": "in",
+     "detail": "End of 1st",
      "done": false,
      "teams": [
       {
@@ -1044,7 +1044,7 @@
        "abbr": "DAL",
        "name": "Dallas Stars",
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
-       "score": "0",
+       "score": "1",
        "winner": false,
        "record": "22-13-3"
       },
@@ -1053,7 +1053,7 @@
        "abbr": "NYR",
        "name": "New York Rangers",
        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
-       "score": "0",
+       "score": "2",
        "winner": false,
        "record": "21-16-3"
       }
@@ -1271,8 +1271,8 @@
      "id": "401873156",
      "date": "2027-01-01T01:15Z",
      "name": "BAL @ CIN",
-     "state": "pre",
-     "detail": "12/31 - 8:15 PM EST",
+     "state": "in",
+     "detail": "14:54 - 3rd",
      "done": false,
      "teams": [
       {
@@ -1280,7 +1280,7 @@
        "abbr": "CIN",
        "name": "Cincinnati Bengals",
        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-       "score": "0",
+       "score": "17",
        "winner": false,
        "record": "10-5"
       },
@@ -1289,7 +1289,7 @@
        "abbr": "BAL",
        "name": "Baltimore Ravens",
        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
-       "score": "0",
+       "score": "17",
        "winner": false,
        "record": "5-9-1"
       }

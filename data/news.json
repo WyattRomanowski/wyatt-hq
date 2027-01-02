@@ -1,32 +1,48 @@
 {
- "updated": "2027-01-02T00:09:13.651Z",
+ "updated": "2027-01-02T05:58:08.125Z",
  "errors": [
   "The Guardian US: 403 https://www.theguardian.com/us-news/us-politics/rss"
  ],
  "sections": {
   "politics": [
    {
-    "t": "Live updates: Trump announces US-Israeli strikes against Iran",
-    "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
-    "ts": 1798846668000,
-    "summary": "The U.S. and Israel launched strikes against Iran on Friday, a resumption of major combat operations. Explosions were heard in the capital, Tehran, and across the Islamic republic. “This evening, the United States struck the Islamic Republi",
+    "t": "U.S. releases report on Iran's \"efforts to target US officials\"",
+    "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+    "ts": 1798869144000,
+    "summary": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the U.S",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Trump says there’s a ‘50-50, maybe 70-30’ chance Khamenei is dead",
+    "url": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/",
+    "ts": 1798862553000,
+    "summary": "President Trump said there is a 50-50 to 70-30 chance Iran's Supreme Leader Mojtaba Khamenei was killed in recent U.S. military strikes.",
+    "src": "NY Post",
+    "lean": "R"
+   },
+   {
+    "t": "Read: White House declassifies intelligence documents on Iran",
+    "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/",
+    "ts": 1798862115000,
+    "summary": "A White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launched a new wave of attacks against the Islamic Republic. Trump said in his post announcing the renewe",
     "src": "The Hill",
     "lean": "C"
    },
    {
-    "t": "Trump touts last year’s accomplishments in New Year’s Day message",
-    "url": "https://www.washingtonexaminer.com/news/4849867/trump-touts-last-years-accomplishments-in-new-years-day-message/",
-    "ts": 1798846502000,
-    "summary": "President Donald Trump, in a New Year’s Day message, touted his administration’s accomplishments from last year, including actions on foreign, energy, and immigration policy. “Incomes are at an all-time high. Poverty is at an all-time low, ",
+    "t": "Vance calls US troops best in the world in first comments since new strikes",
+    "url": "https://www.washingtonexaminer.com/news/white-house/4850005/vance-calls-us-troops-best-in-the-world-in-first-comments-since-new-strikes/",
+    "ts": 1798861552000,
+    "summary": "Vice President JD Vance hailed U.S. troops as the “best in the world” in his first comments since the United States and Israel renewed the intensive war against Iran. President Donald Trump was the first to announce the resumption of the in",
     "src": "Washington Examiner",
     "lean": "R"
    },
    {
-    "t": "Trump confirms US strikes on Iran, warns regime’s energy infrastructure could be ‘obliterated’",
-    "url": "https://nypost.com/2027/01/01/us-news/trump-confirms-us-strikes-on-iran-issues-threat-to-islamic-republic/",
-    "ts": 1798846461000,
-    "summary": "President Trump confirmed that the US launched a sweeping military attack against Iran on Friday.",
-    "src": "NY Post",
+    "t": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+    "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+    "ts": 1798860567000,
+    "summary": "Donald Trump says the Iran campaign is \"not finished by a long shot\" as the U.S. drops the MOAB, the \"mother of all bombs,\" in a dramatic escalation.",
+    "src": "Fox News",
     "lean": "R"
    },
    {
@@ -46,27 +62,11 @@
     "lean": "L"
    },
    {
-    "t": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
-    "url": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message",
-    "ts": 1798840597000,
-    "summary": "President Donald Trump touted Nicolás Maduro's capture and U.S. control of 65 billion barrels of Venezuelan oil in a New Year's video on Truth Social.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
     "t": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
     "ts": 1798840127000,
     "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
     "src": "BBC US",
-    "lean": "C"
-   },
-   {
-    "t": "U.S. intel officials reveal details about Cuba drone program",
-    "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
-    "ts": 1798825647000,
-    "summary": "Top U.S. intelligence officials said Cuba has been \"moving forward rapidly\" to develop its drone capabilities.",
-    "src": "CBS News",
     "lean": "C"
    },
    {
@@ -78,27 +78,43 @@
     "lean": "C"
    },
    {
-    "t": "Five Democratic governors call for checks on AI development in op-ed",
-    "url": "https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails/",
-    "ts": 1798846130000,
-    "summary": "Five Democratic governors are calling for stronger guardrails on AI, arguing states must step up if Washington doesn’t. Govs. Mikie Sherrill (N.J.), Josh Shapiro (Pa.), Matt Meyer (Del.), Abigail Spanberger (Va.) and Wes Moore (Md.) said in",
+    "t": "1/1: CBS Evening News",
+    "url": "https://www.cbsnews.com/video/010127-cbs-evening-news/",
+    "ts": 1798846200000,
+    "summary": "U.S., Israel launch new strikes on Iran; JetBlue flight's emergency landing in Florida.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Senior US official dodges questions about fate of Iran’s ‘probably gay’ supreme leader after strikes",
+    "url": "https://nypost.com/2027/01/01/us-news/senior-us-official-dodges-questions-about-iran-leader-mojtaba-khameneis-fate/",
+    "ts": 1798856092000,
+    "summary": "\"Nothing to announce,\" the official said when pressed about Khamenei's fate during a call with reporters.",
+    "src": "NY Post",
+    "lean": "R"
+   },
+   {
+    "t": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
+    "url": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/",
+    "ts": 1798861914000,
+    "summary": "Democratic Sen. John Fetterman (Pa.) broke with his party to support the Trump administration’s latest strikes against Iran on Friday. Fetterman has repeatedly joined his Republican colleagues in the Senate to block Democrat-led war powers ",
     "src": "The Hill",
     "lean": "C"
    },
    {
-    "t": "Trump renews strikes on Iran",
-    "url": "https://www.washingtonexaminer.com/news/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/",
-    "ts": 1798845183000,
-    "summary": "Trump hits Iran again as explosions rock Tehran, Mashhad and Isfahan, shattering the stalemate—follow the latest updates now.",
+    "t": "‘Mother of All Bombs’ used on Iran for first time in new year strikes",
+    "url": "https://www.washingtonexaminer.com/policy/defense/4849940/us-mother-of-all-bombs-moab-iran-first-time/",
+    "ts": 1798858582000,
+    "summary": "US drops MOAB on Iran's Farsi Island as Epic Fury resumes, blasting IRGC threats in Hormuz—watch the strike that shook the Gulf.",
     "src": "Washington Examiner",
     "lean": "R"
    },
    {
-    "t": "Iran issues vehement threat to US as Trump renews strikes: ‘Unprecedented global economic crisis’",
-    "url": "https://nypost.com/2027/01/01/us-news/iran-issues-vehement-threat-to-us-as-trump-renews-strikes/",
-    "ts": 1798845563000,
-    "summary": "Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, warned that Tehran would unleash a new level of offensive power “unlike anything it has experienced before.”",
-    "src": "NY Post",
+    "t": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
+    "url": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+    "ts": 1798853192000,
+    "summary": "Intelligence on Iran's chemical weapons push and IRGC orders to weaponize agents drove Donald Trump's renewed strikes, officials say, with no end date set.",
+    "src": "Fox News",
     "lean": "R"
    },
    {
@@ -118,27 +134,11 @@
     "lean": "L"
    },
    {
-    "t": "Will DC's crime turnaround hit a socialist wall when the new mayor takes office?",
-    "url": "https://www.foxnews.com/politics/dc-crime-turnaround-hit-socialist-wall-new-mayor-takes-office",
-    "ts": 1798837225000,
-    "summary": "Janeese Lewis George takes over Washington, D.C., as Muriel Bowser warns her \"conspiracy of good intentions\" could unravel the city's crime decline.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
     "t": "Truck explosion in New York City injures eight people",
     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
     "ts": 1798835919000,
     "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
     "src": "BBC US",
-    "lean": "C"
-   },
-   {
-    "t": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-    "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
-    "ts": 1798811968000,
-    "summary": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
-    "src": "CBS News",
     "lean": "C"
    },
    {
@@ -150,27 +150,43 @@
     "lean": "C"
    },
    {
-    "t": "US resumes major attacks against Iran",
-    "url": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/",
-    "ts": 1798845973000,
-    "summary": "The United States resumed major combat operations against Iran on Friday, with explosions reported across the country, including in the capital Tehran. The salvo is the first in what will be continued U.S.-Isreali strikes against Iran, acco",
+    "t": "U.S. intel officials reveal details about Cuba drone program",
+    "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
+    "ts": 1798825647000,
+    "summary": "Top U.S. intelligence officials said Cuba has been \"moving forward rapidly\" to develop its drone capabilities.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "US drops ‘Mother of All Bombs’ on Iran for first time during fresh airstrikes",
+    "url": "https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/",
+    "ts": 1798855745000,
+    "summary": "The US military deployed the so-called \"Mother of All Bombs\" against Iran Friday night, marking a significant escalation in the 10-month-old war, according to CNN.",
+    "src": "NY Post",
+    "lean": "R"
+   },
+   {
+    "t": "Live updates: Trump will address US strikes against Iran in morning briefing",
+    "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
+    "ts": 1798861144000,
+    "summary": "The U.S. and Israel launched strikes against Iran on Friday, a resumption of major combat operations. Explosions were heard in the capital, Tehran, and across the Islamic republic. “This evening, the United States struck the Islamic Republi",
     "src": "The Hill",
     "lean": "C"
    },
    {
-    "t": "Beijing teases retaliatory measures after Trump bans Chinese cars in US",
-    "url": "https://www.washingtonexaminer.com/news/business/4849852/beijing-teases-retaliatory-measures-after-trump-bans-chinese-cars-in-us/",
-    "ts": 1798841334000,
-    "summary": "The White House on Friday attracted censure from China for barring cars made in the country from the United States, as Beijing threatened retaliatory measures “in due course.” Earlier this week, President Donald Trump signed into law legisl",
+    "t": "US prepares for possible second round of Cuba strikes: Report",
+    "url": "https://www.washingtonexaminer.com/policy/defense/4849915/us-prepares-second-round-cuba-strikes/",
+    "ts": 1798858471000,
+    "summary": "The White House is preparing for a second strike on Cuba and has begun moving offensive military weaponry into place, according to a report. U.S. officials said that President Donald Trump is still open to diplomacy with Cuba and hasn’t rul",
     "src": "Washington Examiner",
     "lean": "R"
    },
    {
-    "t": "Trump gets Iran strikes in under the wire as Democrats try to rein in his war powers",
-    "url": "https://nypost.com/2027/01/01/us-news/trump-gets-iran-strikes-in-under-the-wire-as-democrats-try-to-rein-in-his-war-powers/",
-    "ts": 1798844189000,
-    "summary": "Incoming House Speaker Hakeem Jeffries (D-NY) has pledged to hold a vote on ending the 10-month-old conflict within his first 100 hours wielding the gavel.",
-    "src": "NY Post",
+    "t": "Democrats furious, promise swift response after Trump renews Iran strikes",
+    "url": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+    "ts": 1798849388000,
+    "summary": "Donald Trump's new strikes on Iran sparked fury from Democrats, with Hakeem Jeffries vowing binding legislation to end the war early next week.",
+    "src": "Fox News",
     "lean": "R"
    },
    {
@@ -190,27 +206,11 @@
     "lean": "L"
    },
    {
-    "t": "Top 5 Capitol Hill immigration blowups of 2026: From Republican infighting to sanctuary city clashes",
-    "url": "https://www.foxnews.com/politics/top-5-capitol-hill-immigration-blowups-2026-republican-infighting-sanctuary-city-clashes",
-    "ts": 1798819223000,
-    "summary": "Markwayne Mullin and Rand Paul clashed at his DHS confirmation hearing, as Paul questioned the Oklahoma senator's fitness to lead over 250,000 employees.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
     "t": "Board advances four of Trump's controversial DC renovation projects",
     "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
     "ts": 1798815737000,
     "summary": "Many Washingtonians had opposed the projects in the nation's capital and sued to halt construction.",
     "src": "BBC US",
-    "lean": "C"
-   },
-   {
-    "t": "California high court rejects Newsom's request on death row commutations",
-    "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
-    "ts": 1798775441000,
-    "summary": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January.",
-    "src": "CBS News",
     "lean": "C"
    },
    {
@@ -222,27 +222,43 @@
     "lean": "C"
    },
    {
-    "t": "Mamdani: Preliminary findings show NYC explosion was accidental",
-    "url": "https://thehill.com/homenews/state-watch/6312118-manhattan-truck-explosion-accidental-findings-mamdani/",
-    "ts": 1798844656000,
-    "summary": "A truck explosion that injured eight people in Manhattan on Friday morning appears to have been accidental, according to preliminary findings shared by New York City Mayor Zohran Mamdani (D). In an afternoon social media post, Mamdani said ",
+    "t": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+    "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+    "ts": 1798811968000,
+    "summary": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Trump confirms US strikes on Iran, warns regime’s energy infrastructure could be ‘obliterated’",
+    "url": "https://nypost.com/2027/01/01/us-news/trump-confirms-us-strikes-on-iran-issues-threat-to-islamic-republic/",
+    "ts": 1798846461000,
+    "summary": "President Trump confirmed that the US launched a sweeping military attack against Iran on Friday.",
+    "src": "NY Post",
+    "lean": "R"
+   },
+   {
+    "t": "US military drops ‘Mother of All Bombs’ for first time against Iran",
+    "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/",
+    "ts": 1798860002000,
+    "summary": "The U.S. military dropped the so-called “Mother of All Bombs” — the U.S.’s largest non-nuclear bomb — on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC), the U.S. Central Command (Centcom) said late Friday. This is th",
     "src": "The Hill",
     "lean": "C"
    },
    {
-    "t": "Rose Bowl postponed as severe storms hit Southern California",
-    "url": "https://www.washingtonexaminer.com/sports/4849824/rose-bowl-postponed-severe-storms-southern-california-college-football-playoff/",
-    "ts": 1798835064000,
-    "summary": "Officials announced on Friday that the Rose Bowl would be postponed for the first time in the game’s more than 100-year history, citing the severe storms hammering Southern California. Friday’s matchup, the College Football Playoff quarterf",
+    "t": "Ro Khanna pledges to ‘introduce articles of impeachment’ against Trump over Iran and Cuba",
+    "url": "https://www.washingtonexaminer.com/news/house/4849917/ro-khanna-articles-of-impeachment-trump-iran-cuba/",
+    "ts": 1798857554000,
+    "summary": "Ro Khanna vows impeachment after Trump reignites strikes on Iran and Cuba, escalating a war-powers showdown. Track the fight now.",
     "src": "Washington Examiner",
     "lean": "R"
    },
    {
-    "t": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
-    "url": "https://nypost.com/2027/01/01/world-news/trump-orders-new-strikes-on-iran-escalating-war-after-10-months-of-fighting/",
-    "ts": 1798842875000,
-    "summary": "Khamenei's father, the former Supreme Leader Ali Khamenei, was killed in the opening moments of the war last February.",
-    "src": "NY Post",
+    "t": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
+    "url": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message",
+    "ts": 1798840597000,
+    "summary": "President Donald Trump touted Nicolás Maduro's capture and U.S. control of 65 billion barrels of Venezuelan oil in a New Year's video on Truth Social.",
+    "src": "Fox News",
     "lean": "R"
    },
    {
@@ -262,27 +278,11 @@
     "lean": "L"
    },
    {
-    "t": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
-    "url": "https://www.foxnews.com/politics/asra-nomani-why-anti-american-network-bans-saying-cuba-fundraising-efforts",
-    "ts": 1798810675000,
-    "summary": "The National Network on Cuba and its allies tell donors \"do not mention Cuba\" on Venmo or GoFundMe as they raise $100,000 for a caravan of aid.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
     "t": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
     "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
     "ts": 1798811313000,
     "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
     "src": "BBC US",
-    "lean": "C"
-   },
-   {
-    "t": "Justice Department investigating former WilmerHale attorney for allegedly spying for China",
-    "url": "https://www.cbsnews.com/video/justice-department-investigating-former-wilmerhale-attorney-allegedly-spying-china/",
-    "ts": 1798764727000,
-    "summary": "The Department of Justice is investigating a former attorney at a prominent U.S. law firm, WilmerHale, who allegedly used her position to spy for China, specifically targeting U.S. diplomats. Nicole Sganga has the details.",
-    "src": "CBS News",
     "lean": "C"
    },
    {
@@ -296,20 +296,20 @@
   ],
   "business": [
    {
-    "t": "One city will try a new way to catch wages up to housing costs",
-    "url": "https://www.businessinsider.com/santa-fe-new-mexico-affordability-housing-costs-minimum-wage-2027-1",
-    "ts": 1798838695000,
-    "summary": "Next year's living wage increase in Santa Fe, New Mexico, will be based on both inflation and another measure focused on housing costs.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-    "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-    "ts": 1798835400000,
-    "summary": "“After we married, we both started saving for retirement.”",
+    "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+    "ts": 1798856760000,
+    "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
     "src": "MarketWatch",
     "lean": "C"
+   },
+   {
+    "t": "US and Israel carry out fresh strikes against Iranian commanders, missile sites, and air defenses",
+    "url": "https://www.businessinsider.com/us-and-israel-strike-iranian-commanders-missile-sites-air-defenses-2027-1",
+    "ts": 1798850270000,
+    "summary": "The strikes aimed to curb Iran's pursuit of a nuclear weapon, President Donald Trump said on Friday evening.",
+    "src": "Business Insider",
+    "lean": "L"
    },
    {
     "t": "Billions spent, zero track laid: California high-speed rail project’s disastrous 2026",
@@ -328,20 +328,20 @@
     "lean": "C"
    },
    {
-    "t": "After visiting all 50 states and hundreds of US cities, there are only 5 cities that I'd choose to live in",
-    "url": "https://www.businessinsider.com/cities-i-would-live-in-after-visiting-all-50-states-2027-1",
-    "ts": 1798830181000,
-    "summary": "After traveling to all 50 states and over 400 cities, there are five cities I'd want to choose to live in if I could, from Los Angeles to New Orleans.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-    "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-    "ts": 1798826640000,
-    "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+    "t": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+    "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+    "ts": 1798835400000,
+    "summary": "“After we married, we both started saving for retirement.”",
     "src": "MarketWatch",
     "lean": "C"
+   },
+   {
+    "t": "One city will try a new way to catch wages up to housing costs",
+    "url": "https://www.businessinsider.com/santa-fe-new-mexico-affordability-housing-costs-minimum-wage-2027-1",
+    "ts": 1798838695000,
+    "summary": "Next year's living wage increase in Santa Fe, New Mexico, will be based on both inflation and another measure focused on housing costs.",
+    "src": "Business Insider",
+    "lean": "L"
    },
    {
     "t": "New Year's Day 2027: What's open and closed among major retailers, grocery stores and restaurants",
@@ -360,20 +360,20 @@
     "lean": "C"
    },
    {
-    "t": "I went on a girls' trip to Mexico with my mom and her friends. I got to see a different side of her.",
-    "url": "https://www.businessinsider.com/girls-trip-mexico-mother-daughter-female-friendship-2027-1",
-    "ts": 1798826281000,
-    "summary": "A girls' trip to Cancún gave me a new appreciation for my mom, her friendships, and the importance of making time to play as adults.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-    "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "ts": 1798826400000,
-    "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+    "t": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+    "ts": 1798826640000,
+    "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
     "src": "MarketWatch",
     "lean": "C"
+   },
+   {
+    "t": "After visiting all 50 states and hundreds of US cities, there are only 5 cities that I'd choose to live in",
+    "url": "https://www.businessinsider.com/cities-i-would-live-in-after-visiting-all-50-states-2027-1",
+    "ts": 1798830181000,
+    "summary": "After traveling to all 50 states and over 400 cities, there are five cities I'd want to choose to live in if I could, from Los Angeles to New Orleans.",
+    "src": "Business Insider",
+    "lean": "L"
    },
    {
     "t": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
@@ -392,20 +392,20 @@
     "lean": "C"
    },
    {
-    "t": "How to prepare for peak hiring season from a professional résumé writer — and one big trick to avoid",
-    "url": "https://www.businessinsider.com/resume-advice-what-to-include-job-searching-2027-1",
-    "ts": 1798822558000,
-    "summary": "In a competitive job search, a career strategist explains why outcome-focused résumés matter.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "ts": 1798825500000,
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+    "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "ts": 1798826400000,
+    "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
     "src": "MarketWatch",
     "lean": "C"
+   },
+   {
+    "t": "I went on a girls' trip to Mexico with my mom and her friends. I got to see a different side of her.",
+    "url": "https://www.businessinsider.com/girls-trip-mexico-mother-daughter-female-friendship-2027-1",
+    "ts": 1798826281000,
+    "summary": "A girls' trip to Cancún gave me a new appreciation for my mom, her friendships, and the importance of making time to play as adults.",
+    "src": "Business Insider",
+    "lean": "L"
    },
    {
     "t": "FCC approves Starcloud’s 88,000 satellite constellation for orbital data centers",
@@ -424,20 +424,20 @@
     "lean": "C"
    },
    {
-    "t": "8 new state laws aimed at keeping work and life more human in 2027",
-    "url": "https://www.businessinsider.com/new-state-laws-mandate-companies-disclose-ai-layoffs-human-service-2027-1",
-    "ts": 1798820335000,
-    "summary": "New laws going into effect this year are geared towards slowing AI's takeover of everyday work and life.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-    "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "ts": 1798824120000,
-    "summary": "“This is a luxury problem, I know.”",
+    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "ts": 1798825500000,
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
     "src": "MarketWatch",
     "lean": "C"
+   },
+   {
+    "t": "How to prepare for peak hiring season from a professional résumé writer — and one big trick to avoid",
+    "url": "https://www.businessinsider.com/resume-advice-what-to-include-job-searching-2027-1",
+    "ts": 1798822558000,
+    "summary": "In a competitive job search, a career strategist explains why outcome-focused résumés matter.",
+    "src": "Business Insider",
+    "lean": "L"
    },
    {
     "t": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
@@ -456,20 +456,20 @@
     "lean": "C"
    },
    {
-    "t": "I lost my job as a Boston news anchor at 28. I'm now a content creator making $4,000 per Instagram reel on average.",
-    "url": "https://www.businessinsider.com/leaving-tv-news-content-creator-brand-partnerships-income-2027-1",
-    "ts": 1798819861000,
-    "summary": "After losing her news anchor job, Alaina Pinto worked at a spray tan salon while building her career as a travel content creator.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-    "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-    "ts": 1798823700000,
-    "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+    "t": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+    "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "ts": 1798824120000,
+    "summary": "“This is a luxury problem, I know.”",
     "src": "MarketWatch",
     "lean": "C"
+   },
+   {
+    "t": "8 new state laws aimed at keeping work and life more human in 2027",
+    "url": "https://www.businessinsider.com/new-state-laws-mandate-companies-disclose-ai-layoffs-human-service-2027-1",
+    "ts": 1798820335000,
+    "summary": "New laws going into effect this year are geared towards slowing AI's takeover of everyday work and life.",
+    "src": "Business Insider",
+    "lean": "L"
    },
    {
     "t": "US intelligence agencies warn AI breakthroughs pose urgent risk to public key cryptography",
@@ -488,20 +488,20 @@
     "lean": "C"
    },
    {
-    "t": "How every Avenger in the Marvel Cinematic Universe compares to their comic-book counterpart",
-    "url": "https://www.businessinsider.com/what-mcu-heroes-avengers-look-like-movies-comics-2021-7",
-    "ts": 1798816801000,
-    "summary": "The Marvel Cinematic Universe has been going strong since \"Iron Man\" in 2008, but Marvel heroes have been around since as early as 1939.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "ts": 1798822800000,
-    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "t": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+    "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+    "ts": 1798823700000,
+    "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
     "src": "MarketWatch",
     "lean": "C"
+   },
+   {
+    "t": "I lost my job as a Boston news anchor at 28. I'm now a content creator making $4,000 per Instagram reel on average.",
+    "url": "https://www.businessinsider.com/leaving-tv-news-content-creator-brand-partnerships-income-2027-1",
+    "ts": 1798819861000,
+    "summary": "After losing her news anchor job, Alaina Pinto worked at a spray tan salon while building her career as a travel content creator.",
+    "src": "Business Insider",
+    "lean": "L"
    },
    {
     "t": "Gucci parent Kering slides as CEO apologizes for ‘cows’ remark: report",
@@ -520,20 +520,20 @@
     "lean": "C"
    },
    {
-    "t": "Vercel’s CEO sparks SpaceX speculation with 4 words and an emoji",
-    "url": "https://www.businessinsider.com/vercel-ceo-spacex-acquisition-speculation-takeoff-emoji-2027-1",
-    "ts": 1798814992000,
-    "summary": "A short post from Vercel's CEO sparked a flurry of speculation on social media about its future and relationship with SpaceX.",
-    "src": "Business Insider",
-    "lean": "L"
-   },
-   {
-    "t": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-    "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "ts": 1798819260000,
-    "summary": "“We’re both married, and over the decades we’ve raised children.”",
+    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "ts": 1798822800000,
+    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
     "src": "MarketWatch",
     "lean": "C"
+   },
+   {
+    "t": "How every Avenger in the Marvel Cinematic Universe compares to their comic-book counterpart",
+    "url": "https://www.businessinsider.com/what-mcu-heroes-avengers-look-like-movies-comics-2021-7",
+    "ts": 1798816801000,
+    "summary": "The Marvel Cinematic Universe has been going strong since \"Iron Man\" in 2008, but Marvel heroes have been around since as early as 1939.",
+    "src": "Business Insider",
+    "lean": "L"
    },
    {
     "t": "Snapchat parent agrees to pay up to $500M, add youth safety controls in multistate settlement",
@@ -554,18 +554,18 @@
   ],
   "finance": [
    {
-    "t": "MSFT Stock Price | Microsoft Corp. Stock Quote (U.S.: Nasdaq) - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tQjl5OFl1M2pCQ21mY3d0aWJzYkZsMVNCaE5DN3BEUmlXdG53YUstc1FrdExwMTMybXFFNzJxN21CU05xcVdkbkxocE1XUmlFY3BXUGFxQzE5NGZR?oc=5",
-    "ts": 1798838052000,
-    "summary": "MSFT Stock Price | Microsoft Corp. Stock Quote (U.S.: Nasdaq) MarketWatch",
+    "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+    "ts": 1798856760000,
+    "summary": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "The Best Growth Stocks to Buy in 2027 With $1,000 - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkU0QlRVLVgtYVk4MV9HMHg1SjIwOVZvNGN2bW5iOU8yN0xyY3huYjVnYTBIWDlPNXRpN2V6d0dsa2ktMUVJQlVBbGtTdENwTDJmbmo5bjlMWlp1UkNiUHc2cHpHUXhmcGU3azg3YlNpVjZpcFdfZXZzaklUYjNJRldNdFZ3c18tNjN1dTJkaWtXTS01N21z?oc=5",
-    "ts": 1798829402000,
-    "summary": "The Best Growth Stocks to Buy in 2027 With $1,000 Yahoo Finance",
+    "t": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb3MyUkF3M1ptbmx5WVpDXzZlcVU0LWNFZEJXd0hKUlpaQWtPbHRzcTVDRnlZSnNqUGZtbGZJLV83SDFZQURJV09BQkl4MVFIWkZnWmF1Z3BVajRNajNkc1llM0VNX0pZNURvbjhSUVNfenI2RjEzTmFtdWk4LVRSTk9Wb21IOExSa2xob1otaUVkSU5Nc1pIMUdnV0p4S19oVHUtaVRha2tLLUhOS2ZfX0tMMmxHUGZ4bEUwY2hkUUVnRXJPNGp6d2lsdktFY0hXWHowRU01a3NzZ2VxZ05RZ0lNLWpJMFY5NWw0RlJESQ?oc=5",
+    "ts": 1798855080000,
+    "summary": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -578,18 +578,18 @@
     "lean": "C"
    },
    {
-    "t": "MU Stock Price | Micron Technology Inc. Stock Quote (U.S.: Nasdaq) - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vX2xEV29lbDh4MU1TSWxlek1qTWFRb3FSZHh4X1ZVbDhQYkVacXllcTRUR3gzV2thQXdQTGtpSWxjVU1WZHJMaHh0MVVGUmgwU0U5RldmdkVpQQ?oc=5",
-    "ts": 1798835521000,
-    "summary": "MU Stock Price | Micron Technology Inc. Stock Quote (U.S.: Nasdaq) MarketWatch",
+    "t": "8KG31 | Conway Propane (OPIS) Feb 2031 Overview - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zNll0S3ZKcVVUeE42VjdHS3NDVWduUEhCSnphdHE5NVctQnplb3gxTWxFYXR6ZGxETktydk1zSHRucExFdnhmWFU1WTZRa2xsMWRlQklFYTFMcXk5RlFv?oc=5",
+    "ts": 1798842788000,
+    "summary": "8KG31 | Conway Propane (OPIS) Feb 2031 Overview MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "3 Quantum Computing Stocks That Could Help Make You a Fortune - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZkVLcXU2c2Q1b1pRLWhiWWFjeDF2MXU4X3YzaFg5Y2NJTmVSSk1uN2dhb0lvbjc5a3ZCc0pLRmxER3AzY0NjMUktTF9EdHhPR2ZwMWd1Nk9Vd1Jjdm44azBUTVE1UjlMZDNpWkhsUm5ocHR1c0VFVHlNeEZMNHpTVHBIdmQyTE1VbWpsSWtZV3VhZGczQkFsSmdxaGtodw?oc=5",
-    "ts": 1798824002000,
-    "summary": "3 Quantum Computing Stocks That Could Help Make You a Fortune Yahoo Finance",
+    "t": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027 - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFNwWko0RVJTYmZ4X2loQWdaWHdNVmRVdlRVUkc5N3NOV0JfcllWSExqcHJxdEhpVW0zQkFGLU1nUDJVV1RXaC1zYTZxcHQ3MFNKYWlRNE5VTUgzeGJFeEJxZHJrS2NuR3pTRzBBbHdPTkU2ODJKT25MUFdLb2tvYnlJTEQxSmxieTVaYkF2SDhZSnpmckpmWmtvSnFrbGEtbmhhcHhn?oc=5",
+    "ts": 1798843982000,
+    "summary": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027 Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -604,16 +604,16 @@
    {
     "t": "MarketWatch: Stock Market News - Financial News - MarketWatch",
     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
-    "ts": 1798833865000,
+    "ts": 1798833868000,
     "summary": "MarketWatch: Stock Market News - Financial News MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVd5Q182aUtONXpuQmZubUJSR1BmRlROa0QtRzFHS1R3U282WEFCOThiRWlnYUc2OVFHbUVIRWJqbHhoTkt5Rm81XzlqN2lDdXV4Y3Z6WFJGYWp6Sy1DSkxmUzBJZU02NHpYNjMwekszR2k4eUFjTWlBV1VwRTlvOWxNZ1VOVjNmSXNoSmVaYk5xV1dxYzc5ZVNTQzE?oc=5",
-    "ts": 1798817754000,
-    "summary": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML Yahoo Finance",
+    "t": "Gucci owner threw out 157,000 luxury items in 2025. Here's why. - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRG50d1lmWXY1TC1VRzZjazhZaVY0X1NvLXI4MUVvdU12YUYyd3Rnc1A0RDNzeGRrRmVpT2hXUTZRcmhRZ2hEcGQxSDFMT2haSHppTThGNUpvd3JVQ2Qxb3ZiTEtUcURGOE4tQUE2aTRqNzB3S3k4MDB1dmRFRTQ0Q0JzUEVBdnFzQlV5SFl0LVR3SkJHdmlDOA?oc=5",
+    "ts": 1798832683000,
+    "summary": "Gucci owner threw out 157,000 luxury items in 2025. Here's why. Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -634,10 +634,10 @@
     "lean": "C"
    },
    {
-    "t": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0plRmFpZzlPLTlFUDlaQmVJa003VnZlZkg1U0QxVElrZzdiYW52algyQnRFNG5rMS1oOGdPTEhoampmV2IzVkpxczBxZVFMMFRuMWYwaDhKOVI3LUxOUUd6M1o2bzBZTkc3TGJKM1BDTWQ1bUZaSHZUTnhJZ2ZpZV85T05lS1RPQ1c0R0VGaGQtWXRuZ0E?oc=5",
-    "ts": 1798813277000,
-    "summary": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake Yahoo Finance",
+    "t": "Age Pension trap 'that rarely stacks up' for Aussie retirees - Yahoo Finance Australia",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSHdnaGtoM2RUMW9OaW9NWFM0djZONmlINk1hc2hSeVAzWDFTMnNvR21xNHlrZENhenhBWXNUam50dzYtblZ4S21SNXJ0VThmQjRpaWoyT2FValg4R2VqcUg5Zk1vZmkweHdnQ1NVMVhMaXJFMXNUcTNwMG9WekRfMFprSzJjMEg0Mi1mOWV4UGRCRWQ1d2pqRHN0T09rRG9TZGR4V0hPTlpQbDBIVXBHNzB5RFJmZ2FVa3FlcmxhWXVYS0duMlFMaTd3RTFIWmZfUC1JVQ?oc=5",
+    "ts": 1798826400000,
+    "summary": "Age Pension trap 'that rarely stacks up' for Aussie retirees Yahoo Finance Australia",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -658,10 +658,10 @@
     "lean": "C"
    },
    {
-    "t": "Housing market outlook: Why 2027 will look a lot like 2026 - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm8wM2N2OVh2VmtlWEhFTjF0N3p0U3U2ZUxDTDZzdy1kcGQ4TFNmc3BCVE5WRndST1ZpVFlkYnBtd2oybEpHaUk0M05SVmdFR2tCemMxa2lnUmo2cDVZTDNLNDIwd0VrX2VDeTMzLURXSXppbDI0Wndfa1RkVUZWckpBcHF3WDdUNHhLSEVVM0JxU3hiTmRQbGhBOV9fOXktdW9KcTdnYVRMWTBjTHhTczVFcFA?oc=5",
-    "ts": 1798808400000,
-    "summary": "Housing market outlook: Why 2027 will look a lot like 2026 Yahoo Finance",
+    "t": "3 Quantum Computing Stocks That Could Help Make You a Fortune - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZkVLcXU2c2Q1b1pRLWhiWWFjeDF2MXU4X3YzaFg5Y2NJTmVSSk1uN2dhb0lvbjc5a3ZCc0pLRmxER3AzY0NjMUktTF9EdHhPR2ZwMWd1Nk9Vd1Jjdm44azBUTVE1UjlMZDNpWkhsUm5ocHR1c0VFVHlNeEZMNHpTVHBIdmQyTE1VbWpsSWtZV3VhZGczQkFsSmdxaGtodw?oc=5",
+    "ts": 1798824002000,
+    "summary": "3 Quantum Computing Stocks That Could Help Make You a Fortune Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -674,18 +674,18 @@
     "lean": "C"
    },
    {
-    "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa29sbGEwNUJwaFJzcEFKV3ZHMU4yaHhwdVpOWnRsTTFBVkpHTnBEaWFuUk5rSTk5aGNCV3lkTmkzb1NMRkk5NjZDOVBJbWw4b01WY2ZseXh5aFVWYUVmb1V0UU45NTNQdUJuTU0xek1xQ3VwMThQc3BnTW50UGlzWXJadm1TcDd3SlFRZlcyZExyNm5lNFJXdDE2QXFvRkpEeGczY2luYktFTTA0UUZGNUlVTnBXc3ZnSU9lbFltQTZtRDFTUjZUMWpDQnBVSnpha0V2WWo4dG5scjNLRUZmLWtsR0YxM1E?oc=5",
-    "ts": 1798819200000,
-    "summary": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? MarketWatch",
+    "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWV9XTDFMNlE0WW5YMElWYXlBbXVlQVZkWjJUeGJ2RlF0T19ic0s0MkZTZC1XS0ZWM0FWUk9nTE9pZFFPR0VWR1VqaTZCUHByaUhOVDM4Zl9TU2w3V1g4VUhWQXBRd2pmNDZwUGpPWXdCVzl6TTlVeUR6TnkyR00zaDI1MVh0YmVValZWQjh5MWVHQy1rTDBiNnRiRkF0RDNKQUxyNGZiSlZUVmZrU0RqaUp3U21ZUndWdmc?oc=5",
+    "ts": 1798818300000,
+    "summary": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "‘I Talked When I Should Have Walked,’ Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year Since 1996, and Greg Abel’s Berkshire Holds the Same 400 Million Shares - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHJad1lJZk5zdGhOSDNtb1ZqZEhGWW0xQjJEQkVKc1RXTFpJTU5DVHd2a2FtSzU0Y3RCd2w2RFFnUUg3eUp3ekx5NWFHWUlZQmlQUmUyT1NGMXRCU21VT0JpcFY2QWhFZmFtcklYTnh4amZ3VW0yU1FfMndIWUZWN21RWFFIRF9RU0hFelZXMEJHNG9xV1N3N1ZmcjR0bWlK?oc=5",
-    "ts": 1798800180000,
-    "summary": "‘I Talked When I Should Have Walked,’ Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year Since 1996, and Greg Abel’s Berkshire Holds the Same 400 Million Shares Yahoo Finance",
+    "t": "AI fueled San Francisco real estate’s 2026 comeback — and its biggest fights - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3hGWGlGdWFmc2hvbW8wNkhhZGdVd256LXRkZ0dlamZ3S1VhX3lHdXRXVmY4R3pYWUNzd3RVcF9jN1hGSTNmMm1zNW5GVnA5T29WN2pmRnVpRHE1SmxHZzY4b0YyN3hCSlVHZ2F3aTFWMkpOYnB1U0FBb3FjaS1pTzBiQWNoN2NwMWNDcEtta29qeU14?oc=5",
+    "ts": 1798822800000,
+    "summary": "AI fueled San Francisco real estate’s 2026 comeback — and its biggest fights Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -698,18 +698,18 @@
     "lean": "C"
    },
    {
-    "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWV9XTDFMNlE0WW5YMElWYXlBbXVlQVZkWjJUeGJ2RlF0T19ic0s0MkZTZC1XS0ZWM0FWUk9nTE9pZFFPR0VWR1VqaTZCUHByaUhOVDM4Zl9TU2w3V1g4VUhWQXBRd2pmNDZwUGpPWXdCVzl6TTlVeUR6TnkyR00zaDI1MVh0YmVValZWQjh5MWVHQy1rTDBiNnRiRkF0RDNKQUxyNGZiSlZUVmZrU0RqaUp3U21ZUndWdmc?oc=5",
-    "ts": 1798818300000,
-    "summary": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? MarketWatch",
+    "t": "My financial planner is targeting a 12% return in my 60s. Is that realistic? - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWxIWFhVR0lZOG1mc3dLTmNjMkVLZF9LZFdXUnc2RWVBYzZyaXExS1dhcXduQzIzbHpHUHY2dXlDcG9UUDktUC1qazc3M1FJTkh0dk1MQ1FsaUR2aFRvem16NERPQ1A1NTM0VkVtUF9zSzgxdWhMSnVUNVBiejJRcVUwSDc5ZDRiTHlEQWdvV3NGS2N5UTNxMkxRUmhjY20xTXZIYzdvOTRCWjlYZWtGRnpCdGtuUTA?oc=5",
+    "ts": 1798817700000,
+    "summary": "My financial planner is targeting a 12% return in my 60s. Is that realistic? MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60% - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWkVaYUtPYkJ3SVBiQUt4TXFweGEzUHc4SVA5RkMxRV9RR2FlZFNyNVJzem1JZ2pkNU52QUkwWDl0eEp0eDktQU1DTF9zOEJVZFlERXFDd2lMYkNDY1Y0a3pjTTNEQno4MW9mekJBWE01VGRYSlhlRGp5dEktNXBJc0Y5TE8yM24zdGhZRzZxZVN0QUxuMFJzajlqMUdTeVpYc3NWdGZXMjlOUQ?oc=5",
-    "ts": 1798798622000,
-    "summary": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60% Yahoo Finance",
+    "t": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmtjeHpad2RaRVdUS0o4M1ctclFUUzM0bF9JbmVZcVhiVWp1WHM0Z01BOE1VVjllVW81RVZkT0VVUkhFTXFuZm5wVXduekctdDZ1aXRLZlJ5WUNpTzlFMkp1eW80R24xYzRrVUc3czZILVNCVmpHS0U2dTJSUzM4T1czbjdaNktwem9MaFJTOW9PQnF4WE5yU2ltWVE4Nlhp?oc=5",
+    "ts": 1798820403000,
+    "summary": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -722,18 +722,18 @@
     "lean": "C"
    },
    {
-    "t": "My financial planner is targeting a 12% return in my 60s. Is that realistic? - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWxIWFhVR0lZOG1mc3dLTmNjMkVLZF9LZFdXUnc2RWVBYzZyaXExS1dhcXduQzIzbHpHUHY2dXlDcG9UUDktUC1qazc3M1FJTkh0dk1MQ1FsaUR2aFRvem16NERPQ1A1NTM0VkVtUF9zSzgxdWhMSnVUNVBiejJRcVUwSDc5ZDRiTHlEQWdvV3NGS2N5UTNxMkxRUmhjY20xTXZIYzdvOTRCWjlYZWtGRnpCdGtuUTA?oc=5",
-    "ts": 1798817700000,
-    "summary": "My financial planner is targeting a 12% return in my 60s. Is that realistic? MarketWatch",
+    "t": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do? - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbktpNFR4bDZoUGVaNGZDSHFXX1RtR0M4OFhtemZGNk45OVNuT3gyOXJhVUsxWFJ1V254aVJGUHplYlFMTzZoVW9Kc1pOZlRUbUlaNFJTODJQWXFPclFqVEJUT084UTVSd2I0d0xDZnB3c25YZ2poYzVHNFNuOW1sYVQxSmJRaXpPMjNhcmJuOFhQZHRvYTVQNmhmU3ltcDRrQXVKV2Z4Z0VsQ2ZCS2dXcFV0blBDQWVKY05xRDNKbC1fR3VtQmt6TG9NQkQta1p3?oc=5",
+    "ts": 1798817520000,
+    "summary": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do? MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Trump signs 15-year US ban on Chinese cars as Beijing puts GM on notice - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNDFocDd5S1FWS1VEcnpscV9OMml0TXRUUGlyM1h6WDAtejlFZk1kN3ZmamQwOFhTT0hXd2drVTl0Wm9wQXlta0Z4VnV6REp2UjlXY1VtQmlva1VENGM0V1hiTG1iNmFmQ1VoN3U3aG9NOUh4RGV0V1huR0RrQ2dTZjloWWo3Y2xIVWE4V1h4aw?oc=5",
-    "ts": 1798775460000,
-    "summary": "Trump signs 15-year US ban on Chinese cars as Beijing puts GM on notice Yahoo Finance",
+    "t": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
+    "ts": 1798814234000,
+    "summary": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -746,18 +746,18 @@
     "lean": "C"
    },
    {
-    "t": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do? - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbktpNFR4bDZoUGVaNGZDSHFXX1RtR0M4OFhtemZGNk45OVNuT3gyOXJhVUsxWFJ1V254aVJGUHplYlFMTzZoVW9Kc1pOZlRUbUlaNFJTODJQWXFPclFqVEJUT084UTVSd2I0d0xDZnB3c25YZ2poYzVHNFNuOW1sYVQxSmJRaXpPMjNhcmJuOFhQZHRvYTVQNmhmU3ltcDRrQXVKV2Z4Z0VsQ2ZCS2dXcFV0blBDQWVKY05xRDNKbC1fR3VtQmt6TG9NQkQta1p3?oc=5",
-    "ts": 1798817520000,
-    "summary": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do? MarketWatch",
+    "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027. - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbDY3SnBoUzVlYjdfWXlyaG5VYzZueU1HZFJJN2sxU0dnT0xhekZJbVA5UlFKVFdkYURRT0ppS3VMaXJkOXBrUWM3OVFSaHQ4Z09rbUgyTDlmbDdHSGJUVGtDX2E4N0NMd29mQ3NpRzdsS1RHSUpTLUptbUZNekRZZm9ERU9rV1JsZEtpN0QtbWw3Qy1pYlBnbTA4UnlLcmN3YmFId0sxX1RyX1RFT282cFh6STI0RTVXdTdaZEd4SUR6MXMweTZxeTJBcElRNjlNdk1maTBVSGJpWjdHWE5UMkpjZ2FZY2c1VVBsbEZ5YXA4WWdueEt0aTY2TmpIMS0wZ00wTjZWMVU?oc=5",
+    "ts": 1798815060000,
+    "summary": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027. MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "New $1 coin unveiled for 2027: 'I absolutely love this' - Yahoo Finance Australia",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbkpoeWRscjI1VTRNWnVXaGlDVVdhNnVvZmxnQmxIcTlBejhmM2pVamktdTJ6RmlwQVphMUw3RzNBb3BlRUd3bmFaNTNwODRRSjFaTVk2cDRmUnhFSzA0QkFxd3FhMm0yYnhGNzBiN0YyV3dRY3dBeTR1cHI2eHpBLWhVdm0ybWQzZjI1QUdlbjFqTVhGSjA3d1htWkVwZThhZmtxUzdTVm5UT01hUVRIcEREeG9Wc25xaUxHQksxRUF5UFpDakNSLUFsdTBhdw?oc=5",
-    "ts": 1798772340000,
-    "summary": "New $1 coin unveiled for 2027: 'I absolutely love this' Yahoo Finance Australia",
+    "t": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0plRmFpZzlPLTlFUDlaQmVJa003VnZlZkg1U0QxVElrZzdiYW52algyQnRFNG5rMS1oOGdPTEhoampmV2IzVkpxczBxZVFMMFRuMWYwaDhKOVI3LUxOUUd6M1o2bzBZTkc3TGJKM1BDTWQ1bUZaSHZUTnhJZ2ZpZV85T05lS1RPQ1c0R0VGaGQtWXRuZ0E?oc=5",
+    "ts": 1798813277000,
+    "summary": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -770,18 +770,18 @@
     "lean": "C"
    },
    {
-    "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027. - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbDY3SnBoUzVlYjdfWXlyaG5VYzZueU1HZFJJN2sxU0dnT0xhekZJbVA5UlFKVFdkYURRT0ppS3VMaXJkOXBrUWM3OVFSaHQ4Z09rbUgyTDlmbDdHSGJUVGtDX2E4N0NMd29mQ3NpRzdsS1RHSUpTLUptbUZNekRZZm9ERU9rV1JsZEtpN0QtbWw3Qy1pYlBnbTA4UnlLcmN3YmFId0sxX1RyX1RFT282cFh6STI0RTVXdTdaZEd4SUR6MXMweTZxeTJBcElRNjlNdk1maTBVSGJpWjdHWE5UMkpjZ2FZY2c1VVBsbEZ5YXA4WWdueEt0aTY2TmpIMS0wZ00wTjZWMVU?oc=5",
-    "ts": 1798815060000,
-    "summary": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027. MarketWatch",
+    "t": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better. - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcFlZSHBaSXh6aDI0N0dvWWJvVXJlTlFBVVRwWEEzcTF3aGJwWWJiQkJ2SHNiZWFjSjRlc0w5X1lTYUg3T2s1MXRuU1NOVXFVckhmOTFreVRCVTJpb3J0UnBqaGhsTnpUZWNkTi1xZHVvQnBFcFdzUWlZOURoSnVEblh0ZldsSy01YnFmd2ZqYy16WVBWWWp2aTBFY3BpRU94M3pzYVlma3FyYXItMmRfSHA0V01EOVNuU2xGNWNxRllZWkdNZXE3NjdlMXE1c1E?oc=5",
+    "ts": 1798814880000,
+    "summary": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better. MarketWatch",
     "src": "MarketWatch (GN)",
     "lean": "C"
    },
    {
-    "t": "Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says SpaceX’s Service Is Going to Have ‘Enormous Scale’ - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZWFLWFRsM2NselJKbDVWRnBYUUhLOElIVi1MSUxZN3pzcGlDenNrNERJc2FZZW5YVTU1LU1PZ3RJVGJfOC1TbHNjR2h2bldkSXFlU1pQMHVlZ19EV0NyQUhaT25FeDVra1gtWDdxTm93cmtMQUVDTDFDNTZDclRvY2s5Ti0wQWxRdkZIMHVobXQzYjRvMVE?oc=5",
-    "ts": 1798767493000,
-    "summary": "Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says SpaceX’s Service Is Going to Have ‘Enormous Scale’ Yahoo Finance",
+    "t": "Housing market outlook: Why 2027 will look a lot like 2026 - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm8wM2N2OVh2VmtlWEhFTjF0N3p0U3U2ZUxDTDZzdy1kcGQ4TFNmc3BCVE5WRndST1ZpVFlkYnBtd2oybEpHaUk0M05SVmdFR2tCemMxa2lnUmo2cDVZTDNLNDIwd0VrX2VDeTMzLURXSXppbDI0Wndfa1RkVUZWckpBcHF3WDdUNHhLSEVVM0JxU3hiTmRQbGhBOV9fOXktdW9KcTdnYVRMWTBjTHhTczVFcFA?oc=5",
+    "ts": 1798808400000,
+    "summary": "Housing market outlook: Why 2027 will look a lot like 2026 Yahoo Finance",
     "src": "Yahoo Finance (GN)",
     "lean": "C"
    },
@@ -796,20 +796,204 @@
   ],
   "trending": [
    {
-    "t": "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
-    "url": "https://www.cbsnews.com/news/lake-superior-state-university-banished-words-2027/",
-    "ts": 1798848502000,
-    "summary": "Oxford picked \"slopaganda\" and Dictionary.com picked \"maxxing\" as 2026's words of the year. Lake Superior State University's 51st Banished Words List takes both out, along with \"low-key,\" \"hits different\" and \"of course.\"",
+    "t": "U.S. releases report on Iran's \"efforts to target US officials\"",
+    "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+    "ts": 1798869144000,
+    "summary": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the U.S",
     "src": "CBS News",
     "lean": "C"
    },
    {
-    "t": "US and Israel launch renewed airstrikes against Iran: Live updates - CNN",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5",
-    "ts": 1798847340000,
-    "summary": "US and Israel launch renewed airstrikes against Iran: Live updates CNN Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes The New York Times Iranian state media reports explosions in Tehran and other cities as US-Ira",
+    "t": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+    "url": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+    "ts": 1798867649000,
+    "summary": "The opener of the latest series has attracted positive reviews from critics.",
+    "src": "BBC",
+    "lean": "C"
+   },
+   {
+    "t": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+    "ts": 1798863823000,
+    "summary": "US, Israel launch airstrikes against Iran in major escalation of conflict Reuters Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War The New York Times New US-Israeli attacks target Iran’s top leaders and suspected c",
     "src": "Google News",
     "lean": null
+   },
+   {
+    "t": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+    "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+    "ts": 1798863373000,
+    "summary": "Saeed Jalili, Iran's former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+    "ts": 1798868487000,
+    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "We're hearing sirens and seeing flares: BBC reporter in Jerusalem",
+    "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798866061000,
+    "summary": "Iran has vowed a response to US-Israel strikes and air raid sirens have been heard across Israel.",
+    "src": "BBC",
+    "lean": "C"
+   },
+   {
+    "t": "A box truck explosion in New York City injures eight people - The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDE5bExFdWZfczFpeWVHaEJuaDZjQ1RUY3FGOE9ja3hvaDhBM0ZMMmVDQ3ZkM3ZYWDQzVWc3UURwV0RTWS1OQzZPYm92OTlxLXZMVGJmcXR5SEtwdnFnMFNHdnhyd0Q2bmZXTEFNV2pSNmVDVnN3N2cyWDdOYkRzUWNrM05XNVlIcnNDRWFSZEIxUGJER0l5bmdMb0lsQUJLdi1EczB6WXZqQQ?oc=5",
+    "ts": 1798858400000,
+    "summary": "A box truck explosion in New York City injures eight people The Washington Post East Village box truck explosion injures 8 on East 10th Street ABC7 New York Box Truck Explosion in NYC Leaves 8 Injured The New York Times Manhattan box truck ",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+    "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+    "ts": 1798860567000,
+    "summary": "Donald Trump says the Iran campaign is \"not finished by a long shot\" as the U.S. drops the MOAB, the \"mother of all bombs,\" in a dramatic escalation.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
+    "url": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/",
+    "ts": 1798866219000,
+    "summary": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "What we know about US and Israel's latest strikes on Iran",
+    "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "ts": 1798860648000,
+    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "src": "BBC",
+    "lean": "C"
+   },
+   {
+    "t": "Democrats face choice on how hard to fight Iran war - Politico",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR1NvMmdyQ3JDRVJnbGJzT3p1RVl0WlJzRllyOU54X3ItQklCNnNzMGFzTGNKbFc5WjFFYVNSaEg4R3ZSQkVvLU96SjlWWkhURjFOMDBhdHlwYVZGOThlSWZRMlQtcm1qSHlnaUpCejRmYkVlMGF1Wktxb2ltMk9SOFFCSTgyMjg?oc=5",
+    "ts": 1798855680000,
+    "summary": "Democrats face choice on how hard to fight Iran war Politico Massive Strikes and an Unclear End Game The New York Times Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days CNN Democrats preparing w",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+    "url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+    "ts": 1798858856000,
+    "summary": "Iran fired missiles and drones at U.S. and Israeli targets across the Middle East under Operation Fath al-Mubin, triggering sirens in Israel and Kuwait.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Massive storm ramps up in Southern California",
+    "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+    "ts": 1798862495000,
+    "summary": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798860533000,
+    "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    "src": "BBC",
+    "lean": "C"
+   },
+   {
+    "t": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor - The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnBUTU5RU0RJM3NUN2ZFNi1kMTMxVFN5VExqX2tSSGZJRnFYaVRlamgwck1JVHphelptcjhTY3paZUIwQVdmdFpYSXpFaEUtc0VrUVlBMTN0MlJ5anlISWd5djNPM05BcThlekw4TllsLXZUbVpYOVd5d2lfOHBXRFBjTzdvN2tSa2FYbE81SHBTY2RBUnlLMnVNaVAzZkdLbUlYMQ?oc=5",
+    "ts": 1798849320000,
+    "summary": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor The Guardian ‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor CNN Brendan Dassey, Who Was Featured in ‘M",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+    "url": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+    "ts": 1798858488000,
+    "summary": "Communist groups pivoted from \"HANDS OFF CUBA!\" to \"HANDS OFF IRAN!\" just nine minutes after Donald Trump announced new U.S. strikes on Iran.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+    "url": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
+    "ts": 1798858303000,
+    "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "Storm Eric brings snow and ice for parts of the UK",
+    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+    "ts": 1798860488000,
+    "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+    "src": "BBC",
+    "lean": "C"
+   },
+   {
+    "t": "Federal panel rushes to approve projects in Trump's Washington makeover - PBS",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2R5a0FFR2hxWUVOLU9pTGNnRU9yaEFKRndzY1F3dmM0UElOcXJDWHdKdUduSVFfd2VTbHk0bXRPdWpTakpnT1plaE9rdWRJT1NOTVVHZTFVRmllYzVTekp4N3FjT25RS1RKbThVVTdkTDRkSlowOE1vd0hickxiVGtRTEs2VWVmanRtdW95SmU5Z3FEQ2V1ekNaenA1UXk1OWNLU0xCSQ?oc=5",
+    "ts": 1798846212000,
+    "summary": "Federal panel rushes to approve projects in Trump's Washington makeover PBS Planning Board Approves Trump Golf Course and Advances Other Prized Projects The New York Times Panel approves Trump’s Washington DC park renovation despite widespr",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
+    "url": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+    "ts": 1798853192000,
+    "summary": "Intelligence on Iran's chemical weapons push and IRGC orders to weaponize agents drove Donald Trump's renewed strikes, officials say, with no end date set.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Lawmakers react to U.S. and Israel's new strikes on Iran",
+    "url": "https://www.cbsnews.com/video/lawmakers-react-to-us-and-israels-new-strikes-on-iran/",
+    "ts": 1798858112000,
+    "summary": "Democratic lawmakers responded critically after President Trump announced that the U.S. launched a new wave of strikes against Iran with Israel on the first day of the new year. Retired Navy Vice Admiral Robert Murrett joins CBS News to dis",
+    "src": "CBS News",
+    "lean": "C"
+   },
+   {
+    "t": "How Pepsi lost its fizz in the soda wars",
+    "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+    "ts": 1798852072000,
+    "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+    "src": "BBC",
+    "lean": "C"
+   },
+   {
+    "t": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene - AP News",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5",
+    "ts": 1798844760000,
+    "summary": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene AP News A tour of the Cuban military base attacked by Trump suggests US had little to fear The Guardian Home security footage captures US str",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+    "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+    "ts": 1798852300000,
+    "summary": "Operation True Alliance opened with a reported strike targeting Mojtaba Khamenei in Mashhad as explosions rang out and his fate stayed unknown.",
+    "src": "Fox News",
+    "lean": "R"
+   },
+   {
+    "t": "Man charged in NYC truck explosion that injured 8, sources say",
+    "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+    "ts": 1798855053000,
+    "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
+    "src": "CBS News",
+    "lean": "C"
    },
    {
     "t": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -820,28 +1004,28 @@
     "lean": "C"
    },
    {
-    "t": "Kristaps Porzingis fires back after Mike Dunleavy Jr criticizes his absence from Warriors this season",
-    "url": "https://www.foxnews.com/outkick-sports/kristaps-porzingis-fires-back-mike-dunleavy-jr-criticizes-absence-warriors-season",
-    "ts": 1798846164000,
-    "summary": "Warriors GM Mike Dunleavy Jr. ripped Kristaps Porzingis for never playing, calling it a low-brow move as Porzingis cites health and retirement.",
+    "t": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 - AP News",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+    "ts": 1798841280000,
+    "summary": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News Israeli strikes in Gaza kill at least 20 Palestinians The Guardian 20 Palestinians said killed by IDF strikes in Gaza, including at least two children The",
+    "src": "Google News",
+    "lean": null
+   },
+   {
+    "t": "Georgia didn’t even need to be perfect to crush BYU’s playoff dreams, and that should terrify everyone left",
+    "url": "https://www.foxnews.com/outkick-sports/georgia-didnt-even-need-perfect-crush-byus-playoff-dreams-should-terrify-everyone-left",
+    "ts": 1798850323000,
+    "summary": "The Georgia Bulldogs overcame turnovers and a Gunner Stockton interception to smother BYU in Atlanta, with Kirby Smart's team now eyeing a Miami semifinal.",
     "src": "Fox News",
     "lean": "R"
    },
    {
-    "t": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
-    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-    "ts": 1798848466000,
-    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+    "t": "Checking in on the doctor who adopted a little heart patient, then found homes for his siblings",
+    "url": "https://www.cbsnews.com/video/checking-in-on-the-doctor-who-adopted-a-little-heart-patient-then-found-homes-for-his-siblings/",
+    "ts": 1798854937000,
+    "summary": "Anesthesiologist Amy Beethe and her husband adopted a little boy who showed up alone for a major heart procedure. Nine months later, the boy and his five siblings are all in loving homes. Steve Hartman has an update on this heartwarming sto",
     "src": "CBS News",
     "lean": "C"
-   },
-   {
-    "t": "Trump officials say China, possibly Russia are helping Cuba with drones - NBC News",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUZ5Z0Z6X0xfaWI1RnY0cjRSQU1ndGZLeS1jNk00cjJZQ0ZRQ3k1OTR1RkZ1LWlnXzZLRTFJNG9PU0VGMmY1NW1rWmRnMEdaU2pib0VDZEs2bzBQQXlFT3FyN2hsNjZRa2Q1UE9zMDVJaHRTLWdFQ3ZNM0hqS1lwR01uYVJhOWhPME90SlAyT1BFaFU1ZkdORTBQTkpwZ25WUkxKRmdsUzlmSmxFangxaGZPVmlPbkM4bEJ5Unl3?oc=5",
-    "ts": 1798839661000,
-    "summary": "Trump officials say China, possibly Russia are helping Cuba with drones NBC News Read what intelligence agencies told Congress about Cuba after U.S. strikes PBS Cuba has been increasing drone development, U.S. spy agencies assert The Seattl",
-    "src": "Google News",
-    "lean": null
    },
    {
     "t": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
@@ -852,207 +1036,55 @@
     "lean": "C"
    },
    {
-    "t": "Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings",
-    "url": "https://www.foxnews.com/travel/decayed-relic-washes-up-beach-sparking-bomb-squad-rush-fresh-warnings",
-    "ts": 1798845628000,
-    "summary": "Prompting an HM Coastguard call to explosive ordnance disposal specialists, a suspected historic shell washed up on an unusual spot, Southend Beach in Essex.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "Massive storm ramps up in Southern California",
-    "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
-    "ts": 1798848111000,
-    "summary": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
-    "ts": 1798837628000,
-    "summary": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens Reuters LA, San Diego face highest-level flood risk during relentless storm The Weather Channel See How Much Rain Has Fallen Across California This Week The",
+    "t": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YREhraWRfVHhKaG43bEVFZC1UbVlGT3E5WkpDQjM2UmJGaEZ6dVhjOVRuM20yd0xSTm4ydm5sc1ZWdVhnQlhPYVlGczA0UE8weXZESl9HQnNWalhsdDkxbWJkV1VGd0hfeUQ3dXhCNkZkOFNNMVBfMlRpcFdHSDQ?oc=5",
+    "ts": 1798840440000,
+    "summary": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years CBS News Opinion | Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them? The New York Times Trump signs law banning Chinese cars from US fo",
     "src": "Google News",
     "lean": null
    },
    {
-    "t": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-    "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798840079000,
-    "summary": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
-    "src": "BBC",
-    "lean": "C"
-   },
-   {
-    "t": "Frankie Valli's brother says he knew legend was 'failing' in one of their final conversations together",
-    "url": "https://www.foxnews.com/entertainment/frankie-vallis-brother-says-he-knew-legend-failing-one-final-conversations-together",
-    "ts": 1798845471000,
-    "summary": "Bobby Valli reveals his heartbreaking final conversation with brother Frankie Valli, telling the Four Seasons legend he loved him before his death at 92.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
-    "url": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/",
-    "ts": 1798848008000,
-    "summary": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "\"Making a Murderer\" subject Brendan Dassey gets life prison sentence commuted by Wisconsin governor - CBS News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLURxc096YWR4ZFhfTHoxcWtRRDBOamFaa3I4blRyaXNjVVh2SGxkbWlueWlOeXFPUmFBdkZ4WjJTMGtsaklBdGxHaVNNRzQxY3NXellKNy1zcXA0UjNjVjVxSHR1eGJXZW96UEJoLURRVnFIbmczYzBxZHpySXdOQzRGYlB3Wjc4VzkxQjh1ZW1ZU0M2cTJ3?oc=5",
-    "ts": 1798837592000,
-    "summary": "\"Making a Murderer\" subject Brendan Dassey gets life prison sentence commuted by Wisconsin governor CBS News ‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor CNN Sentence Commuted for Inmate Fro",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Nigel Farage marries long-term partner Laure Ferrari",
-    "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798832010000,
-    "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
-    "src": "BBC",
-    "lean": "C"
-   },
-   {
-    "t": "Lions linebacker Jack Campbell delivers positive update on neck injury that left teammates in tears",
-    "url": "https://www.foxnews.com/outkick-sports/lions-linebacker-jack-campbell-delivers-positive-update-neck-injury-left-teammates-tears",
-    "ts": 1798845360000,
-    "summary": "Detroit Lions linebacker Jack Campbell says he has full movement and mobility in all extremities two months after a neck injury left him on a stretcher.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "Rose Bowl Game postponed to Saturday amid Southern California storm",
-    "url": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
-    "ts": 1798846140000,
-    "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran - Axios",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA?oc=5",
-    "ts": 1798836368000,
-    "summary": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran Axios Trump expected to meet with senior officials to discuss next steps as he says Iran is ‘misbehaving’ CNN Trump’s Advisers Were Divided Over Renewed Attack WSJ Tr",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Storm Eric brings snow and ice for parts of the UK",
-    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798831881000,
-    "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-    "src": "BBC",
-    "lean": "C"
-   },
-   {
-    "t": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
-    "url": "https://www.foxnews.com/entertainment/landman-star-michelle-randolph-welcomes-new-year-new-bikini-photo",
-    "ts": 1798844580000,
-    "summary": "Michelle Randolph rang in the New Year with an Instagram bikini photo, showing toned abs ahead of \"Landman\" season three premiere on Paramount +.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "From Fiona the hippo to Punch the monkey: Remembering the animals of 2026",
-    "url": "https://www.cbsnews.com/video/from-fiona-the-hippo-to-punch-the-monkey-remembering-the-animals-of-2026/",
-    "ts": 1798845112000,
-    "summary": "From Fiona, the hippo known for surviving her premature birth, to the viral Japanese macaque Punch, we lost some beloved animals in 2026. CBS News' Juliette Goodrich remembers them and others who are still with us.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "California Supreme Court rejects Newsom’s plans to empty death row - The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUxTQ25EbngyM0FCOTFRdFQwNmtVd0JzNEMzMHRNdWhwdDNEb0lmSUlPVklTZU5GSG1NVXFYMG8yd2Y5WlVsSEJwZ2JIUlNxQ3pVN2RMeTBzLW13ZWRUSHQ3Rm9lNDhzS0VSTTg4LV9rRTJRR0Qwcld2RkhqR1dkMTdhWUN4SzVscWFKMW1tWDVXY19IS2xlUFRwekZXa2E2d1RKZmRKY0Zsc1lMbEdZbGpR?oc=5",
-    "ts": 1798836291000,
-    "summary": "California Supreme Court rejects Newsom’s plans to empty death row The Washington Post California supreme court blocks Newsom’s mass commutations for death row inmates The Guardian After California Supreme Court denial, Gavin Newsom renews ",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Cuba says drones targeted in US strikes were for 'defensive' use",
-    "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-    "ts": 1798827482000,
-    "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-    "src": "BBC",
-    "lean": "C"
-   },
-   {
-    "t": "Giants claim Carson Wentz off waivers, adding another ex-Vikings QB after JJ McCarthy's thumb injury",
-    "url": "https://www.foxnews.com/outkick-sports/giants-claim-carson-wentz-waivers-adding-another-ex-vikings-qb-jj-mccarthy-thumb-injury",
-    "ts": 1798844548000,
-    "summary": "Carson Wentz joined the New York Giants off waivers after J.J. McCarthy's fractured thumb, as Jameis Winston gets another shot to chase the NFC East title.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "These new laws took effect on January 1. Here's what they do.",
-    "url": "https://www.cbsnews.com/video/these-new-laws-took-effect-on-january-1/",
-    "ts": 1798843334000,
-    "summary": "CBS News' Errol Barnett breaks down some of the more than 1,400 new laws that took effect on Friday, Jan. 1, 2027.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "Truck explosion in New York City injures eight people - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxY294dmdYZlRjaEhLb0ppdXFOSFdCVEYzVmEydWR4TWV5SmdkaUFiZ2h2Sm8zRmRmVEF5SVpRcGVpQVNYUExUNDlESmk1dWRYZjR4ZExidEZidzg?oc=5",
-    "ts": 1798835919000,
-    "summary": "Truck explosion in New York City injures eight people BBC Box Truck Explosion in NYC Leaves 8 Injured The New York Times 8 Injured After Truck Explodes in N.Y.C. on New Year’s Day as Officials Share Likely Cause People.com Multiple people i",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-    "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-    "ts": 1798825070000,
-    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-    "src": "BBC",
-    "lean": "C"
-   },
-   {
-    "t": "Tom Brady pledges to make ultra rare Fernando Mendoza card the most valuable of all-time",
-    "url": "https://www.foxnews.com/outkick-sports/tom-brady-pledges-make-ultra-rare-fernando-mendoza-card-most-valuable-all-time",
-    "ts": 1798844404000,
-    "summary": "GOAT Tom Brady shared a rare 1/1 Topps NOW autographed Fernando Mendoza card, the first the rookie signed after going first overall in the 2026 Draft.",
-    "src": "Fox News",
-    "lean": "R"
-   },
-   {
-    "t": "Watch: Extreme weather events of 2026",
-    "url": "https://www.cbsnews.com/video/extreme-weather-events-of-2026/",
-    "ts": 1798842611000,
-    "summary": "CBS meteorologist Jessica Burch recaps the more than $20 billion weather disasters the U.S. faced in 2026 and previews what is in the forecast for 2027.",
-    "src": "CBS News",
-    "lean": "C"
-   },
-   {
-    "t": "China threatens countermeasures after Trump signs car import ban - The Hill",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmlrX19wZlZhaC1KQWttRkF0X2pPcm1DdVV2cnF1UnVsVU5vWXdUMkRwU0hrYUxyWjJuSXNvWE9xZm1SbzdBNEwzWTRUVllVTkpmSHNueTdWdGllSEgwQXNnenloWGc2Y0tvaVpFWjMxRUZGRDkwdWJYNVNpR0IzNnhB0gGHAUFVX3lxTE0tQ0Y5dXZILU9CUzVFUHVWcEoxQWY5aGc2NW92SksyYjROTHZVS0FGNnBkN3FkZ19KTFBhQlR5RzhKTkgwM2VhbVdncHYzb2dyNmg0aUxZUERSMkFxYUxYaG1DYTliSUJwVWdYcWE1QldtZ1NhZEpTNEZzMmFPWnRMaUpGV2t3cw?oc=5",
-    "ts": 1798834080000,
-    "summary": "China threatens countermeasures after Trump signs car import ban The Hill Opinion | They’re Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them? The New York Times China vows to retaliate after U.S. bans Chinese cars for at least 1",
-    "src": "Google News",
-    "lean": null
-   },
-   {
-    "t": "Inside the Havana shipyard targeted by US strikes",
-    "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-    "ts": 1798823558000,
-    "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-    "src": "BBC",
-    "lean": "C"
-   },
-   {
-    "t": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
-    "url": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
-    "ts": 1798844390000,
-    "summary": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
+    "t": "Democrats furious, promise swift response after Trump renews Iran strikes",
+    "url": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+    "ts": 1798849388000,
+    "summary": "Donald Trump's new strikes on Iran sparked fury from Democrats, with Hakeem Jeffries vowing binding legislation to end the war early next week.",
     "src": "Fox News",
     "lean": "R"
    }
   ],
   "staffing": [
+   {
+    "t": "- Staffing Industry Analysts",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY2FpR0dtRFJXYWRwaWhLc3k3OUozUEJPQl93WFRrVVIxNEpCU1E2Rm50MUV4bEh0UVNodGwtVmlYYl90N1BfSG1xdlEzM2VPOS1Jc25WUktub01MdTRIWVB5Sm9DdFJxWl9qU1JZTzhETWN6YUpfZzBrWGd3RlRrNDVxWWJBaUxiZHd6S3ktN0M2MzNaRzJHSnQ3WmlPTnhBOUZ4N01hSQ?oc=5",
+    "ts": 1798860535000,
+    "summary": "Staffing Industry Analysts",
+    "src": "SIA (GN)",
+    "lean": null
+   },
+   {
+    "t": "Regular jobs decline for young Koreans as workforce ages - Aju Press",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15a0otSXlpQzM3SEpNeWNocUNmbEowRXk1RmFsXzJRTUdfMEJXMmtwaHJKMXNIeVlxSm1NNjQxS3FHX1FEOWFRcXV6UWpBcDlKcG12ODJtSlRoWjg?oc=5",
+    "ts": 1798854902000,
+    "summary": "Regular jobs decline for young Koreans as workforce ages Aju Press",
+    "src": "Hiring & labor (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Alpine Solutions Group - yespress.io",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JemFtay1STXhPVHFXVU92ZVBxTWVoTkNIc1ZDYmxKWThtaGR1b01lX1o3MmxCbmswZ2ZZVEFfb1dpLV9SaWVwNTYycU5hWENGemhZMA?oc=5",
+    "ts": 1798845557000,
+    "summary": "Alpine Solutions Group yespress.io",
+    "src": "Staffing Industry (Google News)",
+    "lean": null
+   },
+   {
+    "t": "1 - Staffing Industry Analysts",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQnpPeDZaa2NvQU5pNGc5RTBkZjIyVWNnTVNCYXpOMU1HcllnZkg5aFNGb01DVFgyRDlOWE5ESzdjcnRVTl9yam9jeGQxSC1uNy1ZSXBCSktJRlBmZ3FCX0xDRUlMd2VubGl6VGNxM25oY1U2UjdMalhfWmRnRWFVWVhld1RQYmtuWTdJTjA1YXZTQ0pDcFBiTjFEbGJhclEtemp3RVVVNA?oc=5",
+    "ts": 1798860535000,
+    "summary": "1 Staffing Industry Analysts",
+    "src": "SIA (GN)",
+    "lean": null
+   },
    {
     "t": "Revelio Labs - Global workforce intelligence - yespress.io",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FM0tHd25RdmFtSGhIY0ExRTBtVURKamJVNEpjeEpLZUFCRlZHZDF5R0lkQjZCYUdFSE91OVZYOWR6dGhEZm1r?oc=5",
@@ -1062,19 +1094,19 @@
     "lean": null
    },
    {
-    "t": "Login - Staffing Industry Analysts - Staffing Industry Analysts",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRFFLTENiUklYNEdIQlE4QmJKZmd2VDhGTmpNUExRTkhPSk1sdmJ6aGVtNVgyNllodXVsMHNiX0ViZmc5bVJDaVZJNzloWWN0eTgyd0pkNTNROWF6SHdGX1d6WXRXS0JzRFpxaS1fT0FsY2phX1NLT2VIZkhzNTNpMGpCSmdKMU81dTVZZUdpMWphLVdUV3hGZk1QbVhJUWdJU1hta0stQ2tDczQy?oc=5",
-    "ts": 1798815724000,
-    "summary": "Login - Staffing Industry Analysts Staffing Industry Analysts",
-    "src": "SIA (GN)",
+    "t": "Largeton Group - Global staffing delivery - yespress.io",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hMncyX2M3bVR3Y09PSGFPOF9KcWRHekk3eFNlUFUyU01janZGUVlZa2xZWUFORHQxS0pYMU92UTM0MzZuMVhSMF93?oc=5",
+    "ts": 1798845462000,
+    "summary": "Largeton Group - Global staffing delivery yespress.io",
+    "src": "Staffing Industry (Google News)",
     "lean": null
    },
    {
-    "t": "KTJ Krug LLC Opens Winter 2027 Housing for Travel Nurses in San Juan - Knoxville News Sentinel",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1BZemh1MVZrLW5RazRhdG4zVmJuUjBnQV9sZkxTanZCQ20wWkIxcDJLMUw4S3MxSFE3eU5GV2RUZ05HODZSWnZka05TQTU0TGRXZkl4Y0E4TGxSaVE5RVBsN0JCclBjWl9QbGVsUjZlRk1BV0xCLUktNjZKQzJleTRtM3BEdllkdXVYMWVVUkNlaGtTZTJDWmZEU2J6V0gxNXcwQWZqN3Z1Y0NtMWRBTXpaXzNvZ3QydmJaRzRB?oc=5",
-    "ts": 1798642267000,
-    "summary": "KTJ Krug LLC Opens Winter 2027 Housing for Travel Nurses in San Juan Knoxville News Sentinel",
-    "src": "Staffing Industry (Google News)",
+    "t": "2 - Staffing Industry Analysts",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNTVaeWhGRkxYbzNnUEpCelZXTEc4ZnUwMnFQUjlYeUR6UVhOZm85NkYzb0VNZE4wV2F2dkFkQ1JoT3R3SjU0MnQ3V0FfNEdpZTlNSnkwWWFmSk0xUE1UbTg0TkgzemkxdGpuV0g3cGhDZjExOUZtNFJ3c2N6ZmxoVkNHQVV6dmpTQ014U3RwYnVoelh4MTN0eC12dDNSTUY5ejQzMFJXbw?oc=5",
+    "ts": 1798860535000,
+    "summary": "2 Staffing Industry Analysts",
+    "src": "SIA (GN)",
     "lean": null
    },
    {
@@ -1086,11 +1118,27 @@
     "lean": null
    },
    {
-    "t": "- Staffing Industry Analysts",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2NKcUdDdDVwM1c2U0hOUHFOTGFhamlvOWp5UFpkZWtQbDQ5bXZOVS05SkdIVHRjRzRScFJwVUVjM3VKc2s4cmE2ZXZBcTA1UlNwaFFIWXZwVVhQTkNBaVQ5YkFaM2xuZHlNRzdudnhvaEI4WkVmSnVINDhON2ZqR2J1bzFFby1OZTRqTGZhaGN4aWhHZW5jWklzQTBZd3VtU0tBZ1Rmcw?oc=5",
-    "ts": 1798560802000,
-    "summary": "Staffing Industry Analysts",
+    "t": "KTJ Krug LLC Opens Winter 2027 Housing for Travel Nurses in San Juan - Knoxville News Sentinel",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1BZemh1MVZrLW5RazRhdG4zVmJuUjBnQV9sZkxTanZCQ20wWkIxcDJLMUw4S3MxSFE3eU5GV2RUZ05HODZSWnZka05TQTU0TGRXZkl4Y0E4TGxSaVE5RVBsN0JCclBjWl9QbGVsUjZlRk1BV0xCLUktNjZKQzJleTRtM3BEdllkdXVYMWVVUkNlaGtTZTJDWmZEU2J6V0gxNXcwQWZqN3Z1Y0NtMWRBTXpaXzNvZ3QydmJaRzRB?oc=5",
+    "ts": 1798642267000,
+    "summary": "KTJ Krug LLC Opens Winter 2027 Housing for Travel Nurses in San Juan Knoxville News Sentinel",
+    "src": "Staffing Industry (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Login - Staffing Industry Analysts - Staffing Industry Analysts",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRFFLTENiUklYNEdIQlE4QmJKZmd2VDhGTmpNUExRTkhPSk1sdmJ6aGVtNVgyNllodXVsMHNiX0ViZmc5bVJDaVZJNzloWWN0eTgyd0pkNTNROWF6SHdGX1d6WXRXS0JzRFpxaS1fT0FsY2phX1NLT2VIZkhzNTNpMGpCSmdKMU81dTVZZUdpMWphLVdUV3hGZk1QbVhJUWdJU1hta0stQ2tDczQy?oc=5",
+    "ts": 1798815724000,
+    "summary": "Login - Staffing Industry Analysts Staffing Industry Analysts",
     "src": "SIA (GN)",
+    "lean": null
+   },
+   {
+    "t": "Unemployment drops in the North Bay, but that's largely because people are leaving the workforce - The Press Democrat",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTnpBNVVnd24xQ3Z3UHFKQWNCcGNZZ3NUc0Y4d0pMR0ZRWGhZZ1NRVkFUTEZZb2lKM3NiQlROTTMySGdER3pMZmtiUnJILWZsZ2V2UWIwMFFSRmlnd1oxV2oyRTg0VkhBNklKbUZTbGJmZlUtYlFubHFRS21YcS1SbU8weWdkSFI2SmtEeWMzY3Iyd0xHWFJlQ2hHS3dQX1NvMndJMndGajFpZw?oc=5",
+    "ts": 1798801339000,
+    "summary": "Unemployment drops in the North Bay, but that's largely because people are leaving the workforce The Press Democrat",
+    "src": "Hiring & labor (Google News)",
     "lean": null
    },
    {
@@ -1102,19 +1150,19 @@
     "lean": null
    },
    {
-    "t": "The TPS weekly trucking employment report for Dec. 27, 2026 - Trucks, Parts, Service",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXlpYlFuNExnbmNwSXZUd1dESU9NS1FDQl9nWFR0RkR6UFVrR2tLV0lYQk83bEtEWGNhODZaNl9EZnFqLWk1SW5ZM0p1bTJpU0dTOEVFTVZNSHljZEVJRUdUQ1k0OFhLQlhEMU1PMjdRbUZoWTJERHZFT0RsTnpFQnlna3d2cGZBczJUT2dMM3hNZElmc1EteldLNzd2NEVuUXpUVy1kVHVLUnBiVkUzQVdpUlNNNXdDOXFua3NR?oc=5",
-    "ts": 1798785629000,
-    "summary": "The TPS weekly trucking employment report for Dec. 27, 2026 Trucks, Parts, Service",
-    "src": "Hiring & labor (Google News)",
-    "lean": null
-   },
-   {
     "t": "Fastest-Growing US Staffing Firms: 2026 Update - Staffing Industry Analysts",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXdTVS1pcVNYeHk2YWVLd0FaSGFtdy11dFZJT0lyQWNmVTNXbXI4MVJ4bWdOVzZRRzR6bGlVQVF5aDk2Q0ttelVhZ2t6OXNMdXNXSWU0OC13QnNoZEVZS0NNQ1lMalJIQnFDcVg4VExWTjJCVkFOQ25EZjFHcXFiQ01BcUZqUXNrLXh4T19EQTREWFkzYUdXZHIxZ0ZqRDVMS3R0X1M4cVZUYWMzOGtQdlZXUQ?oc=5",
     "ts": 1784015071000,
     "summary": "Fastest-Growing US Staffing Firms: 2026 Update Staffing Industry Analysts",
     "src": "SIA (GN)",
+    "lean": null
+   },
+   {
+    "t": "The TPS weekly trucking employment report for Dec. 27, 2026 - Trucks, Parts, Service",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXlpYlFuNExnbmNwSXZUd1dESU9NS1FDQl9nWFR0RkR6UFVrR2tLV0lYQk83bEtEWGNhODZaNl9EZnFqLWk1SW5ZM0p1bTJpU0dTOEVFTVZNSHljZEVJRUdUQ1k0OFhLQlhEMU1PMjdRbUZoWTJERHZFT0RsTnpFQnlna3d2cGZBczJUT2dMM3hNZElmc1EteldLNzd2NEVuUXpUVy1kVHVLUnBiVkUzQVdpUlNNNXdDOXFua3NR?oc=5",
+    "ts": 1798785629000,
+    "summary": "The TPS weekly trucking employment report for Dec. 27, 2026 Trucks, Parts, Service",
+    "src": "Hiring & labor (Google News)",
     "lean": null
    },
    {
@@ -1126,19 +1174,27 @@
     "lean": null
    },
    {
-    "t": "November jobless rates decline in most Arkansas metros - Talk Business & Politics",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk5yR3BiOVRONTJqb1ZneWZCdkhqaVRzSjRLNHVSYUJ1WTlGY1BjV0VZV0VWTkhfUUc5QzVyTjNtLWtNdkR1UjhLOFpsal9SOWFoTHdQcERQRkxPNWJyMWhod3I5SnBGSnp4UnY5RTQzRnhCRHhfcThXUThJNTltWTcxU25XX0ZTaGJBbEp6X2JUdw?oc=5",
-    "ts": 1798746586000,
-    "summary": "November jobless rates decline in most Arkansas metros Talk Business & Politics",
-    "src": "Hiring & labor (Google News)",
-    "lean": null
-   },
-   {
     "t": "Largest Staffing Firms in the United States: 2026 Update - Staffing Industry Analysts",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRGk1MmdGNEh2bE93TmZuXzBJM0E4bkNIbG1IUFp0SDFDQ01XV3ZwSkU1RXZUQ3V6UWZGNld4RGgxZjFYYWNZV0tZbXF0T3RHZEN0S25Jd0RTVzZCZVpESEhVbnJ3OHhKVFlvNjRPNnltVE9SbWdrN0xwck1CS1FzQjNxSUE2d3NfYktJdUQ2RUk1NzlBNmtia2FNd08wR1p0eXVOTHFFQzdDaW5rSG1LREJsSEZPSzRPdm9Sanp5MnI?oc=5",
     "ts": 1780677501000,
     "summary": "Largest Staffing Firms in the United States: 2026 Update Staffing Industry Analysts",
     "src": "SIA (GN)",
+    "lean": null
+   },
+   {
+    "t": "Jobs data could provide early 2027 jolt for US stocks - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOVJpSmpVdjN4T2p3UlAtc3pEY0lmckx2dFFqNFhMemlCbUNjdmVtUUFiX1Q4NW9qREtiWjdVUHkyUVNnODdTbFM1M3dsR05acWF1emRrVFBYLUhIYkt4OW9KQmp2eWd3TXc2ZFVaT3ZlQ2NIWF9fRm04VmZEZHRqNlVNQjNMeWRlSTlMc0NDUTNNU21VdVE?oc=5",
+    "ts": 1798753948000,
+    "summary": "Jobs data could provide early 2027 jolt for US stocks Yahoo Finance",
+    "src": "Hiring & labor (Google News)",
+    "lean": null
+   },
+   {
+    "t": "November jobless rates decline in most Arkansas metros - Talk Business & Politics",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk5yR3BiOVRONTJqb1ZneWZCdkhqaVRzSjRLNHVSYUJ1WTlGY1BjV0VZV0VWTkhfUUc5QzVyTjNtLWtNdkR1UjhLOFpsal9SOWFoTHdQcERQRkxPNWJyMWhod3I5SnBGSnp4UnY5RTQzRnhCRHhfcThXUThJNTltWTcxU25XX0ZTaGJBbEp6X2JUdw?oc=5",
+    "ts": 1798746586000,
+    "summary": "November jobless rates decline in most Arkansas metros Talk Business & Politics",
+    "src": "Hiring & labor (Google News)",
     "lean": null
    },
    {
@@ -1158,10 +1214,10 @@
     "lean": null
    },
    {
-    "t": "US jobless claims rise to 188,000 as employment growth stalls - www.razonysaber.com",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQnNwcTN5bTkwU2FLWTFoNWlreldZMG5mcUN3YmZ0MnpSOXNBRTV2V3dYRklNTGptdFY3M19TQXl1Um1CbGhqYlRTZE5HeHhGbXdKLVlNMmo3aUo4Si02VHZfUC1FNE5SZ05nc0lOYUNVN2xiekg5c1IyS3ljU05MSE83Z2c4WUpBMF9sSDdSMDl4QXJKMmhYYy1TZ2JvR3kzdkRxRloxSGRsa05MY2JUaTM5OVlRb0VoUlZvckJGcnFuVjQ?oc=5",
-    "ts": 1798726251000,
-    "summary": "US jobless claims rise to 188,000 as employment growth stalls www.razonysaber.com",
+    "t": "Baton Rouge’s labor market is showing signs of cooling - Baton Rouge Business Report",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdHg4YmdZSGMwT3p4bzZ2OTg0ZjdpeG14bTB3Vl9WWUhrNU5MM2wzZ2FCaHZWaWpwaEJsb0VmY254Tm41ekFUMHNsNThiaXo5clR6VzF4eml3NkdzNUVYSnNzWFRGVnhDbTdwdWs4cEpiZHB3RDQ3QkhGZ2FqSkpVNkRaV3dmWE1LRlpUaVdR?oc=5",
+    "ts": 1798731084000,
+    "summary": "Baton Rouge’s labor market is showing signs of cooling Baton Rouge Business Report",
     "src": "Hiring & labor (Google News)",
     "lean": null
    },
@@ -1180,46 +1236,46 @@
     "summary": "Jobs data could provide early 2027 jolt for US stocks Merced Sun-Star",
     "src": "Hiring & labor (Google News)",
     "lean": null
-   },
-   {
-    "t": "Jobs data could provide early 2027 jolt for US stocks - Sun Herald",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qdW84ZTI4RFYybUg4VzVUcVNxeEhlT0dpWHQ3WUNyZWtHeEZsNTN0TmNtSUZYSTBtN3JhMWRCOHdvN29xYktReERXdEdKVWozNjZnNDhOMDE5YlVWZVgwaXNWOVZSRHNoRE5nYWhZTy1qQ2dGM25YaXpEY2oxdmM?oc=5",
-    "ts": 1798714860000,
-    "summary": "Jobs data could provide early 2027 jolt for US stocks Sun Herald",
-    "src": "Hiring & labor (Google News)",
-    "lean": null
-   },
-   {
-    "t": "Employment dips in Curry County - Curry Pilot",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlJkTUNHd0FZU1o3elFMOUVUelN0bUF5Vm4tSkxpcHAzNVVNLTZPd1pydGRSMDFnaHlmMnZwRTU0R3cwYnlYemY4a1dhNjBNYTM0UHFVTXZsekpwN3JzcW00eDBkZTZBeElrT21lZ3hiNk1Ca2c0NkZmMHI2NzFta1otS2Q2ZFI4aHdONVFPVGFETkVoNFBMOTRUX21uVUUtQWVjQk9qeGNRVWtZa3hmOE42Zw?oc=5",
-    "ts": 1798693920000,
-    "summary": "Employment dips in Curry County Curry Pilot",
-    "src": "Hiring & labor (Google News)",
-    "lean": null
-   },
-   {
-    "t": "5 Best Job Search Sites of January 2027 - MONEY",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTUzE1a1h3dFAxNjMzMHhZMzIzcS11RkUyY0RjaVZzSms3QWduenJVb25kUjMxLW9xM2RtNlE4UzBaMkc1emQzOHZ5NmR0RlV5NFE?oc=5",
-    "ts": 1798678927000,
-    "summary": "5 Best Job Search Sites of January 2027 MONEY",
-    "src": "Hiring & labor (Google News)",
-    "lean": null
    }
   ],
   "boston": [
    {
-    "t": "President Trump says US and Israel have launched joint campaign against Iran - The Boston Globe",
+    "t": "US drops ‘Mother of All Bombs’ in renewed joint attack against Iran - The Boston Globe",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FaUdvbW0xeFlmUlo3S016YXVEMDY2aWtrRWFzNzNqNmM5S29aN1owM1U0eEVERUhfU3E0TktFdHNMV1drNkt6cm9Ud0lrS2w5QV9aTEF0OWlBZnpaUjNlNnVWNFNkNkY4X01yQUZ6ZXBMYXhyUGo3Rg?oc=5",
-    "ts": 1798845975000,
-    "summary": "President Trump says US and Israel have launched joint campaign against Iran The Boston Globe",
+    "ts": 1798868250000,
+    "summary": "US drops ‘Mother of All Bombs’ in renewed joint attack against Iran The Boston Globe",
     "src": "Boston Globe",
     "lean": "L"
    },
    {
-    "t": "Celtics Make Mitchell Robinson Decision Amid 13-Game Winning Streak - Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDRpaXFqemVJdHA5cERuS1VDeXFRaWhyY3VkUmx1c0N4djRvVlNDc2hNZEloQmx6b0kzallPRWpwd0NmTFJhU1pEbHFXbm16Zi1uWVNjNzVkS3RNck5BcTVXVlh4VGl2WGFGdnN4SmJBUU9WU19adG1wYmFweE5FbGFaRXlxSHUxTWFYV3ZQc3hLN2dHeHUw?oc=5",
-    "ts": 1798842554000,
-    "summary": "Celtics Make Mitchell Robinson Decision Amid 13-Game Winning Streak Yahoo Sports",
+    "t": "As new year begins, new laws take effect in Mass. - NBC Boston",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHV1Z0hiOGxRZ29USjlGUmN1bU96cXBPc29VNU9nTGNRdzRqUGF5YXY1YWp4S25KMVB5bUw4OURybzlzekFHWkFoWTE1ZTRaaDdIRmFqSFBZRzlHM3NOOHcxNmNZT0NxclZRc2xvNzVWSFZXaDM3V21zcWVzN2pNVTd1M1JYcW9XYlJrZ2R6U013eUFIdHk4RkVTYUHSAaQBQVVfeXFMT21sLWZ5UlBjenlhUTZvS1JXbDdPNWVUZFdQQVJkWklKSnJKdkV6b0ZVcF9tU01sMUo3UkVhUTEwNi1xVWpSWTZqbkltUDI2dmxCemwxczBYTWtpd3d2eGlhQm5FUklyVVVvZjdvd0Z3Mm15VEZ1Q2k1eGxVTzNobnUycnppR2JEcEV4a043VDR0b1d1LVZHWUZrYVF3cFNCOFdDcE8?oc=5",
+    "ts": 1798850398000,
+    "summary": "As new year begins, new laws take effect in Mass. NBC Boston",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Scotland and Boston love affair sours, as three Glasgow councilors call for pause on sister-city partnership - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOTZucE1ncU9CbF9OMlZvSEYtX3RnX0VhZEpqVXdsUEdtb2V0MTd5dFhtd1RHWUNFNzM2T0ZmX1JzQm9uX2ZvVmhZOG5JbUpvN29XaFFjUDU2YjJVSUdFbkZUa2dEZTdDQm5sREJXbFBrdGRnQWtsd1lWdVkxQ09tdTREMFZoRzZHa0xnSlhiUXpXQVpxVFZzRjJEYzB2dmstaGxHUlV3blo1T3o3SDFqNndNZnFOcHJkcmRoNy10bjZORVdpVkF2YzVndlhURlBzUTN2QXlxS1cwMDRaVk5yYTFB?oc=5",
+    "ts": 1798842830000,
+    "summary": "Scotland and Boston love affair sours, as three Glasgow councilors call for pause on sister-city partnership Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "Here’s where things stand as US and Israel attack Iran and Tehran responds - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYV9HbDdBU2RqSHJzTXNuT1ptbFBxanhHelVxQW1QYWdpUmZzWl9aOHpORG1iYzJ4QXpmTkd6bW5KTzFQQm40LWl5NU5mWTk2THVmdEJqT0hCdThKRGQySHZpNkxrQ1RLcC1qRGFUeldieFdRcXZ3ZldKQXJhSzFhdFp3V1RRZjEzVnpR?oc=5",
+    "ts": 1798861984000,
+    "summary": "Here’s where things stand as US and Israel attack Iran and Tehran responds The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "Boston Celtics (25-8) at Utah Jazz (9-25) Game #34 1/1/27 - Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmNLa0NoV2JfV0VxRENnWVVrYWRGUmpDYkJwajhCRE90LXdBeDh4VENWQmpnRnF1RzFVaVg0S3RZNW1rYXBxOTFOMUlMMF9SY2JPaHRnRllOMzdiejZMOGhnUlNGSHg3b0lWTWhJdjd2YXB6MzhuTUJPN2pNY29sR2lvWQ?oc=5",
+    "ts": 1798846200000,
+    "summary": "Boston Celtics (25-8) at Utah Jazz (9-25) Game #34 1/1/27 Yahoo Sports",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1232,18 +1288,18 @@
     "lean": "R"
    },
    {
-    "t": "Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form? - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVo5VzJzQUZWZzV6blNWQURDQmFodzJYaGQydTRJMW1Kc2Z5UXdXckxMdFY0YWtjMkx1c2lMZnp5M2lZSDJZWTdTWkJlUGN0c3RQMWs1aFc5ZUNJSFhTaXR6bk1Jc2EtOUlYbjF3N0E2bUtRUjY0S0Z6VzNsa1BSczhHOA?oc=5",
-    "ts": 1798815205000,
-    "summary": "Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form? The Boston Globe",
+    "t": "Mother and two young daughters dead in apparent homicide in Swansea - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2k5NDF5UklhREtGWWhsUVE1anZIMThyaUw0RUJaUWRMRWlKTmRyeE8wa2N1a09ncTdOb0xnSUhwWk5TVHZjMWxxNkY4Y01hU2VOY1BvcGxnOUliVXVHQUdXUEJuNndGX1Iya0pEU3c4ckpzdEsyX0tCaktHOWdjREpnZlJmY1J5?oc=5",
+    "ts": 1798843210000,
+    "summary": "Mother and two young daughters dead in apparent homicide in Swansea The Boston Globe",
     "src": "Boston Globe",
     "lean": "L"
    },
    {
-    "t": "Massachusetts transparency law takes effect as lawmakers move to limit public records access - Boston 25 News",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdlVGU2dtWWMxN3Y1Z21KWU1oQ2UxNWRMTDQxaTFlZUhUbkg1N2p0LWJhXzRubE1ySVEwUk9KTVE0M0dOakdIelU3azBxeUJRQTB2cENLMHRvelItU3d1bTRzaC02S3lWeXhHS1h5cnpoRXg1UndZcVlGUURNWml3Q0hiVjVseHBJTTF3ejBBUEEtZXdJdUprRzNfMjJiV252blkwLVNfLVB2TjdIS2lpdW5EOHVhZm9vN1NPRVlwZEJIam5ySmM4U0NOMHdvRDNWVURhMmFrYkNZMG9UeGFCM0pEWjBadXVSNGfSAf4BQVVfeXFMT3o3VzYtY19MUnc2SDRCQTVWMDRxYUhBTGZlVnZaWHJUNjE4VXBIYkVIeDJuR3otRVhlaVY4OXJQWE9yX0RqQzFjOUlWTHE1VlVCTVdHS3U3cjZLb1pldzduUTZrUHBBejJVSmQxc25DMUpwVnNzVjNwX1ZOTG8xWW4xelAyUkhaVmh4TDN5bzJFR3lycXZOcG5CV2tMbEd4NGRmM0ZPbnFVTVJhYnhzaUlkMVpzSl95RkQ4dzF2NnNMOWRyY0pCNGdvQjd6V1dYSG1yU0RieVVaSno5NjRuVks4dEdaQ0hFOC1kQnR6eFBwVjlocDZDNndWLW1vYkE?oc=5",
-    "ts": 1798837529000,
-    "summary": "Massachusetts transparency law takes effect as lawmakers move to limit public records access Boston 25 News",
+    "t": "Maura Healey | Governor, Partner, Massachusetts, & Facts - Britannica",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pSWJzWWFnQWZOcFAtMjJmdUY3UFFENDFpOTZzOUpZLVJCZnExel9IdDBOZDJfUmltcER5YVEtRU9xTFF2aGVreW0xVTU4SkhWa1RPNERRX2JhUjVJbWc?oc=5",
+    "ts": 1798846161000,
+    "summary": "Maura Healey | Governor, Partner, Massachusetts, & Facts Britannica",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1256,18 +1312,18 @@
     "lean": "R"
    },
    {
-    "t": "John Connolly was the face of the FBI’s corruption. He wasn’t the whole of it. - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaDU4RUN2YU9SN3NXcmtmeWtBdjlIM2dXWGl6ZkhGZUlNVFhRUUdncVNKS1lSRzZBY3F6TFlWUFJTYlA2VkVhSDJUZnRCTnFDUFN4V2NYZzJDd1VGa0JjZDh3QW9oM3lURXE0UzFuSGx6N0gyQkJEM3VzQ2gyWlk1X1k0SFBEckNrY2taVDNR?oc=5",
-    "ts": 1798798260000,
-    "summary": "John Connolly was the face of the FBI’s corruption. He wasn’t the whole of it. The Boston Globe",
+    "t": "Patriots linebacker Christian Elliss (concussion protocol) practices and has a chance to play Sunday night - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWpRbmtaSU4ydnY3b21wTXg2dVIxNkktcFJpeGpRdUxvc3drU1lzMUt5VTFHMG5rY0hWMUppSTZ2V2loY21hQnpoQWcyRFBBbEU0YWhmUTNXV3NVZTkzV3NuelNuZ0l4MkcyZF91dG5DdUVDdmlNR1RyQjlxMVU1cmJISXRhYnNu?oc=5",
+    "ts": 1798827300000,
+    "summary": "Patriots linebacker Christian Elliss (concussion protocol) practices and has a chance to play Sunday night The Boston Globe",
     "src": "Boston Globe",
     "lean": "L"
    },
    {
-    "t": "4 hospitalized in Medway crash - NBC Boston",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1JodzJHdWpOd0dpMDNLYjZVNVJtcFlvN1FjRUlPZjlyUWtiN0RmQ19pbWVPeWRwbDduazFCTEFHSVJfaGRBTlFaOWUtNGVlN1o2R1FsYUZkSjVzSUVka3JLdzg2dzctck1FQkRYeVpsWXQxQWJKRUNoNkdPOGZYUE9B0gGKAUFVX3lxTFBnZmE5V0c0bkpRWXEtWEtLTUMtVW5Qbmcxd1k3YUlhQkptVXBiOHlDaE4xbDJxY0p3X1VJZDFNUWZSUmNvRXZMbnJPNFgwd2Z2YXo4NVd2T1BmSi1NWFZDbS1oQzE4VlNMZkZCQk9QSm5SSFdwZ0dMLXYzcC1sbWhxNmFTS3ZGZkJJdw?oc=5",
-    "ts": 1798834919000,
-    "summary": "4 hospitalized in Medway crash NBC Boston",
+    "t": "Celtics Make Mitchell Robinson Decision Amid 13-Game Winning Streak - Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDRpaXFqemVJdHA5cERuS1VDeXFRaWhyY3VkUmx1c0N4djRvVlNDc2hNZEloQmx6b0kzallPRWpwd0NmTFJhU1pEbHFXbm16Zi1uWVNjNzVkS3RNck5BcTVXVlh4VGl2WGFGdnN4SmJBUU9WU19adG1wYmFweE5FbGFaRXlxSHUxTWFYV3ZQc3hLN2dHeHUw?oc=5",
+    "ts": 1798842554000,
+    "summary": "Celtics Make Mitchell Robinson Decision Amid 13-Game Winning Streak Yahoo Sports",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1280,18 +1336,42 @@
     "lean": "R"
    },
    {
-    "t": "Do these Patriots, with immaturity in place of identity, even deserve to make the playoffs, and other thoughts - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yUUlYY1Z6WXIxSzUxdDVkV3lxWXNiTnpfcTVuNTBkbWFRTVo0cHRmbXliYTlsV3NPTE52dnhHWHZfRkF2S1J2Ym9PeTVReXU1NUVPSnFJdE55dUoxbVBDWVBYNUpwU1djdTd3VzAzY2tSOGN2YktCQm9vZw?oc=5",
-    "ts": 1798797655000,
-    "summary": "Do these Patriots, with immaturity in place of identity, even deserve to make the playoffs, and other thoughts The Boston Globe",
+    "t": "New York has the ball. Provincetown gets a drag queen in an oversized lobster pot. - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNODhGMnoxNndxenlYcGc0TnhZMjdsQUJJNWxxeGxNa3ZFRENIb3pXRC1oT2M3R0I1TjZOVDljYTA3R0E5NWJPRk11S1ZoVVp6YXNXT3FZQlFxXzV5UFN5bllLdlpPRTNRWXNiSU5GdTh2U1owQjNjY1BXTm4zZzRlM1FuZndELXJXWC1xOHFwbnBxQ0YzQzRhX1QtUnVBY05rTVVEbVE3aEJZc3JvMnZiWXZMaEFqVVp5X2dPUDgza2tpMGs4WXNici1USU4?oc=5",
+    "ts": 1798819356000,
+    "summary": "New York has the ball. Provincetown gets a drag queen in an oversized lobster pot. The Boston Globe",
     "src": "Boston Globe",
     "lean": "L"
    },
    {
-    "t": "Bruins offer latest timelines on injured skaters - 98.5 The Sports Hub",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR2lwRFZ3TjVULTVoQ0ZEUG9VTWJ3WXdxNWQ2X0FXMDgtdk9NQ3V2eGZjY2ZLSEFqaWNVeG5Ld1FNM1RDVFdaZ0duUGlXVy1Yem9ZQVJad1h6Ymp6OHRmUF93aHFaeWpNcVdsODU5anI5aVFWczZ2MU9iczQ0YnhBb1V2WmxINGFpaDV5d0VuOU00cXBL?oc=5",
-    "ts": 1798833493000,
-    "summary": "Bruins offer latest timelines on injured skaters 98.5 The Sports Hub",
+    "t": "Massachusetts transparency law takes effect as lawmakers move to limit public records access - Boston 25 News",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdlVGU2dtWWMxN3Y1Z21KWU1oQ2UxNWRMTDQxaTFlZUhUbkg1N2p0LWJhXzRubE1ySVEwUk9KTVE0M0dOakdIelU3azBxeUJRQTB2cENLMHRvelItU3d1bTRzaC02S3lWeXhHS1h5cnpoRXg1UndZcVlGUURNWml3Q0hiVjVseHBJTTF3ejBBUEEtZXdJdUprRzNfMjJiV252blkwLVNfLVB2TjdIS2lpdW5EOHVhZm9vN1NPRVlwZEJIam5ySmM4U0NOMHdvRDNWVURhMmFrYkNZMG9UeGFCM0pEWjBadXVSNGfSAf4BQVVfeXFMT3o3VzYtY19MUnc2SDRCQTVWMDRxYUhBTGZlVnZaWHJUNjE4VXBIYkVIeDJuR3otRVhlaVY4OXJQWE9yX0RqQzFjOUlWTHE1VlVCTVdHS3U3cjZLb1pldzduUTZrUHBBejJVSmQxc25DMUpwVnNzVjNwX1ZOTG8xWW4xelAyUkhaVmh4TDN5bzJFR3lycXZOcG5CV2tMbEd4NGRmM0ZPbnFVTVJhYnhzaUlkMVpzSl95RkQ4dzF2NnNMOWRyY0pCNGdvQjd6V1dYSG1yU0RieVVaSno5NjRuVks4dEdaQ0hFOC1kQnR6eFBwVjlocDZDNndWLW1vYkE?oc=5",
+    "ts": 1798837529000,
+    "summary": "Massachusetts transparency law takes effect as lawmakers move to limit public records access Boston 25 News",
+    "src": "Boston (Google News)",
+    "lean": null
+   },
+   {
+    "t": "Clock ticking on watered down public records law, still no indication if Gov. Healey will sign - Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYU8taFNLdllkSVdDV2ZaaFR4Umd3X25EV2JSczlZcGVPSXZTUzVLb0VGV1pTd2N3dFFtcmduM3ZNQlRWX000OS1GX2JZZ1hrRlNvN0lBZDkxenRYc2xDRzBzSWctd2M1ZUg2OEpRWVRyU05pemJJeHpwVnEtOF9MRGtETFBQZDNoUWFDX2h1M0RxUGlEYmZIaXpDQzBsOXJtUzhjVXhrVFV0bTU0YlNtT0Y2LW5Oem9RQlFOYkNLcUNUekQyTWgycHlodlVZQQ?oc=5",
+    "ts": 1798833951000,
+    "summary": "Clock ticking on watered down public records law, still no indication if Gov. Healey will sign Boston Herald",
+    "src": "Boston Herald",
+    "lean": "R"
+   },
+   {
+    "t": "Rose Bowl postponed for the first time after California storm, game will be played Saturday - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sdW5qSEpQRmtvS2VscFF0bEdkdS1yV2lGSWlzWFhUNHRfOXhhZkFPcEd3WTdfZF90LS1HZ0pZZlBFa2pTXzJqLVRKb29uakc0eWFmS1pTZEI1cDdkLXlmVlNuUDJpNUd6YnpCTzRRU3dFSS1s?oc=5",
+    "ts": 1798813200000,
+    "summary": "Rose Bowl postponed for the first time after California storm, game will be played Saturday The Boston Globe",
+    "src": "Boston Globe",
+    "lean": "L"
+   },
+   {
+    "t": "4 hospitalized in Medway crash - NBC Boston",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1JodzJHdWpOd0dpMDNLYjZVNVJtcFlvN1FjRUlPZjlyUWtiN0RmQ19pbWVPeWRwbDduazFCTEFHSVJfaGRBTlFaOWUtNGVlN1o2R1FsYUZkSjVzSUVka3JLdzg2dzctck1FQkRYeVpsWXQxQWJKRUNoNkdPOGZYUE9B0gGKAUFVX3lxTFBnZmE5V0c0bkpRWXEtWEtLTUMtVW5Qbmcxd1k3YUlhQkptVXBiOHlDaE4xbDJxY0p3X1VJZDFNUWZSUmNvRXZMbnJPNFgwd2Z2YXo4NVd2T1BmSi1NWFZDbS1oQzE4VlNMZkZCQk9QSm5SSFdwZ0dMLXYzcC1sbWhxNmFTS3ZGZkJJdw?oc=5",
+    "ts": 1798834919000,
+    "summary": "4 hospitalized in Medway crash NBC Boston",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1304,18 +1384,18 @@
     "lean": "R"
    },
    {
-    "t": "‘Boston is a whole universe’: Mayor Wu on travel, family, and finding adventure close to home - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNkxNX2JLandTb0ROYWJfclY4bFhySmYyUHUzdEh1Q0NNR1d0aUVmRUVfMkswME5udmdYeFZqMndvWG5PVlNORDlnRUtXV0ZTUzBMTWhMUm9lT3RhUkxZbzBnUUN2dDRLekIyVW93ZjVZQWdXZVVFbzNsNTVPUnkxVmt0a1I?oc=5",
-    "ts": 1798785000000,
-    "summary": "‘Boston is a whole universe’: Mayor Wu on travel, family, and finding adventure close to home The Boston Globe",
+    "t": "John Connolly was the face of the FBI’s corruption. He wasn’t the whole of it. - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaDU4RUN2YU9SN3NXcmtmeWtBdjlIM2dXWGl6ZkhGZUlNVFhRUUdncVNKS1lSRzZBY3F6TFlWUFJTYlA2VkVhSDJUZnRCTnFDUFN4V2NYZzJDd1VGa0JjZDh3QW9oM3lURXE0UzFuSGx6N0gyQkJEM3VzQ2gyWlk1X1k0SFBEckNrY2taVDNR?oc=5",
+    "ts": 1798798260000,
+    "summary": "John Connolly was the face of the FBI’s corruption. He wasn’t the whole of it. The Boston Globe",
     "src": "Boston Globe",
     "lean": "L"
    },
    {
-    "t": "Jamaica Plain, Boston, MA - U.S. News Real Estate",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGZIbnJlay0xeUZWaEtwYlh6YTBtd0hNdF9GbDlpamlVd3JTWmoxN3lpU1dqNDAwLVdCQ2RpMTJ6bG5fWnpjbjYwdEFOdTQtRlNKc1h0MG9GMlpxUUtQVXNXOHJ1YzRpMHN3YmpJUGc3WDR2VjBZa0l2bzA4ZktfaVRvLXZVY0s3Zm1UcDhR?oc=5",
-    "ts": 1798831146000,
-    "summary": "Jamaica Plain, Boston, MA U.S. News Real Estate",
+    "t": "Bruins offer latest timelines on injured skaters - 98.5 The Sports Hub",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR2lwRFZ3TjVULTVoQ0ZEUG9VTWJ3WXdxNWQ2X0FXMDgtdk9NQ3V2eGZjY2ZLSEFqaWNVeG5Ld1FNM1RDVFdaZ0duUGlXVy1Yem9ZQVJad1h6Ymp6OHRmUF93aHFaeWpNcVdsODU5anI5aVFWczZ2MU9iczQ0YnhBb1V2WmxINGFpaDV5d0VuOU00cXBL?oc=5",
+    "ts": 1798833493000,
+    "summary": "Bruins offer latest timelines on injured skaters 98.5 The Sports Hub",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1328,18 +1408,18 @@
     "lean": "R"
    },
    {
-    "t": "As it fell apart, a piano brought a community together - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hLUFWYVptZzFLVHJBR1dpM1F0N3BZWE51SGRrLWNvTkZnNmJuamFOc2ktaE43SmVsc3FXdEFjQy02ZVRRZzJJUUZjbkczVFA5QkszLWZicTFSTmJKYlhiUzR0c3N0LWc4d1JCMldiZElfbmtRS19JUDlUcTk?oc=5",
-    "ts": 1798783200000,
-    "summary": "As it fell apart, a piano brought a community together The Boston Globe",
+    "t": "Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form? - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVo5VzJzQUZWZzV6blNWQURDQmFodzJYaGQydTRJMW1Kc2Z5UXdXckxMdFY0YWtjMkx1c2lMZnp5M2lZSDJZWTdTWkJlUGN0c3RQMWs1aFc5ZUNJSFhTaXR6bk1Jc2EtOUlYbjF3N0E2bUtRUjY0S0Z6VzNsa1BSczhHOA?oc=5",
+    "ts": 1798797000000,
+    "summary": "Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form? The Boston Globe",
     "src": "Boston Globe",
     "lean": "L"
    },
    {
-    "t": "Mother, father, 2 children dead in apparent New Year's Eve murder-suicide in Swansea, Massachusetts - CBS News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2pudDN4SVZmclJOejVPWHlNWG9LMW5ZdWFBUkhLRFU3MnVjMHFYamhsVGFCWmJHelhNUER5VEZwOW8xVC14bE1aTW9RcWI5MlRIQlF1NXFBZFExeGtLaEJ6d1h5YS1HNGpZWF9lc2h3MEozcFJHcW0yNXluT1NrUnhPSG1mZkZNLU1WVENqcjJQcDZyeFdqYkNJdw?oc=5",
-    "ts": 1798822860000,
-    "summary": "Mother, father, 2 children dead in apparent New Year's Eve murder-suicide in Swansea, Massachusetts CBS News",
+    "t": "Jamaica Plain, Boston, MA - U.S. News Real Estate",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGZIbnJlay0xeUZWaEtwYlh6YTBtd0hNdF9GbDlpamlVd3JTWmoxN3lpU1dqNDAwLVdCQ2RpMTJ6bG5fWnpjbjYwdEFOdTQtRlNKc1h0MG9GMlpxUUtQVXNXOHJ1YzRpMHN3YmpJUGc3WDR2VjBZa0l2bzA4ZktfaVRvLXZVY0s3Zm1UcDhR?oc=5",
+    "ts": 1798831146000,
+    "summary": "Jamaica Plain, Boston, MA U.S. News Real Estate",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1352,18 +1432,18 @@
     "lean": "R"
    },
    {
-    "t": "As bills stalled on Beacon Hill, Massachusetts lawmakers traveled the world - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OWm16MnBMR2oxNENvQS01aGJWZ2ZRODI4WHoxSC05SVR3Ym1VTTJSMXM1MFZhRXZ6V1h4UHN0cTVITFg5Y1F6bE1jUEhrdUxMOC1oS2RtaHVtN01ET2ZXaW0zZE9jYWRscWQxNzdpdnBGeEZPdFMwWlNWWWQ1QQ?oc=5",
-    "ts": 1798779772000,
-    "summary": "As bills stalled on Beacon Hill, Massachusetts lawmakers traveled the world The Boston Globe",
+    "t": "Today in history: Lincoln issues Emancipation Proclamation - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTVUWHRSWFBCVHRZM0Nod1NCdG9LeW9EUEdiekR1MDZ0YzYySEhXbFJ2Zko4aHBnNUtmVjBXd3NYWDFuNkxIR2NaNXBWV2JnQ3FvRndfYmRCaGRpLXVUcG8xeUwzWDBJb0tpVWlQR29zNjY3eTlNdnA0bmhsZjRkQk5GXzdMS3BZZG41UFJubmkwc24wcmtfN2YtXzh1OVQ5cHc?oc=5",
+    "ts": 1798795069000,
+    "summary": "Today in history: Lincoln issues Emancipation Proclamation The Boston Globe",
     "src": "Boston Globe",
     "lean": "L"
    },
    {
-    "t": "Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86 - The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzSW1PUXBLRzA2VWpyNFVxd2lTVXNDcTdMOWpnUkVTQk9JZVZsZ2o2RnU0eFZsdFhVM3NVNXp1RWxWQjVtQmFCcmZ2T1BleGJNcHJQaUJ4VUhxeG03UjlXUHJqcTFlWTJ2WDBnckRDeUY?oc=5",
-    "ts": 1798815900000,
-    "summary": "Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86 The New York Times",
+    "t": "Mission Hill, Boston, MA - U.S. News Real Estate",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0IyVnBoRzlqc1BoUl9Tcnp3RjNfOTNWRW5tam00cWxxLWlJaEZZSWhOejFaNmRMcmJyaEJUeWxOQkdaUzc5OFlBbHhQUVhvekt0dWI0RGFoN1JfVWJvajNnbngxWGNWQ2tLaUJxQkRXSUc0T0g3NGg1N2g5WTFNZHQxbGVUekFoWUhPRw?oc=5",
+    "ts": 1798830980000,
+    "summary": "Mission Hill, Boston, MA U.S. News Real Estate",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1376,18 +1456,18 @@
     "lean": "R"
    },
    {
-    "t": "Ten bold Boston sports predictions for 2027 - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVEVfMk9WRjZPa0pudEJHMEtnZ2Myak5idDJTTm54UFhnbjNFMU1MMnN4TU5KUXNvTWlLcll1Yk5EeFA4blQ4NGwxamR4TTJyN0thRndGN3VEaGdEVVJWZlVsbHRVVThrLW5yZFJNWGZRYVpvaUxJVzJoX3pwSG40WlQ4VQ?oc=5",
-    "ts": 1798779600000,
-    "summary": "Ten bold Boston sports predictions for 2027 The Boston Globe",
+    "t": "From Montparnasse to Boston, a celebration of Kikis - The Boston Globe",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmh4RkFKS19vTm5YSGJWS3duUGIzNTVQX3Z6bjlpaXdpcWtQZmN3UGZsR1l5QVZqSVVVNE16RDNIY3d2RlhzOGkzaDc1ZjdpdnhjWmVwdjlRdXZUSXkwR08zVTVkNEFsNEdwdjdPMGZrQTNTUHc1dDh3c1ZzZnBlZlZSa1ZwRnBxVEt5Vi1oRTI0M3NRdWc?oc=5",
+    "ts": 1798790616000,
+    "summary": "From Montparnasse to Boston, a celebration of Kikis The Boston Globe",
     "src": "Boston Globe",
     "lean": "L"
    },
    {
-    "t": "Where Boston Bruins Sit in NHL Standings Heading Into 2027 - Sports Illustrated",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTBnLVZ0X01PcVhFUTFJdU10M0pnZTVqSlQ0WldiWm5hWjlicTM0enlhWHRVMUhlcEdpbnl6MTdjaThybWdTbWtpdzVzbzhqMDA1OWh3VzdDQW9Wdm43Q29BUldRaFdFbHk3VVk5dVUxaWlocEczcWpxOF9Yb1VyWGlVd2VWajQ?oc=5",
-    "ts": 1798812000000,
-    "summary": "Where Boston Bruins Sit in NHL Standings Heading Into 2027 Sports Illustrated",
+    "t": "Mother, father, 2 children dead in apparent New Year's Eve murder-suicide in Swansea, Massachusetts - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2pudDN4SVZmclJOejVPWHlNWG9LMW5ZdWFBUkhLRFU3MnVjMHFYamhsVGFCWmJHelhNUER5VEZwOW8xVC14bE1aTW9RcWI5MlRIQlF1NXFBZFExeGtLaEJ6d1h5YS1HNGpZWF9lc2h3MEozcFJHcW0yNXluT1NrUnhPSG1mZkZNLU1WVENqcjJQcDZyeFdqYkNJdw?oc=5",
+    "ts": 1798822860000,
+    "summary": "Mother, father, 2 children dead in apparent New Year's Eve murder-suicide in Swansea, Massachusetts CBS News",
     "src": "Boston (Google News)",
     "lean": null
    },
@@ -1396,54 +1476,6 @@
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXZZRWZSdnpMZDQ5M2RZWWliRm5kSkZJUHBhVFNtTl85aVpPS2t3czlTQ05FQmxRY094VnhkYjNZcWU0QlBVdTlzNzFVWnAxTUpOTnBacThQVTZERDFvaXBEZW42Ykh6YmMwQk1qTFJRWDE0Zm5ydFpPR25oNEt6N09pS2pjeDRiVTl2OWRTTTZBaGFHdVVWOWRuZXBxYk0?oc=5",
     "ts": 1798801327000,
     "summary": "Callahan: Five New Year’s resolutions for Patriots in 2027 Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Sidney Kimmel, fashion mogul, Hollywood producer and philanthropist, dies at 98 - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQblBhQ2FWOWktZk00Ny1oSXBYWHVjdkhQVTAwaWRFdW5ocjFrX1EtWjEtSmIyMnNjM1ViSkptdHZXM0tsZGVKZ3hZSGw4ZEQwc3oxQzgzR0MtUkstbmNZUzktXzBrQ2JTVU1lTVlDczEyWFp1bDZnblc4MDI3YTZNWVpyR1BfVnUtbjBlbTNyc0lPY3Z2Unc0T1lXRnFURlAxMEE2dnlmdFgyZ215QXdBVUNMV3N5Zw?oc=5",
-    "ts": 1798777680000,
-    "summary": "Sidney Kimmel, fashion mogul, Hollywood producer and philanthropist, dies at 98 The Boston Globe",
-    "src": "Boston Globe",
-    "lean": "L"
-   },
-   {
-    "t": "Mass. hospital welcomes first baby born in Boston in 2027 - WCVB",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPczJtRmRXN25QOUZFYnVKaDdYM1RPTFMxSTZjMVZScV9TRk1Eb3Y4OVRNaVAtSk1sTkNMZUN0Zko2MEY2djlJc0lnamhCWUlkNi05Tkx2OWpqX2xzMG5uZ3lIaFdXSVU5akZCOW81aHRDMmo5LVRWVmNMa3B6VFdKSjBNdC0xWU1faVdDXzZZYmRKeEtPcnQxZVQ4LU51X0pGZ0JaTmNvMF9jeU51?oc=5",
-    "ts": 1798804020000,
-    "summary": "Mass. hospital welcomes first baby born in Boston in 2027 WCVB",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "Howie Carr: Envelope please! Howie’s 2027 predictions - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWk1GM1A4dWtCdjF0TVREMDU5Zm1oZUxxMlNVT3BEV2FxUWJZNUJqVVg5cU02ZVhvcUhsQTBHbkZxNTltYmxsRDhzekNwZEZRNmdXMjNqTTZMU0Y2OFdmUDhpX3BFdVFrOTU0SU5EZzgxbjF0OTQwM3hBa0Q0YmNNcVlBSHVYSDNORkVteVRVSVFRNE5tU1E?oc=5",
-    "ts": 1798794267000,
-    "summary": "Howie Carr: Envelope please! Howie’s 2027 predictions Boston Herald",
-    "src": "Boston Herald",
-    "lean": "R"
-   },
-   {
-    "t": "Man cut with knife on commuter rail train, officials say - The Boston Globe",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXBKX1ZnS0VlX2ZpR2kzMHBrODNaWm41eTk3cGZCNVVtN3pFbHh0V0wtMi16RERvajJpdFNrYWRReDFFaTBrb1lONFJDdDlTZWFrNW9tcF9PaE01MVVCT2xmRFVVOWVCM1U4TnlYclhja0tvNGtnTmVHei13Q2o3ZTZRa0ZhU0wzanMyUDgyRHdIb0NKeWNmU0R0NHlHeXpiajJ5a1pkMmFGbjNBMzlBSw?oc=5",
-    "ts": 1798770717000,
-    "summary": "Man cut with knife on commuter rail train, officials say The Boston Globe",
-    "src": "Boston Globe",
-    "lean": "L"
-   },
-   {
-    "t": "Mass. General Brigham welcomes Boston’s first baby of 2027 - Boston News, Weather, Sports - WHDH",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbUNlWWttM0NmR2dHZVVYbEswNkhqS0Y4UTgyNUdGa0phRzRsYnZmOGtycTE0VExpNHN5QXhubl92R19wWWhDSGRJS1FKV2JEMlRhV194SlZPaG9oSUsxTEVHUDczUjZSeTg2TUFBbHpJcVF2UGR2RVVzS0dQdzNzRmdOa2lJUQ?oc=5",
-    "ts": 1798803769000,
-    "summary": "Mass. General Brigham welcomes Boston’s first baby of 2027 - Boston News, Weather, Sports WHDH",
-    "src": "Boston (Google News)",
-    "lean": null
-   },
-   {
-    "t": "Grippando goes BTS on writing ‘Shadow Jury’ - Boston Herald",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV3lyOENKU3pObUdNVzlGOFotV2ZYcWZMU0RLYVpxcE1QYS1EeFNWbTlYaHVwc3hxc2YwR0FKUmxZME8xMmFtTGtmZ056VmpPejVkN19oTXRMTVYyaFFCOUl3UGVzRWZHRzR6MFdvU2RPeElIQXVUcDZPMzNsa2xKemhTS2NXNC1GVnc?oc=5",
-    "ts": 1798793732000,
-    "summary": "Grippando goes BTS on writing ‘Shadow Jury’ Boston Herald",
     "src": "Boston Herald",
     "lean": "R"
    }
